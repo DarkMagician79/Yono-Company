@@ -1,0 +1,134 @@
+{
+  "slug": "jaiho91",
+  "name": "Jaiho91",
+  "aliases": [
+    "Jaiho 91",
+    "91jaiho"
+  ],
+  "categories": [
+    "multi-game",
+    "rummy",
+    "slots"
+  ],
+  "candidateCategories": [],
+  "summary": "Jaiho91 — also styled Jaiho 91 and 91jaiho — is an Android gaming app at jaiho91.com. Its game list is broader than most sites in this group, adding Domino, UNO, Mines, blackjack and named slot titles to rummy and Teen Patti, and it advertises a bonus on cash deposits and instant withdrawals.",
+  "publisher": null,
+  "packageName": null,
+  "operatingSystems": [
+    "Android"
+  ],
+  "version": null,
+  "releaseDate": null,
+  "availability": "available",
+  "businessModel": "real-money",
+  "networkRelationship": "commercial",
+  "iconAsset": "jaiho91",
+  "iconApproved": true,
+  "screenshots": [],
+  "features": [
+    {
+      "text": "Game types listed on its website: Rummy, Poker, Ludo, Domino, UNO, Crash, Andar Bahar, Aviator, Baccarat, Teen Patti, Wingo Lottery, Black Jack, Mines and slots such as Super Ace and Fortune Gems.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "Offered as an Android APK download from the website; no iOS app or app-store listing is described.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "Money features on the website: “Get 5% Bonus on every Add Cash up to ₹100,000” and “Instant Withdrawals of Winnings in 24X7”.",
+      "sourceIds": [
+        "website"
+      ]
+    }
+  ],
+  "permissions": [],
+  "versionHistory": [],
+  "risks": [
+    {
+      "text": "Jaiho91’s website describes cash deposits or withdrawals. Real-money gaming carries a risk of losing money and may be restricted or prohibited where you live.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "The website names “Jaiho 91 Tech Co.Ltd. Inc.” and shows no gaming licence, regulator or postal address.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "Much of the page repeats template text found on many other app websites, including passages about a different product (the fantasy-cricket app Gamezy).",
+      "sourceIds": [
+        "website"
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is it Jaiho91 or 91 Jaiho?",
+      "answer": "Both: the page title is “Jaiho91 | 91jaiho”, and a referral page for the app is at 91jaihozone.com. We use “Jaiho91” and list the other spellings as aliases."
+    }
+  ],
+  "relatedAppIds": [
+    "jaiho-play",
+    "jaiho-win",
+    "jaiho-777"
+  ],
+  "sources": [
+    {
+      "id": "website",
+      "url": "https://jaiho91.com/",
+      "title": "Jaiho91 | 91jaiho | Trusted Online Gaming site",
+      "publisher": "Self-described app website (operator not independently verified)",
+      "sourceType": "app-website",
+      "accessed": "2026-11-29",
+      "supports": "Games incl. Domino, UNO, Mines, Black Jack and named slots; Android APK; deposit bonus and withdrawals; names “Jaiho 91 Tech Co.Ltd. Inc.”; contact support@Jaiho91.com."
+    }
+  ],
+  "sourceConflicts": [],
+  "lastVerified": "2026-11-29",
+  "dateModified": "2026-11-29",
+  "reviewedBy": "YonoCompany Editorial Team",
+  "status": "published",
+  "editorNotes": [
+    "Scaffolded from icons/Jaiho91.webp. Name is a filename-derived candidate; confirm the exact name from an official source.",
+    "Directory-only evidence (2026-11-29): No own website identified. Not publishable on directory evidence alone.",
+    "Researched 2026-11-29 (round 2) from the app's own website. Before publishing: re-open each source, confirm identity, set reviewedBy/lastVerified, confirm icon rights.",
+    "Researched 2026-11-29 (round 2) from the app's own website. Verified by the site owner on 2026-11-29 from the staging copy and published as reviewed by YonoCompany Editorial Team."
+  ],
+  "research": {
+    "level": "website",
+    "date": "2026-11-29",
+    "notes": "The website uses the shared “Launched in 2017 … Tech Co.Ltd. Inc.” template found on many apps in this directory."
+  },
+  "referral": {
+    "url": "https://91jaihozone.com/?code=C42EZ8NAEF6&t=1795058149",
+    "suppliedName": "Jaiho 91",
+    "destinationBrand": "Jaiho 91",
+    "check": "match",
+    "checkedOn": "2026-11-29",
+    "conflict": null,
+    "note": null,
+    "enabled": true
+  },
+  "statedOperator": {
+    "name": "Jaiho 91 Tech Co.Ltd. Inc. (as named on the website)",
+    "contact": "support@Jaiho91.com",
+    "sourceIds": [
+      "website"
+    ]
+  },
+  "businessModelSourceIds": [
+    "website"
+  ],
+  "websiteDomains": [
+    "jaiho91.com"
+  ],
+  "availabilitySourceIds": [
+    "website"
+  ]
+}

@@ -1,0 +1,9 @@
+---
+import { graph, serializeJsonLd } from '../lib/schema';
+
+interface Props {
+  nodes: Record<string, unknown>[];
+}
+const json = serializeJsonLd(graph(Astro.props.nodes));
+---
+<script type="application/ld+json" set:html={json} />

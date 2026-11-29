@@ -1,0 +1,160 @@
+{
+  "slug": "jaiho-slots",
+  "name": "Jaiho Slots",
+  "aliases": [
+    "JaiHoSlots",
+    "JAIHO SLOTS",
+    "Jaiho Slot"
+  ],
+  "categories": [
+    "multi-game",
+    "rummy",
+    "slots"
+  ],
+  "candidateCategories": [
+    "slots"
+  ],
+  "summary": "Jaiho Slots — written JaiHoSlots on its website, jaihoslots.com — is an Android gaming app with rummy, Ludo, poker, crash and lottery-style games. Unlike most sites in this group, its page makes no bonus promises, carries an 18+ responsible-gaming notice and says plainly that gaming “is not a source of income”, but it still names no operator.",
+  "publisher": null,
+  "packageName": null,
+  "operatingSystems": [
+    "Android"
+  ],
+  "version": null,
+  "releaseDate": null,
+  "availability": "available",
+  "businessModel": "real-money",
+  "networkRelationship": "commercial",
+  "iconAsset": "jaiho-slot",
+  "iconApproved": true,
+  "screenshots": [],
+  "features": [
+    {
+      "text": "Game types listed on its website: Rummy, Ludo, Poker, Crash, Andar Bahar, Wingo Lottery, 7 Up Down, Dragon Tiger, Jhandi Munda and Roulette.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "Offered as an Android APK; the site states “This website has no verified iOS installer.”",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "Unusually for this group of sites, it says it “does not promise a fixed bonus or guaranteed earnings” and carries an “18+ | Play Responsibly” notice and the line “Gaming is not a source of income.”",
+      "sourceIds": [
+        "website"
+      ]
+    }
+  ],
+  "permissions": [],
+  "versionHistory": [],
+  "risks": [
+    {
+      "text": "The website names no operating company, licence or address; its contact e-mail is hidden behind a script.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "Installation is from an APK file rather than an app store.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "The site advises readers to “Use only services permitted by the law where you are located.” Real-money gaming may be restricted or prohibited where you live.",
+      "sourceIds": [
+        "website"
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is it “Jaiho Slot” or “Jaiho Slots”?",
+      "answer": "The website and the app artwork both say “Jaiho Slots” (also written JaiHoSlots). An earlier filename in our asset folder said “Jaiho Slot”."
+    },
+    {
+      "question": "Does Jaiho Slots work on iPhone?",
+      "answer": "Its own website says it has “no verified iOS installer”."
+    }
+  ],
+  "relatedAppIds": [
+    "jaiho-arcade",
+    "jaiho-777",
+    "hindi777"
+  ],
+  "sources": [
+    {
+      "id": "website",
+      "url": "https://jaihoslots.com/",
+      "title": "JaiHoSlots Official – JAIHO SLOTS | Play Slot Games in India",
+      "publisher": "Self-described app website (operator not independently verified)",
+      "sourceType": "app-website",
+      "accessed": "2026-11-29",
+      "supports": "Game list, APK download, “This website has no verified iOS installer”, “does not promise a fixed bonus or guaranteed earnings”, “18+ | Play Responsibly”, “Gaming is not a source of income”; no operator named."
+    },
+    {
+      "id": "prosafebet",
+      "url": "https://prosafebet.com/casinos",
+      "title": "Pro Safe Bet – online casinos list",
+      "publisher": "Pro Safe Bet (gambling affiliate directory)",
+      "sourceType": "directory",
+      "accessed": "2026-11-29",
+      "supports": "Lists \"JAIHO SLOTS\" among its \"online casino\" entries; no website domain is shown for it on the list page."
+    },
+    {
+      "id": "website-2",
+      "url": "https://jaihoslots.com/",
+      "title": "JAIHO SLOTS | Official APK, Login & Bonus Hub (jaihoslots.com → jaihoslots.game)",
+      "publisher": "Self-described app website (operator not independently verified)",
+      "sourceType": "app-website",
+      "accessed": "2026-11-29",
+      "supports": "Later the same day jaihoslots.com redirected (301) to jaihoslots.game: “Add funds via UPI or Paytm”, “fast UPI withdrawal”, 18+ and states-where-permitted notice; winners feed labelled “Sample activity-style highlights”."
+    }
+  ],
+  "sourceConflicts": [
+    {
+      "field": "Website content changed",
+      "note": "Earlier on 2026-11-29 jaihoslots.com showed a page with no money claims; later it redirected to jaihoslots.game, which advertises UPI deposits and withdrawals. The business model is now recorded as real-money."
+    }
+  ],
+  "lastVerified": "2026-11-29",
+  "dateModified": "2026-11-29",
+  "reviewedBy": "YonoCompany Editorial Team",
+  "status": "published",
+  "editorNotes": [
+    "Scaffolded from icons/Jaiho Slot.webp. Name is a filename-derived candidate; confirm the exact name from an official source.",
+    "Asset review: Jaiho Slot.webp: Filename says 'Jaiho Slot'; artwork wordmark reads 'JAIHO SLOTS'. Confirm the correct application name.",
+    "Researched 2026-11-29 from the app's own website (Google Play excluded by owner instruction). Before publishing: re-open each source, confirm identity, disclose networkRelationship, set reviewedBy/lastVerified, confirm icon rights.",
+    "Researched 2026-11-29 (round 1) from the app's own website. Before publishing: re-open each source, confirm identity, set reviewedBy/lastVerified, confirm icon rights.",
+    "Researched 2026-11-29 (round 1) from the app's own website. Verified by the site owner on 2026-11-29 from the staging copy and published as reviewed by YonoCompany Editorial Team."
+  ],
+  "statedOperator": null,
+  "businessModelSourceIds": [
+    "website-2"
+  ],
+  "websiteDomains": [
+    "jaihoslots.com",
+    "jaihoslots.game"
+  ],
+  "research": {
+    "level": "website",
+    "date": "2026-11-29",
+    "notes": null
+  },
+  "referral": {
+    "url": "https://mb9w2m1t.gojaiho.com/?code=BNW9D99FLKD&t=1795062925",
+    "suppliedName": "Jaiho Slot",
+    "destinationBrand": null,
+    "check": "owner-verified",
+    "checkedOn": "2026-11-29",
+    "conflict": null,
+    "note": "Owner-verified 2026-11-29. Our check (2026-11-29): redirect. Root responds 302 → jaihoplay99.com (a different domain; possibly Jaiho Play). Not followed.",
+    "enabled": true
+  },
+  "availabilitySourceIds": [
+    "website"
+  ]
+}

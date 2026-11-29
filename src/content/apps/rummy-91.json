@@ -1,0 +1,63 @@
+{
+  "slug": "rummy-91",
+  "name": "Rummy 91",
+  "aliases": [],
+  "categories": [],
+  "candidateCategories": [
+    "rummy"
+  ],
+  "summary": null,
+  "publisher": null,
+  "packageName": null,
+  "operatingSystems": [],
+  "version": null,
+  "releaseDate": null,
+  "availability": "unknown",
+  "businessModel": "unknown",
+  "networkRelationship": "commercial",
+  "iconAsset": "rummy-91",
+  "iconApproved": false,
+  "screenshots": [],
+  "features": [],
+  "permissions": [],
+  "versionHistory": [],
+  "risks": [],
+  "faq": [],
+  "relatedAppIds": [],
+  "sources": [
+    {
+      "id": "prosafebet",
+      "url": "https://prosafebet.com/casinos",
+      "title": "Pro Safe Bet – online casinos list",
+      "publisher": "Pro Safe Bet (gambling affiliate directory)",
+      "sourceType": "directory",
+      "accessed": "2026-11-29",
+      "supports": "Lists \"RUMMY91\" among its \"online casino\" entries; no website domain is shown for it on the list page."
+    }
+  ],
+  "sourceConflicts": [],
+  "lastVerified": null,
+  "dateModified": null,
+  "reviewedBy": null,
+  "status": "draft",
+  "editorNotes": [
+    "Scaffolded from icons/Rummy 91.webp. Name is a filename-derived candidate; confirm the exact name from an official source.",
+    "Directory-only evidence (2026-11-29): Listed only. Not publishable on directory evidence alone.",
+    "Directory-only evidence (2026-11-29): Listed only. Brand-domain check: rummy91.com did not resolve (DNS). Not publishable on directory evidence alone."
+  ],
+  "research": {
+    "level": "directory",
+    "date": "2026-11-29",
+    "notes": "Listed only. Brand-domain check: rummy91.com did not resolve (DNS)."
+  },
+  "referral": {
+    "url": "https://www.rummy91uu.com/?code=2MCNAH7SCQZ&t=1795060168",
+    "suppliedName": "Rummy 91",
+    "destinationBrand": null,
+    "check": "owner-verified",
+    "checkedOn": "2026-11-29",
+    "conflict": null,
+    "note": "Owner-verified 2026-11-29. Our check (2026-11-29): unclear. Root returned HTTP 202 with an empty page; branding could not be checked. Recheck.",
+    "enabled": true
+  }
+}

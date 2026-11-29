@@ -1,0 +1,153 @@
+{
+  "slug": "jaiho-arcade",
+  "name": "Jaiho Arcade",
+  "aliases": [],
+  "categories": [
+    "multi-game",
+    "rummy",
+    "slots"
+  ],
+  "candidateCategories": [
+    "arcade"
+  ],
+  "summary": "Jaiho Arcade is an Android gaming app promoted at jaihoarcade.app with rummy, Ludo, Teen Patti, crash and roulette games. Its website text is nearly identical to IND Club’s and Yono Arcade’s, advertises deposits and withdrawals, and names the same operator, “Yono Tech Co.Ltd. Inc.”",
+  "publisher": null,
+  "packageName": null,
+  "operatingSystems": [
+    "Android"
+  ],
+  "version": null,
+  "releaseDate": null,
+  "availability": "available",
+  "businessModel": "real-money",
+  "networkRelationship": "commercial",
+  "iconAsset": "jaiho-arcade",
+  "iconApproved": true,
+  "screenshots": [],
+  "features": [
+    {
+      "text": "Game types listed on its website: Rummy, Teen Patti, Ludo, Poker, Crash/Aviator, Andar Bahar, Wingo Lottery, 7 Up Down, Dragon & Tiger, Jhandi Munda, Roulette, Baccarat and slots.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "Offered as an Android APK through download buttons on the website; no iOS app or app-store listing is described for the app itself.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "The website advertises a bonus on “Add Cash” deposits, withdrawals of winnings by bank transfer or UPI “24X7”, and a referral programme paying up to ₹50,000 per referred friend.",
+      "sourceIds": [
+        "website"
+      ]
+    }
+  ],
+  "permissions": [],
+  "versionHistory": [],
+  "risks": [
+    {
+      "text": "Jaiho Arcade’s website advertises cash deposits and withdrawals. Real-money gaming carries a risk of losing money and may be restricted or prohibited where you live.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "The website shows an “ISO Certified Company” badge but no gaming licence number, regulator or postal address. An ISO badge is not a gaming licence.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "Large parts of the website text describe a different product — the fantasy-cricket app Gamezy — and repeat a referral code (AKW8P8) printed on several other app websites, which indicates reused template text.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "Installation is from an APK file rather than an app store, so no store review or store-verified publisher details are available.",
+      "sourceIds": [
+        "website"
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Are Jaiho Arcade and Jaiho Win the same app?",
+      "answer": "Nothing we found says so. They have separate websites and logos built on the same green-and-gold icon frame, and both websites use the same template text — which shows shared design, not shared ownership."
+    },
+    {
+      "question": "What does “Jaiho” mean?",
+      "answer": "“Jai ho” is a Hindi expression of celebration, roughly “let there be victory”. Many unrelated apps use it in their names."
+    }
+  ],
+  "relatedAppIds": [
+    "yono-arcade",
+    "ind-club",
+    "jaiho-slots"
+  ],
+  "sources": [
+    {
+      "id": "website",
+      "url": "https://www.jaihoarcade.app/",
+      "title": "Jaiho Arcade | Trusted Online Gaming site",
+      "publisher": "Self-described app website (operator not independently verified)",
+      "sourceType": "app-website",
+      "accessed": "2026-11-29",
+      "supports": "Game list, APK download (“Wait For Apk…”), deposits, withdrawals to bank or UPI, referral programme; names “Yono Tech Co.Ltd. Inc.”; contact support@jaihoarcade.com."
+    },
+    {
+      "id": "prosafebet",
+      "url": "https://prosafebet.com/casinos",
+      "title": "Pro Safe Bet – online casinos list",
+      "publisher": "Pro Safe Bet (gambling affiliate directory)",
+      "sourceType": "directory",
+      "accessed": "2026-11-29",
+      "supports": "Lists \"JAIHO ARCADE\" among its \"online casino\" entries; no website domain is shown for it on the list page."
+    }
+  ],
+  "sourceConflicts": [],
+  "lastVerified": "2026-11-29",
+  "dateModified": "2026-11-29",
+  "reviewedBy": "YonoCompany Editorial Team",
+  "status": "published",
+  "editorNotes": [
+    "Scaffolded from icons/Jaiho Arcade.webp. Name is a filename-derived candidate; confirm the exact name from an official source.",
+    "Alternate artwork files: icons/Jaiho-Arcade.webp.",
+    "Researched 2026-11-29 from the app's own website (Google Play excluded by owner instruction). Before publishing: re-open each source, confirm identity, disclose networkRelationship, set reviewedBy/lastVerified, confirm icon rights.",
+    "Researched 2026-11-29 (round 1) from the app's own website. Before publishing: re-open each source, confirm identity, set reviewedBy/lastVerified, confirm icon rights.",
+    "Researched 2026-11-29 (round 1) from the app's own website. Verified by the site owner on 2026-11-29 from the staging copy and published as reviewed by YonoCompany Editorial Team."
+  ],
+  "statedOperator": {
+    "name": "Yono Tech Co.Ltd. Inc. (as named on the website)",
+    "contact": "support@jaihoarcade.com",
+    "sourceIds": [
+      "website"
+    ]
+  },
+  "businessModelSourceIds": [
+    "website"
+  ],
+  "websiteDomains": [
+    "jaihoarcade.app"
+  ],
+  "research": {
+    "level": "website",
+    "date": "2026-11-29",
+    "notes": "The website uses a template shared with several other apps in this directory (same layout, testimonials and Gamezy fantasy-cricket text)."
+  },
+  "referral": {
+    "url": "https://jaihoreferral8.com/?code=UFTWZBAWL5Q&t=1795062883",
+    "suppliedName": "Jaiho Arcade",
+    "destinationBrand": "Jaiho Arcade",
+    "check": "match",
+    "checkedOn": "2026-11-29",
+    "conflict": null,
+    "note": "Page links an “official” icon to a different domain, jaihoarcades.cc (not checked).",
+    "enabled": true
+  },
+  "availabilitySourceIds": [
+    "website"
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "slug": "slots-winner",
+  "name": "Slots Winner",
+  "aliases": [
+    "Slotswinner",
+    "SlotsWinner"
+  ],
+  "categories": [
+    "multi-game",
+    "slots",
+    "arcade"
+  ],
+  "candidateCategories": [
+    "slots"
+  ],
+  "summary": "Slots Winner (Slotswinner) markets itself at slotswinner.com as “300+ Free Arcade & Slot Games” for Android, yet the same page says account top-ups and redemptions run through UPI and bank transfers. That contradiction is the most important thing to know about it; it also lists three mirror domains.",
+  "publisher": null,
+  "packageName": null,
+  "operatingSystems": [
+    "Android"
+  ],
+  "version": null,
+  "releaseDate": null,
+  "availability": "available",
+  "businessModel": "real-money",
+  "networkRelationship": "commercial",
+  "iconAsset": "slots-winner",
+  "iconApproved": true,
+  "screenshots": [],
+  "features": [
+    {
+      "text": "Describes itself as “300+ Free Arcade & Slot Games” in one Android APK (Android 8.0 or later), including slots, crash, fishing and card games.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "Lists slotswinner.xyz, slotswinner.app and slotswinner.vip as other official addresses.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "Carries an 18+ notice and describes itself as “entertainment software”.",
+      "sourceIds": [
+        "website"
+      ]
+    }
+  ],
+  "permissions": [],
+  "versionHistory": [],
+  "risks": [
+    {
+      "text": "The website contradicts itself on money: it says “No deposit” but also that “Account top-ups and redemptions run through UPI and bank IMPS.” Treat it as involving real money until clarified.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "No operating company, licence or address is named.",
+      "sourceIds": [
+        "website"
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is Slots Winner free?",
+      "answer": "Its website says both “No deposit” and that top-ups and redemptions go through UPI and IMPS bank transfers. We record it as involving real money until the contradiction is resolved."
+    }
+  ],
+  "relatedAppIds": [
+    "spin-winner",
+    "saga-slots",
+    "rummy-zip"
+  ],
+  "sources": [
+    {
+      "id": "website",
+      "url": "https://slotswinner.com/",
+      "title": "Slotswinner — Play 300+ Free Arcade & Slot Games | Android APK",
+      "publisher": "Self-described app website (operator not independently verified)",
+      "sourceType": "app-website",
+      "accessed": "2026-11-29",
+      "supports": "Slots, crash, fishing and card games; Android 8.0+ APK; says both “Account top-ups and redemptions run through UPI and bank IMPS” and “No deposit, no subscription, no hidden fees”; 18+; contact support@slotswinner.com; lists .xyz/.app/.vip mirrors."
+    }
+  ],
+  "sourceConflicts": [
+    {
+      "field": "Business model",
+      "note": "slotswinner.com says both “No deposit, no subscription” and that top-ups and redemptions run through UPI and IMPS."
+    }
+  ],
+  "lastVerified": "2026-11-29",
+  "dateModified": "2026-11-29",
+  "reviewedBy": "YonoCompany Editorial Team",
+  "status": "published",
+  "editorNotes": [
+    "Scaffolded from icons/Slots Winner.webp. Name is a filename-derived candidate; confirm the exact name from an official source.",
+    "Directory-only evidence (2026-11-29): Listed only. Not publishable on directory evidence alone.",
+    "Researched 2026-11-29 (round 2) from the app's own website. Before publishing: re-open each source, confirm identity, set reviewedBy/lastVerified, confirm icon rights.",
+    "Researched 2026-11-29 (round 2) from the app's own website. Verified by the site owner on 2026-11-29 from the staging copy and published as reviewed by YonoCompany Editorial Team."
+  ],
+  "research": {
+    "level": "website",
+    "date": "2026-11-29",
+    "notes": null
+  },
+  "referral": {
+    "url": "https://slotswinnere.com/?code=PGVRT5NLZ2L&t=1795059988",
+    "suppliedName": "Slots Winner",
+    "destinationBrand": "SlotsWinner",
+    "check": "match",
+    "checkedOn": "2026-11-29",
+    "conflict": null,
+    "note": null,
+    "enabled": true
+  },
+  "statedOperator": null,
+  "businessModelSourceIds": [
+    "website"
+  ],
+  "websiteDomains": [
+    "slotswinner.com"
+  ],
+  "availabilitySourceIds": [
+    "website"
+  ]
+}

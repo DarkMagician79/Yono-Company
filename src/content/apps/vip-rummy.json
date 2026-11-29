@@ -1,0 +1,131 @@
+{
+  "slug": "vip-rummy",
+  "name": "VIP Rummy",
+  "aliases": [],
+  "categories": [
+    "multi-game",
+    "rummy"
+  ],
+  "candidateCategories": [
+    "rummy"
+  ],
+  "summary": "VIP Rummy is an Android card-game app at viprummy.com with rummy, poker, Ludo and casino-style games, deposit bonuses and withdrawals. Its support address uses a .bet domain, and it names “VIP Rummy Tech Co.Ltd. Inc.”",
+  "publisher": null,
+  "packageName": null,
+  "operatingSystems": [
+    "Android"
+  ],
+  "version": null,
+  "releaseDate": null,
+  "availability": "available",
+  "businessModel": "real-money",
+  "networkRelationship": "commercial",
+  "iconAsset": "vip-rummy",
+  "iconApproved": true,
+  "screenshots": [],
+  "features": [
+    {
+      "text": "Game types listed on its website: Rummy, Poker, Ludo, Crash, Andar Bahar, Wingo Lottery, 7 Up Down, Dragon & Tiger, Jhandi Munda, Roulette and Baccarat.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "Offered as an Android APK download from the website; no iOS app or app-store listing is described.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "Money features on the website: “Get 5% Bonus on every Add Cash up to ₹100,000” and “Instant Withdrawals of Winnings in 24X7”.",
+      "sourceIds": [
+        "website"
+      ]
+    }
+  ],
+  "permissions": [],
+  "versionHistory": [],
+  "risks": [
+    {
+      "text": "VIP Rummy’s website describes cash deposits or withdrawals. Real-money gaming carries a risk of losing money and may be restricted or prohibited where you live.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "The website names “VIP Rummy Tech Co.Ltd. Inc.” and shows no gaming licence, regulator or postal address.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "Much of the page repeats template text found on many other app websites, including passages about a different product (the fantasy-cricket app Gamezy).",
+      "sourceIds": [
+        "website"
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is VIP Rummy the same as Yono VIP?",
+      "answer": "Nothing we found connects them. They have separate websites and name different operators."
+    }
+  ],
+  "relatedAppIds": [
+    "max-rummy",
+    "cash-rummy",
+    "yono-vip"
+  ],
+  "sources": [
+    {
+      "id": "website",
+      "url": "https://viprummy.com/",
+      "title": "VIP Rummy | Trusted Online Gaming site",
+      "publisher": "Self-described app website (operator not independently verified)",
+      "sourceType": "app-website",
+      "accessed": "2026-11-29",
+      "supports": "Game list, Android APK, deposits and withdrawals; names “VIP Rummy Tech Co.Ltd. Inc.”; contact support@viprummy.bet."
+    }
+  ],
+  "sourceConflicts": [],
+  "lastVerified": "2026-11-29",
+  "dateModified": "2026-11-29",
+  "reviewedBy": "YonoCompany Editorial Team",
+  "status": "published",
+  "editorNotes": [
+    "Scaffolded from icons/VIP Rummy.png. Name is a filename-derived candidate; confirm the exact name from an official source.",
+    "Researched 2026-11-29 (round 2) from the app's own website. Before publishing: re-open each source, confirm identity, set reviewedBy/lastVerified, confirm icon rights.",
+    "Researched 2026-11-29 (round 2) from the app's own website. Verified by the site owner on 2026-11-29 from the staging copy and published as reviewed by YonoCompany Editorial Team."
+  ],
+  "research": {
+    "level": "website",
+    "date": "2026-11-29",
+    "notes": "The website uses the shared “Launched in 2017 … Tech Co.Ltd. Inc.” template found on many apps in this directory."
+  },
+  "referral": {
+    "url": "https://viprummy5.com/?code=QKULKZGUJ2N&t=1795059674",
+    "suppliedName": "VIP Rummy",
+    "destinationBrand": "VIP Rummy",
+    "check": "match",
+    "checkedOn": "2026-11-29",
+    "conflict": null,
+    "note": null,
+    "enabled": true
+  },
+  "statedOperator": {
+    "name": "VIP Rummy Tech Co.Ltd. Inc. (as named on the website)",
+    "contact": "support@viprummy.bet",
+    "sourceIds": [
+      "website"
+    ]
+  },
+  "businessModelSourceIds": [
+    "website"
+  ],
+  "websiteDomains": [
+    "viprummy.com"
+  ],
+  "availabilitySourceIds": [
+    "website"
+  ]
+}

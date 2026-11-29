@@ -1,0 +1,155 @@
+{
+  "slug": "spin-gold",
+  "name": "Spin Gold",
+  "aliases": [
+    "Spin Gold App"
+  ],
+  "categories": [
+    "multi-game",
+    "rummy",
+    "slots",
+    "spin"
+  ],
+  "candidateCategories": [
+    "spin"
+  ],
+  "summary": "Spin Gold is a multi-game Android app promoted at spingold.com, where it is offered as an APK download with rummy, card, crash and slot games. Its website advertises cash deposits, withdrawals and referral earnings, and names “Yono Tech Co.Ltd. Inc.” as the company behind it — a name we could not match to any registered business.",
+  "publisher": null,
+  "packageName": null,
+  "operatingSystems": [
+    "Android"
+  ],
+  "version": null,
+  "releaseDate": null,
+  "availability": "available",
+  "businessModel": "real-money",
+  "networkRelationship": "commercial",
+  "iconAsset": "spin-gold",
+  "iconApproved": true,
+  "screenshots": [],
+  "features": [
+    {
+      "text": "Game types listed on its website: Rummy, Teen Patti, Ludo, Poker, Crash/Aviator, Andar Bahar, Wingo Lottery, 7 Up Down, Dragon & Tiger, Jhandi Munda, Roulette, Baccarat and slots.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "Offered as an Android APK through download buttons on the website; no iOS app or app-store listing is described for the app itself.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "The website advertises a bonus on “Add Cash” deposits, withdrawals of winnings by bank transfer or UPI “24X7”, and a referral programme paying up to ₹50,000 per referred friend.",
+      "sourceIds": [
+        "website"
+      ]
+    }
+  ],
+  "permissions": [],
+  "versionHistory": [],
+  "risks": [
+    {
+      "text": "Spin Gold’s website advertises cash deposits and withdrawals. Real-money gaming carries a risk of losing money and may be restricted or prohibited where you live.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "The website shows an “ISO Certified Company” badge but no gaming licence number, regulator or postal address. An ISO badge is not a gaming licence.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "Large parts of the website text describe a different product — the fantasy-cricket app Gamezy — and repeat a referral code (AKW8P8) printed on several other app websites, which indicates reused template text.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "Installation is from an APK file rather than an app store, so no store review or store-verified publisher details are available.",
+      "sourceIds": [
+        "website"
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is Spin Gold only a spin-the-wheel game?",
+      "answer": "No. Despite the name, its website lists more than a dozen game types, from rummy and Teen Patti to roulette and crash games. “Spin” here is branding, not a description of the content."
+    },
+    {
+      "question": "Why does the Spin Gold website mention Gamezy?",
+      "answer": "Long passages on the page describe Gamezy, a fantasy-cricket product, with a referral code that also appears on other app websites. It looks like template text that was never edited, not a feature of Spin Gold."
+    }
+  ],
+  "relatedAppIds": [
+    "maha-games",
+    "567-slots",
+    "yono-arcade"
+  ],
+  "sources": [
+    {
+      "id": "website",
+      "url": "https://www.spingold.com/",
+      "title": "Spin Gold | Trusted Online Gaming site",
+      "publisher": "Self-described app website (operator not independently verified)",
+      "sourceType": "app-website",
+      "accessed": "2026-11-29",
+      "supports": "Game list, APK download, “Add Cash” bonus, withdrawals, referral programme; names “Yono Tech Co.Ltd. Inc.” as operator; contact support@spingold.com."
+    },
+    {
+      "id": "prosafebet",
+      "url": "https://prosafebet.com/casinos/detail?sign=SPIN-GOLD",
+      "title": "SPIN GOLD – Pro Safe Bet listing",
+      "publisher": "Pro Safe Bet (gambling affiliate directory)",
+      "sourceType": "directory",
+      "accessed": "2026-11-29",
+      "supports": "Shows the website text “www.spingold.com” for SPIN GOLD; its download link points to an APK file."
+    }
+  ],
+  "sourceConflicts": [],
+  "lastVerified": "2026-11-29",
+  "dateModified": "2026-11-29",
+  "reviewedBy": "YonoCompany Editorial Team",
+  "status": "published",
+  "editorNotes": [
+    "Scaffolded from icons/Spin Gold.webp. Name is a filename-derived candidate; confirm the exact name from an official source.",
+    "Researched 2026-11-29 from the app's own website (Google Play excluded by owner instruction). Before publishing: re-open each source, confirm identity, disclose networkRelationship, set reviewedBy/lastVerified, confirm icon rights.",
+    "Researched 2026-11-29 (round 1) from the app's own website. Before publishing: re-open each source, confirm identity, set reviewedBy/lastVerified, confirm icon rights.",
+    "Researched 2026-11-29 (round 1) from the app's own website. Verified by the site owner on 2026-11-29 from the staging copy and published as reviewed by YonoCompany Editorial Team."
+  ],
+  "statedOperator": {
+    "name": "Yono Tech Co.Ltd. Inc. (as named on the website)",
+    "contact": "support@spingold.com",
+    "sourceIds": [
+      "website"
+    ]
+  },
+  "businessModelSourceIds": [
+    "website"
+  ],
+  "websiteDomains": [
+    "spingold.com"
+  ],
+  "research": {
+    "level": "website",
+    "date": "2026-11-29",
+    "notes": "The website uses a template shared with several other apps in this directory (same layout, testimonials and Gamezy fantasy-cricket text)."
+  },
+  "referral": {
+    "url": "https://spingold4.com/?code=S9VRMMB2DXN&t=1795059956",
+    "suppliedName": "Spin Gold",
+    "destinationBrand": "Spin Gold",
+    "check": "match",
+    "checkedOn": "2026-11-29",
+    "conflict": null,
+    "note": null,
+    "enabled": true
+  },
+  "availabilitySourceIds": [
+    "website"
+  ]
+}

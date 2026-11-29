@@ -1,0 +1,154 @@
+{
+  "slug": "123-rummy",
+  "name": "123 Rummy",
+  "aliases": [
+    "123Rummy"
+  ],
+  "categories": [
+    "multi-game",
+    "rummy",
+    "slots"
+  ],
+  "candidateCategories": [
+    "rummy"
+  ],
+  "summary": "123 Rummy (written 123Rummy on its website, 123rummy.cash) is a multi-game Android app whose site lists rummy, Teen Patti, Ludo, Domino and UNO alongside casino games. It advertises deposits, withdrawals and referral rewards, and credits “123Rummy Tech Co.Ltd. Inc.”, contactable at a Gmail address.",
+  "publisher": null,
+  "packageName": null,
+  "operatingSystems": [
+    "Android"
+  ],
+  "version": null,
+  "releaseDate": null,
+  "availability": "available",
+  "businessModel": "real-money",
+  "networkRelationship": "commercial",
+  "iconAsset": "123rummy",
+  "iconApproved": true,
+  "screenshots": [],
+  "features": [
+    {
+      "text": "Game types listed on its website: Rummy, Teen Patti, Ludo, Poker, Crash/Aviator, Andar Bahar, Wingo Lottery, 7 Up Down, Dragon & Tiger, Jhandi Munda, Roulette, Baccarat and slots.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "Offered as an Android APK through download buttons on the website; no iOS app or app-store listing is described for the app itself.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "The website advertises a bonus on “Add Cash” deposits, withdrawals of winnings by bank transfer or UPI “24X7”, and a referral programme paying up to ₹50,000 per referred friend.",
+      "sourceIds": [
+        "website"
+      ]
+    }
+  ],
+  "permissions": [],
+  "versionHistory": [],
+  "risks": [
+    {
+      "text": "123 Rummy’s website advertises cash deposits and withdrawals. Real-money gaming carries a risk of losing money and may be restricted or prohibited where you live.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "The website shows an “ISO Certified Company” badge but no gaming licence number, regulator or postal address. An ISO badge is not a gaming licence.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "Large parts of the website text describe a different product — the fantasy-cricket app Gamezy — and repeat a referral code (AKW8P8) printed on several other app websites, which indicates reused template text.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "Installation is from an APK file rather than an app store, so no store review or store-verified publisher details are available.",
+      "sourceIds": [
+        "website"
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Does 123 Rummy only offer rummy?",
+      "answer": "No. Its website calls it “skilled games in one APP” and lists poker, Ludo, Domino, UNO and casino games as well as rummy."
+    },
+    {
+      "question": "Is “123Rummy Tech Co.Ltd. Inc.” a registered company?",
+      "answer": "We could not find one. The name follows the same pattern as other app websites that use the same template, each naming a “Tech Co.Ltd. Inc.” after the app."
+    }
+  ],
+  "relatedAppIds": [
+    "boss-rummy",
+    "rummy888",
+    "money-rummy"
+  ],
+  "sources": [
+    {
+      "id": "website",
+      "url": "https://123rummy.cash/",
+      "title": "123Rummy | Trusted Online Gaming site",
+      "publisher": "Self-described app website (operator not independently verified)",
+      "sourceType": "app-website",
+      "accessed": "2026-11-29",
+      "supports": "Game list incl. Domino and UNO, APK download, deposits, withdrawals, referral; names “123Rummy Tech Co.Ltd. Inc.”; contact 123rummyofficial@gmail.com."
+    },
+    {
+      "id": "prosafebet",
+      "url": "https://prosafebet.com/casinos",
+      "title": "Pro Safe Bet – online casinos list",
+      "publisher": "Pro Safe Bet (gambling affiliate directory)",
+      "sourceType": "directory",
+      "accessed": "2026-11-29",
+      "supports": "Lists \"123RUMMY\" among its \"online casino\" entries; no website domain is shown for it on the list page."
+    }
+  ],
+  "sourceConflicts": [],
+  "lastVerified": "2026-11-29",
+  "dateModified": "2026-11-29",
+  "reviewedBy": "YonoCompany Editorial Team",
+  "status": "published",
+  "editorNotes": [
+    "Scaffolded from icons/123Rummy.png. Name is a filename-derived candidate; confirm the exact name from an official source.",
+    "Researched 2026-11-29 from the app's own website (Google Play excluded by owner instruction). Before publishing: re-open each source, confirm identity, disclose networkRelationship, set reviewedBy/lastVerified, confirm icon rights.",
+    "Researched 2026-11-29 (round 1) from the app's own website. Before publishing: re-open each source, confirm identity, set reviewedBy/lastVerified, confirm icon rights.",
+    "Researched 2026-11-29 (round 1) from the app's own website. Verified by the site owner on 2026-11-29 from the staging copy and published as reviewed by YonoCompany Editorial Team."
+  ],
+  "statedOperator": {
+    "name": "123Rummy Tech Co.Ltd. Inc. (as named on the website)",
+    "contact": "123rummyofficial@gmail.com",
+    "sourceIds": [
+      "website"
+    ]
+  },
+  "businessModelSourceIds": [
+    "website"
+  ],
+  "websiteDomains": [
+    "123rummy.cash"
+  ],
+  "research": {
+    "level": "website",
+    "date": "2026-11-29",
+    "notes": "The website uses a template shared with several other apps in this directory (same layout, testimonials and Gamezy fantasy-cricket text)."
+  },
+  "referral": {
+    "url": "https://www.123rummy34.com/?code=HT9R6LUGDYN&t=1795062311",
+    "suppliedName": "123 Rummy",
+    "destinationBrand": "123Rummy",
+    "check": "match",
+    "checkedOn": "2026-11-29",
+    "conflict": null,
+    "note": null,
+    "enabled": true
+  },
+  "availabilitySourceIds": [
+    "website"
+  ]
+}

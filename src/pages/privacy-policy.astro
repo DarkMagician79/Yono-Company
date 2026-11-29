@@ -1,0 +1,95 @@
+---
+import DocLayout from '../layouts/DocLayout.astro';
+import { ANALYTICS_ENABLED, OWNER } from '../config/site';
+---
+<DocLayout
+  title="Privacy Policy – YonoCompany"
+  h1="Privacy Policy"
+  description="What data YonoCompany collects: hosting logs, contact form submissions, no cookies and no analytics. How it is used, shared and how to request deletion."
+  path="/privacy-policy/"
+  lede="This policy describes the data this website actually handles, based on how it is built and hosted."
+>
+  <h2>Summary</h2>
+  <ul>
+    <li>No accounts, no payments and no advertising trackers.</li>
+    <li>{ANALYTICS_ENABLED ? 'No cookies are set unless you accept analytics.' : 'No cookies are set by this website.'}</li>
+    <li>{ANALYTICS_ENABLED ? 'Google Analytics runs only if you accept it in the consent banner.' : 'No analytics or visitor-tracking tools are installed.'}</li>
+    <li>If you use the contact form, the details you enter are stored so we can reply.</li>
+  </ul>
+
+  <h2>Who is responsible</h2>
+  {
+    OWNER.operatorName ? (
+      <p>This website is operated by {OWNER.operatorName}, which is responsible for the data described here.</p>
+    ) : (
+      <p>The website operator responsible for this data will be named here. Until then, questions can be sent through the <a href="/contact/">contact form</a>.</p>
+    )
+  }
+
+  <h2>Data collected when you visit</h2>
+  <p>
+    The site is a set of static pages served by Netlify, our hosting provider. Like any web server, Netlify processes
+    technical data needed to deliver pages — such as your IP address, browser type and the page requested — and may keep it in
+    server logs for security and operations. Fonts, scripts and images are served from this website itself; your browser does
+    not contact third-party font or analytics services when you read a page.
+  </p>
+  <p>
+    Site search runs inside your browser using a search index downloaded from this website. What you type into search is not
+    sent to us.
+  </p>
+
+  <h2 id="analytics">Analytics</h2>
+  {
+    ANALYTICS_ENABLED ? (
+      <>
+        <p>
+          With your consent, this site uses Google Analytics 4 to count visits and see which pages are read. Google Analytics sets
+          cookies and sends information such as pages viewed, approximate location, device and browser type to Google, which
+          processes it under its own terms. If you decline, or make no choice, Google Analytics is not loaded.
+        </p>
+        <p>
+          Your choice is stored in your browser’s local storage. You can change it at any time with “Analytics settings” in the
+          site footer, or by clearing this site’s data in your browser.
+        </p>
+      </>
+    ) : (
+      <p>No analytics service is installed. If one is added, this section will be updated before it is switched on, and it will run only with your consent.</p>
+    )
+  }
+
+  <h2>Data collected through the contact form</h2>
+  <p>
+    The form asks for your name, e-mail address, a subject, the type of enquiry, your message and, optionally, an app name.
+    Submissions are processed and stored by Netlify Forms on our behalf, which may apply automated spam filtering to them.
+    We use this information only to read and respond to your message and to make corrections you request. We do not add you
+    to a mailing list and do not sell or share your details for marketing.
+  </p>
+
+  <h2>Retention</h2>
+  <p>
+    Contact form submissions are kept only as long as needed to handle your enquiry and any related correction, and then
+    deleted from the form dashboard. You can ask for earlier deletion at any time.
+  </p>
+
+  <h2>Your choices and rights</h2>
+  <p>
+    You can ask to see, correct or delete personal data you sent us through the contact form. Choose “Privacy or data request”
+    on the <a href="/contact/?topic=privacy">contact form</a>. We will need enough information to find your message — usually
+    the e-mail address you used.
+  </p>
+
+  <h2>Children</h2>
+  <p>This website is not directed at children, and we do not knowingly collect personal data from children.</p>
+
+  <h2>External links</h2>
+  <p>
+    Profiles and guides link to sources such as app stores and developer websites. Those sites have their own privacy
+    practices, which this policy does not cover.
+  </p>
+
+  <h2>Changes to this policy</h2>
+  <p>
+    If the way this site handles data changes — for example if analytics is added — this policy will be updated before the
+    change takes effect, and the date at the top of the page will change.
+  </p>
+</DocLayout>

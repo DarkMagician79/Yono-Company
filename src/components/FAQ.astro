@@ -1,0 +1,51 @@
+---
+/** Visible FAQ using native disclosure elements (works without JS, crawlable HTML). */
+interface Props {
+  items: { question: string; answer: string }[];
+  heading?: string;
+  id?: string;
+}
+const { items, heading = 'Frequently asked questions', id = 'faq' } = Astro.props;
+---
+{
+  items.length > 0 && (
+    <section aria-labelledby={id}>
+      <h2 id={id}>{heading}</h2>
+      <div class="mt-4 border-t border-rule">
+        {items.map((it) => (
+          <details class="faq-item">
+            <summary>
+              <h3>{it.question}</h3>
+            </summary>
+            <p>{it.answer}</p>
+          </details>
+        ))}
+      </div>
+    </section>
+  )
+}
+
+<style>
+  .faq-item { border-bottom: 1px solid var(--color-rule); }
+  .faq-item summary {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    min-height: 44px;
+    padding: 0.9rem 0;
+    cursor: pointer;
+    list-style: none;
+  }
+  .faq-item summary::-webkit-details-marker { display: none; }
+  .faq-item summary::after {
+    content: '+';
+    flex: none;
+    font-family: var(--font-display);
+    font-size: 1.4rem;
+    color: var(--color-primary);
+  }
+  .faq-item[open] summary::after { content: '−'; }
+  .faq-item h3 { margin: 0; font-size: 1.05rem; }
+  .faq-item p { margin: 0 0 1rem; max-width: var(--measure); }
+</style>

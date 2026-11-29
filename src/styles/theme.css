@@ -1,0 +1,116 @@
+/* ---------------------------------------------------------------
+   Visual theme layer (unlayered, refines global.css component classes).
+   - Dark forest band for every page hero, carrying the site's own
+     "ledger" motif: fine ruled lines, a gold base rule. No spotlight
+     glows, no glass blur, no gradient text.
+   - All colours come from the @theme tokens in global.css.
+   --------------------------------------------------------------- */
+:root {
+  --glass-line: rgb(255 255 255 / 0.14);
+  --shadow-card: 0 1px 2px rgb(18 61 50 / 0.06), 0 8px 24px -14px rgb(18 61 50 / 0.3);
+  --grad-primary: linear-gradient(180deg, var(--color-primary-hi) 0%, var(--color-primary) 100%);
+  --grad-gold: linear-gradient(180deg, var(--color-gold-hi) 0%, var(--color-gold-3) 100%);
+}
+
+/* ---------- Dark ledger band (every page's .ledger header) ---------- */
+.ledger {
+  position: relative;
+  isolation: isolate;
+  color: var(--color-on-dark);
+  background-color: var(--color-band);
+  background-image: linear-gradient(170deg, var(--color-band-hi) 0%, var(--color-band) 55%, var(--color-band-2) 100%);
+  border-bottom: 0 !important;
+  box-shadow: inset 0 -2px 0 color-mix(in srgb, var(--color-gold-2) 45%, transparent);
+}
+/* Ruled ledger lines, fading out toward the bottom so text sits on calm ground. */
+.ledger::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background-image: repeating-linear-gradient(to bottom, transparent 0 31px, rgb(255 255 255 / 0.05) 31px 32px);
+  mask-image: linear-gradient(to bottom, #000, transparent 75%);
+  pointer-events: none;
+}
+.ledger :is(h1, h2, h3, .text-forest, .text-ink) { color: var(--color-white); }
+.ledger .text-muted { color: var(--color-on-dark-muted); }
+.ledger .text-primary { color: var(--color-mint); }
+.ledger .text-rule-strong { color: rgb(255 255 255 / 0.35); }
+.ledger.ledger a:not(.btn):not(.chip) { color: var(--color-mint); }
+.ledger.ledger a:not(.btn):not(.chip):hover { color: var(--color-white); }
+.ledger.ledger .chip { color: var(--color-on-dark); background: rgb(255 255 255 / 0.06); border-color: var(--glass-line); }
+.ledger.ledger a.chip:hover { color: var(--color-white); border-color: var(--color-mint); }
+.ledger .bg-white { background: rgb(255 255 255 / 0.05); }
+.ledger .border-rule { border-color: var(--glass-line); }
+.ledger .field { border-color: transparent; box-shadow: 0 8px 24px -12px rgb(0 0 0 / 0.5); }
+.ledger.ledger .ref-note { color: var(--color-on-dark-muted); }
+.ledger :focus-visible { outline-color: var(--color-gold-2); }
+.ledger .app-icon { box-shadow: 0 0 0 1px rgb(255 255 255 / 0.18), 0 14px 34px -10px rgb(0 0 0 / 0.6); }
+.ledger.ledger .btn:not(.btn-quiet) { background: var(--grad-gold); border-color: var(--color-gold-3); color: var(--color-gold-ink); }
+.ledger.ledger .btn:not(.btn-quiet):hover { filter: brightness(1.06); }
+
+/* ---------- Buttons ---------- */
+.btn {
+  background: var(--grad-primary);
+  border-color: var(--color-primary);
+  box-shadow: 0 1px 0 rgb(255 255 255 / 0.18) inset, 0 6px 16px -8px rgb(18 82 63 / 0.6);
+  transition: background-color 0.15s, color 0.15s, box-shadow 0.2s, filter 0.15s, transform 0.15s;
+}
+.btn:hover { background: linear-gradient(180deg, var(--color-primary) 0%, var(--color-primary-dark) 100%); }
+.btn-quiet { background: transparent; box-shadow: none; }
+.btn-quiet:hover { background: var(--color-paper-2); }
+/* Referral "Visit website" button: gold, distinct from the green View details button. */
+.btn.btn-ref {
+  background: var(--grad-gold);
+  border-color: var(--color-gold-line);
+  color: var(--color-gold-ink);
+  box-shadow: 0 1px 0 rgb(255 255 255 / 0.5) inset, 0 6px 16px -9px rgb(150 112 40 / 0.7);
+}
+.btn.btn-ref:hover { color: var(--color-gold-ink); filter: brightness(1.05); }
+/* On cards the referral button is an outline, so "View details" stays the primary action. */
+.ref-card .btn.btn-ref {
+  background: var(--color-warn-bg);
+  border-color: var(--color-gold-line);
+  color: var(--color-gold-ink);
+  box-shadow: none;
+}
+.ref-card .btn.btn-ref:hover { background: color-mix(in srgb, var(--color-warn-bg) 65%, var(--color-gold-2)); filter: none; }
+
+/* ---------- Cards ---------- */
+.card { box-shadow: var(--shadow-card); }
+.app-card {
+  background: linear-gradient(180deg, var(--color-tint) 0, var(--color-white) 5.5rem) !important;
+  box-shadow: var(--shadow-card);
+  transition: transform var(--dur-2, 220ms) var(--ease-out, ease), box-shadow var(--dur-2, 220ms), border-color var(--dur-2, 220ms);
+}
+@media (hover: hover) {
+  .app-card:hover { border-color: rgb(25 107 85 / 0.4); }
+}
+.app-card .app-icon { box-shadow: 0 0 0 1px rgb(18 61 50 / 0.08), 0 8px 18px -10px rgb(18 61 50 / 0.55); }
+
+/* Tinted section surface (alternates with the plain paper sections). */
+.surface-tint {
+  background: linear-gradient(180deg, var(--color-tint-3) 0%, var(--color-tint-2) 100%);
+}
+
+/* Short gold rule under section headings. */
+.h-accent::after {
+  content: '';
+  display: block;
+  width: 2.5rem;
+  height: 3px;
+  margin-top: 0.6rem;
+  border-radius: 3px;
+  background: var(--color-gold);
+}
+
+/* ---------- Footer ---------- */
+footer.bg-forest {
+  background: linear-gradient(180deg, var(--color-band-hi), var(--color-band-2));
+  box-shadow: inset 0 2px 0 color-mix(in srgb, var(--color-gold-2) 45%, transparent);
+}
+
+/* ---------- Browser surfaces ---------- */
+::selection { background: var(--color-select); color: var(--color-forest); }
+.ledger ::selection, footer ::selection { background: var(--color-gold-2); color: var(--color-gold-ink); }
+html { accent-color: var(--color-primary); }

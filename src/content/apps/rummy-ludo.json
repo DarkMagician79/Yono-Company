@@ -1,0 +1,141 @@
+{
+  "slug": "rummy-ludo",
+  "name": "Rummy Ludo",
+  "aliases": [
+    "RummyLudo"
+  ],
+  "categories": [
+    "multi-game",
+    "rummy"
+  ],
+  "candidateCategories": [
+    "rummy"
+  ],
+  "summary": "Rummy Ludo (RummyLudo) is an Android app promoted at rummyludoofficial10.com, whose title offers an “Official APK for Rummy, Ludo & Slots”. The page is mostly images, lists rummy, Teen Patti, poker and Ludo tiles, and calls itself “Secure&Legal” without naming a company or licence.",
+  "publisher": null,
+  "packageName": null,
+  "operatingSystems": [
+    "Android"
+  ],
+  "version": null,
+  "releaseDate": null,
+  "availability": "available",
+  "businessModel": "real-money",
+  "networkRelationship": "commercial",
+  "iconAsset": "rummy-ludo",
+  "iconApproved": true,
+  "screenshots": [],
+  "features": [
+    {
+      "text": "Game tiles shown on its website: Rummy, Teen Patti, Texas Poker, Domino, Ludo, Dragon & Tiger, Andar Bahar and Up Down. The site says it offers “over 60+ Games”.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "The website has a single download button and contact links (Telegram, WhatsApp, live chat); it does not describe an iOS or app-store version.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "Promotional text on the website: “Play over 60+ Games and Win Cash”, “Get 100 Bonus” and “Cashback”.",
+      "sourceIds": [
+        "website"
+      ]
+    }
+  ],
+  "permissions": [],
+  "versionHistory": [],
+  "risks": [
+    {
+      "text": "Rummy Ludo’s website promises cash wins and cashback, which indicates real-money play. Real-money gaming carries a risk of losing money and may be restricted or prohibited where you live.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "The website names no operating company, licence, address or e-mail address.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "The same page layout and wording appear on several other app websites under different names, so the page itself says little about who runs this app.",
+      "sourceIds": [
+        "website"
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is rummyludoofficial10.com the official Rummy Ludo site?",
+      "answer": "It calls itself official, but the “10” in the address suggests one of a series of domains, and the page names no operator. We could not verify which address, if any, is authoritative."
+    },
+    {
+      "question": "What does the “Secure&Legal” label mean?",
+      "answer": "The website does not support it with a licence number, regulator or company details."
+    }
+  ],
+  "relatedAppIds": [
+    "ok-rummy",
+    "bingo-101",
+    "love-rummy"
+  ],
+  "sources": [
+    {
+      "id": "website",
+      "url": "https://rummyludoofficial10.com/",
+      "title": "Download RummyLudo App | Official APK for Rummy, Ludo & Slots",
+      "publisher": "Self-described app website (operator not independently verified)",
+      "sourceType": "app-website",
+      "accessed": "2026-11-29",
+      "supports": "Title, game tiles, “Play over 60+ Games and Win Cash”, “Users Secure&Legal”; no operator, licence or address stated."
+    },
+    {
+      "id": "prosafebet",
+      "url": "https://prosafebet.com/casinos",
+      "title": "Pro Safe Bet – online casinos list",
+      "publisher": "Pro Safe Bet (gambling affiliate directory)",
+      "sourceType": "directory",
+      "accessed": "2026-11-29",
+      "supports": "Lists \"RummyLudo\" among its \"online casino\" entries; no website domain is shown for it on the list page."
+    }
+  ],
+  "sourceConflicts": [],
+  "lastVerified": "2026-11-29",
+  "dateModified": "2026-11-29",
+  "reviewedBy": "YonoCompany Editorial Team",
+  "status": "published",
+  "editorNotes": [
+    "Scaffolded from icons/Rummy ludo.webp. Name is a filename-derived candidate; confirm the exact name from an official source.",
+    "Researched 2026-11-29 from the app's own website (Google Play excluded by owner instruction). Before publishing: re-open each source, confirm identity, disclose networkRelationship, set reviewedBy/lastVerified, confirm icon rights.",
+    "Researched 2026-11-29 (round 1) from the app's own website. Before publishing: re-open each source, confirm identity, set reviewedBy/lastVerified, confirm icon rights.",
+    "Researched 2026-11-29 (round 1) from the app's own website. Verified by the site owner on 2026-11-29 from the staging copy and published as reviewed by YonoCompany Editorial Team."
+  ],
+  "statedOperator": null,
+  "businessModelSourceIds": [
+    "website"
+  ],
+  "websiteDomains": [
+    "rummyludoofficial10.com"
+  ],
+  "research": {
+    "level": "website",
+    "date": "2026-11-29",
+    "notes": "The website uses a “Join in …! Play over 60+ Games and Win Cash” template shared with several other apps in this directory."
+  },
+  "referral": {
+    "url": "https://rummyludo6.download/?code=FT88E4VEJQ6&t=1795063266",
+    "suppliedName": "Rummy Ludo",
+    "destinationBrand": "RummyLudo",
+    "check": "match",
+    "checkedOn": "2026-11-29",
+    "conflict": null,
+    "note": "Landing page is an APK download page (.download domain). Linked as a website, never as a download.",
+    "enabled": true
+  },
+  "availabilitySourceIds": [
+    "website"
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "slug": "win-rummy",
+  "name": "Win Rummy",
+  "aliases": [
+    "WinRummy"
+  ],
+  "categories": [
+    "multi-game",
+    "rummy"
+  ],
+  "candidateCategories": [
+    "rummy"
+  ],
+  "summary": "Win Rummy is a card-game app promoted at winrummy.bet — a .bet domain, which itself signals a betting product. The page offers rummy, Teen Patti, poker and Ludo tiles, a welcome bonus and cashback, and names no operator; its layout is identical to the Bingo 101 website.",
+  "publisher": null,
+  "packageName": null,
+  "operatingSystems": [
+    "Android"
+  ],
+  "version": null,
+  "releaseDate": null,
+  "availability": "unknown",
+  "businessModel": "real-money",
+  "networkRelationship": "commercial",
+  "iconAsset": "winrummy",
+  "iconApproved": true,
+  "screenshots": [],
+  "features": [
+    {
+      "text": "Game tiles shown on its website: Rummy, Teen Patti, Texas Poker, Domino, Ludo, Dragon & Tiger, Andar Bahar and Up Down. The site says it offers “over 60+ Games”.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "The website has a single download button and contact links (Telegram, WhatsApp, live chat); it does not describe an iOS or app-store version.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "Promotional text on the website: “Play over 60+ Games and Win Cash”, “Get 100 Bonus” and “Cashback”.",
+      "sourceIds": [
+        "website"
+      ]
+    }
+  ],
+  "permissions": [],
+  "versionHistory": [],
+  "risks": [
+    {
+      "text": "Win Rummy’s website promises cash wins and cashback, which indicates real-money play. Real-money gaming carries a risk of losing money and may be restricted or prohibited where you live.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "The website names no operating company, licence, address or e-mail address.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "The same page layout and wording appear on several other app websites under different names, so the page itself says little about who runs this app.",
+      "sourceIds": [
+        "website"
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Why is Win Rummy’s website on a .bet domain?",
+      "answer": "The .bet ending is a generic top-level domain intended for betting businesses. It does not by itself indicate a licence."
+    },
+    {
+      "question": "Can I download Win Rummy from its website?",
+      "answer": "When we checked, the download button on winrummy.bet did not link to a file. YonoCompany does not provide download links."
+    }
+  ],
+  "relatedAppIds": [
+    "ok-rummy",
+    "bingo-101",
+    "top-rummy"
+  ],
+  "sources": [
+    {
+      "id": "website",
+      "url": "https://winrummy.bet/",
+      "title": "Win Rummy – “Join in Win Rummy!”",
+      "publisher": "Self-described app website (operator not independently verified)",
+      "sourceType": "app-website",
+      "accessed": "2026-11-29",
+      "supports": "Game tiles, “Play over 60+ Games and Win Cash”, “Get 100 Bonus”, “Cashback”; download button not linked; no operator stated."
+    },
+    {
+      "id": "prosafebet",
+      "url": "https://prosafebet.com/casinos",
+      "title": "Pro Safe Bet – online casinos list",
+      "publisher": "Pro Safe Bet (gambling affiliate directory)",
+      "sourceType": "directory",
+      "accessed": "2026-11-29",
+      "supports": "Lists \"WINRUMMY\" among its \"online casino\" entries; no website domain is shown for it on the list page."
+    }
+  ],
+  "sourceConflicts": [],
+  "lastVerified": "2026-11-29",
+  "dateModified": "2026-11-29",
+  "reviewedBy": "YonoCompany Editorial Team",
+  "status": "published",
+  "editorNotes": [
+    "Scaffolded from icons/Winrummy.png. Name is a filename-derived candidate; confirm the exact name from an official source.",
+    "Researched 2026-11-29 from the app's own website (Google Play excluded by owner instruction). Before publishing: re-open each source, confirm identity, disclose networkRelationship, set reviewedBy/lastVerified, confirm icon rights.",
+    "Researched 2026-11-29 (round 1) from the app's own website. Before publishing: re-open each source, confirm identity, set reviewedBy/lastVerified, confirm icon rights.",
+    "Researched 2026-11-29 (round 1) from the app's own website. Verified by the site owner on 2026-11-29 from the staging copy and published as reviewed by YonoCompany Editorial Team."
+  ],
+  "statedOperator": null,
+  "businessModelSourceIds": [
+    "website"
+  ],
+  "websiteDomains": [
+    "winrummy.bet"
+  ],
+  "research": {
+    "level": "website",
+    "date": "2026-11-29",
+    "notes": "The website uses a “Join in …! Play over 60+ Games and Win Cash” template shared with several other apps in this directory."
+  },
+  "referral": {
+    "url": "https://www.winrummy42.com/?code=8JT6JT4NEJE&t=1795063538",
+    "suppliedName": "WINRUMMY",
+    "destinationBrand": "Win Rummy",
+    "check": "match",
+    "checkedOn": "2026-11-29",
+    "conflict": null,
+    "note": null,
+    "enabled": true
+  },
+  "availabilitySourceIds": []
+}

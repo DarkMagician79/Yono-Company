@@ -1,0 +1,69 @@
+---
+import { appIcon, monogram, type App } from '../lib/applications';
+
+interface Props {
+  app: App;
+  size: 48 | 56 | 64 | 96 | 128;
+  /** Use alt="" when the app name is rendered next to the icon. */
+  decorative?: boolean;
+  priority?: boolean;
+  /** Shared-element name for cross-page view transitions (card icon ↔ profile header icon). */
+  transitionName?: string;
+  /** Use this image as the site-search result thumbnail (Pagefind). */
+  searchImage?: boolean;
+}
+const { app, size, decorative = true, priority = false, transitionName, searchImage = false } = Astro.props;
+const vt = transitionName ? `view-transition-name:${transitionName};view-transition-class:app-icon;` : '';
+const variants = appIcon(app);
+const best = variants ? (variants.find((v) => v.size >= size * 2) ?? variants.at(-1)!) : null;
+const srcset = variants?.map((v) => `${v.src} ${v.size}w`).join(', ');
+---
+{
+  best ? (
+    <img
+      src={best.src}
+      srcset={srcset}
+      sizes={`${size}px`}
+      width={size}
+      height={size}
+      alt={decorative ? '' : `${app.name} application icon`}
+      loading={priority ? 'eager' : 'lazy'}
+      fetchpriority={priority ? 'high' : undefined}
+      decoding="async"
+      class="app-icon"
+      style={`width:${size}px;height:${size}px;${vt}`}
+      data-pagefind-meta={searchImage ? 'image[src], image_alt[alt]' : undefined}
+    />
+  ) : (
+    <span
+      class="app-icon monogram"
+      style={`width:${size}px;height:${size}px;font-size:${Math.round(size * 0.36)}px;${vt}`}
+      role={decorative ? undefined : 'img'}
+      aria-label={decorative ? undefined : `${app.name} (no approved icon)`}
+      aria-hidden={decorative ? 'true' : undefined}
+    >
+      {monogram(app.name)}
+    </span>
+  )
+}
+
+<style>
+  .app-icon {
+    flex: none;
+    display: inline-grid;
+    place-items: center;
+    border-radius: 22%;
+    background: var(--color-paper-2);
+    box-shadow: 0 0 0 1px rgb(18 61 50 / 0.1);
+    object-fit: cover;
+  }
+  .monogram {
+    background: var(--color-white);
+    color: var(--color-forest);
+    font-family: var(--font-display);
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    box-shadow: inset 0 0 0 1.5px var(--color-rule-strong);
+    background-image: repeating-linear-gradient(to bottom, transparent 0 7px, rgb(18 61 50 / 0.05) 7px 8px);
+  }
+</style>

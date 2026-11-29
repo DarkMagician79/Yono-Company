@@ -1,0 +1,1922 @@
+{
+  "101z": {
+    "slug": "101z",
+    "source": "icons/101z.webp",
+    "alternates": [],
+    "sourceWidth": 190,
+    "sourceHeight": 190,
+    "hasAlpha": true,
+    "blocked": false,
+    "variants": [
+      {
+        "size": 64,
+        "src": "/images/apps/101z-64.webp"
+      },
+      {
+        "size": 128,
+        "src": "/images/apps/101z-128.webp"
+      }
+    ],
+    "identityNote": null,
+    "needsReview": false
+  },
+  "123rummy": {
+    "slug": "123rummy",
+    "source": "icons/123Rummy.png",
+    "alternates": [],
+    "sourceWidth": 512,
+    "sourceHeight": 512,
+    "hasAlpha": true,
+    "blocked": false,
+    "variants": [
+      {
+        "size": 64,
+        "src": "/images/apps/123rummy-64.webp"
+      },
+      {
+        "size": 128,
+        "src": "/images/apps/123rummy-128.webp"
+      },
+      {
+        "size": 256,
+        "src": "/images/apps/123rummy-256.webp"
+      }
+    ],
+    "identityNote": null,
+    "needsReview": false
+  },
+  "567-slots": {
+    "slug": "567-slots",
+    "source": "icons/567 Slots.webp",
+    "alternates": [],
+    "sourceWidth": 200,
+    "sourceHeight": 200,
+    "hasAlpha": true,
+    "blocked": false,
+    "variants": [
+      {
+        "size": 64,
+        "src": "/images/apps/567-slots-64.webp"
+      },
+      {
+        "size": 128,
+        "src": "/images/apps/567-slots-128.webp"
+      }
+    ],
+    "identityNote": null,
+    "needsReview": false
+  },
+  "777game": {
+    "slug": "777game",
+    "source": "icons/777Game.webp",
+    "alternates": [],
+    "sourceWidth": 600,
+    "sourceHeight": 600,
+    "hasAlpha": true,
+    "blocked": false,
+    "variants": [
+      {
+        "size": 64,
+        "src": "/images/apps/777game-64.webp"
+      },
+      {
+        "size": 128,
+        "src": "/images/apps/777game-128.webp"
+      },
+      {
+        "size": 256,
+        "src": "/images/apps/777game-256.webp"
+      }
+    ],
+    "identityNote": null,
+    "needsReview": false
+  },
+  "789-jackpot": {
+    "slug": "789-jackpot",
+    "source": "icons/789 Jackpot.webp",
+    "alternates": [],
+    "sourceWidth": 190,
+    "sourceHeight": 190,
+    "hasAlpha": true,
+    "blocked": false,
+    "variants": [
+      {
+        "size": 64,
+        "src": "/images/apps/789-jackpot-64.webp"
+      },
+      {
+        "size": 128,
+        "src": "/images/apps/789-jackpot-128.webp"
+      }
+    ],
+    "identityNote": null,
+    "needsReview": false
+  },
+  "abc-rummy": {
+    "slug": "abc-rummy",
+    "source": "icons/ABC Rummy.webp",
+    "alternates": [],
+    "sourceWidth": 190,
+    "sourceHeight": 190,
+    "hasAlpha": true,
+    "blocked": false,
+    "variants": [
+      {
+        "size": 64,
+        "src": "/images/apps/abc-rummy-64.webp"
+      },
+      {
+        "size": 128,
+        "src": "/images/apps/abc-rummy-128.webp"
+      }
+    ],
+    "identityNote": null,
+    "needsReview": false
+  },
+  "bet-213": {
+    "slug": "bet-213",
+    "source": "icons/Bet 213.webp",
+    "alternates": [],
+    "sourceWidth": 190,
+    "sourceHeight": 190,
+    "hasAlpha": true,
+    "blocked": false,
+    "variants": [
+      {
+        "size": 64,
+        "src": "/images/apps/bet-213-64.webp"
+      },
+      {
+        "size": 128,
+        "src": "/images/apps/bet-213-128.webp"
+      }
+    ],
+    "identityNote": null,
+    "needsReview": false
+  },
+  "bingo-101": {
+    "slug": "bingo-101",
+    "source": "icons/Bingo 101.webp",
+    "alternates": [],
+    "sourceWidth": 190,
+    "sourceHeight": 190,
+    "hasAlpha": true,
+    "blocked": false,
+    "variants": [
+      {
+        "size": 64,
+        "src": "/images/apps/bingo-101-64.webp"
+      },
+      {
+        "size": 128,
+        "src": "/images/apps/bingo-101-128.webp"
+      }
+    ],
+    "identityNote": null,
+    "needsReview": false
+  },
+  "boss-rummy": {
+    "slug": "boss-rummy",
+    "source": "icons/Boss-Rummy.webp",
+    "alternates": [],
+    "sourceWidth": 2000,
+    "sourceHeight": 2000,
+    "hasAlpha": false,
+    "blocked": false,
+    "variants": [
+      {
+        "size": 64,
+        "src": "/images/apps/boss-rummy-64.webp"
+      },
+      {
+        "size": 128,
+        "src": "/images/apps/boss-rummy-128.webp"
+      },
+      {
+        "size": 256,
+        "src": "/images/apps/boss-rummy-256.webp"
+      }
+    ],
+    "identityNote": null,
+    "needsReview": false
+  },
+  "cash-rummy": {
+    "slug": "cash-rummy",
+    "source": "icons/Cash Rummy.png",
+    "alternates": [],
+    "sourceWidth": 1024,
+    "sourceHeight": 1024,
+    "hasAlpha": true,
+    "blocked": false,
+    "variants": [
+      {
+        "size": 64,
+        "src": "/images/apps/cash-rummy-64.webp"
+      },
+      {
+        "size": 128,
+        "src": "/images/apps/cash-rummy-128.webp"
+      },
+      {
+        "size": 256,
+        "src": "/images/apps/cash-rummy-256.webp"
+      }
+    ],
+    "identityNote": null,
+    "needsReview": false
+  },
+  "club-inr": {
+    "slug": "club-inr",
+    "source": "icons/Club INR.webp",
+    "alternates": [],
+    "sourceWidth": 190,
+    "sourceHeight": 190,
+    "hasAlpha": true,
+    "blocked": false,
+    "variants": [
+      {
+        "size": 64,
+        "src": "/images/apps/club-inr-64.webp"
+      },
+      {
+        "size": 128,
+        "src": "/images/apps/club-inr-128.webp"
+      }
+    ],
+    "identityNote": null,
+    "needsReview": false
+  },
+  "diwa777": {
+    "slug": "diwa777",
+    "source": "icons/Diwa777.jpg",
+    "alternates": [],
+    "sourceWidth": 640,
+    "sourceHeight": 640,
+    "hasAlpha": false,
+    "blocked": false,
+    "variants": [
+      {
+        "size": 64,
+        "src": "/images/apps/diwa777-64.webp"
+      },
+      {
+        "size": 128,
+        "src": "/images/apps/diwa777-128.webp"
+      },
+      {
+        "size": 256,
+        "src": "/images/apps/diwa777-256.webp"
+      }
+    ],
+    "identityNote": null,
+    "needsReview": false
+  },
+  "diwaace": {
+    "slug": "diwaace",
+    "source": "icons/dIWAACE.jpg",
+    "alternates": [],
+    "sourceWidth": 640,
+    "sourceHeight": 640,
+    "hasAlpha": false,
+    "blocked": false,
+    "variants": [
+      {
+        "size": 64,
+        "src": "/images/apps/diwaace-64.webp"
+      },
+      {
+        "size": 128,
+        "src": "/images/apps/diwaace-128.webp"
+      },
+      {
+        "size": 256,
+        "src": "/images/apps/diwaace-256.webp"
+      }
+    ],
+    "identityNote": null,
+    "needsReview": false
+  },
+  "diwabonus": {
+    "slug": "diwabonus",
+    "source": "icons/Diwabonus.jpg",
+    "alternates": [],
+    "sourceWidth": 640,
+    "sourceHeight": 640,
+    "hasAlpha": false,
+    "blocked": false,
+    "variants": [
+      {
+        "size": 64,
+        "src": "/images/apps/diwabonus-64.webp"
+      },
+      {
+        "size": 128,
+        "src": "/images/apps/diwabonus-128.webp"
+      },
+      {
+        "size": 256,
+        "src": "/images/apps/diwabonus-256.webp"
+      }
+    ],
+    "identityNote": null,
+    "needsReview": false
+  },
+  "diwafun": {
+    "slug": "diwafun",
+    "source": "icons/diwafun.jpg",
+    "alternates": [],
+    "sourceWidth": 640,
+    "sourceHeight": 640,
+    "hasAlpha": false,
+    "blocked": false,
+    "variants": [
+      {
+        "size": 64,
+        "src": "/images/apps/diwafun-64.webp"
+      },
+      {
+        "size": 128,
+        "src": "/images/apps/diwafun-128.webp"
+      },
+      {
+        "size": 256,
+        "src": "/images/apps/diwafun-256.webp"
+      }
+    ],
+    "identityNote": null,
+    "needsReview": false
+  },
+  "diwagame": {
+    "slug": "diwagame",
+    "source": "icons/Diwagame.jpg",
+    "alternates": [],
+    "sourceWidth": 640,
+    "sourceHeight": 640,
+    "hasAlpha": false,
+    "blocked": false,
+    "variants": [
+      {
+        "size": 64,
+        "src": "/images/apps/diwagame-64.webp"
+      },
+      {
+        "size": 128,
+        "src": "/images/apps/diwagame-128.webp"
+      },
+      {
+        "size": 256,
+        "src": "/images/apps/diwagame-256.webp"
+      }
+    ],
+    "identityNote": null,
+    "needsReview": false
+  },
+  "diwaking": {
+    "slug": "diwaking",
+    "source": "icons/Diwaking.jpg",
+    "alternates": [],
+    "sourceWidth": 640,
+    "sourceHeight": 640,
+    "hasAlpha": false,
+    "blocked": false,
+    "variants": [
+      {
+        "size": 64,
+        "src": "/images/apps/diwaking-64.webp"
+      },
+      {
+        "size": 128,
+        "src": "/images/apps/diwaking-128.webp"
+      },
+      {
+        "size": 256,
+        "src": "/images/apps/diwaking-256.webp"
+      }
+    ],
+    "identityNote": null,
+    "needsReview": false
+  },
+  "diwalucky": {
+    "slug": "diwalucky",
+    "source": "icons/diwalucky.jpg",
+    "alternates": [],
+    "sourceWidth": 640,
+    "sourceHeight": 640,
+    "hasAlpha": false,
+    "blocked": false,
+    "variants": [
+      {
+        "size": 64,
+        "src": "/images/apps/diwalucky-64.webp"
+      },
+      {
+        "size": 128,
+        "src": "/images/apps/diwalucky-128.webp"
+      },
+      {
+        "size": 256,
+        "src": "/images/apps/diwalucky-256.webp"
+      }
+    ],
+    "identityNote": null,
+    "needsReview": false
+  },
+  "diwaok": {
+    "slug": "diwaok",
+    "source": "icons/Diwaok.jpg",
+    "alternates": [],
+    "sourceWidth": 640,
+    "sourceHeight": 640,
+    "hasAlpha": false,
+    "blocked": false,
+    "variants": [
+      {
+        "size": 64,
+        "src": "/images/apps/diwaok-64.webp"
+      },
+      {
+        "size": 128,
+        "src": "/images/apps/diwaok-128.webp"
+      },
+      {
+        "size": 256,
+        "src": "/images/apps/diwaok-256.webp"
+      }
+    ],
+    "identityNote": null,
+    "needsReview": false
+  },
+  "diwaplay": {
+    "slug": "diwaplay",
+    "source": "icons/DiwaPlay.jpg",
+    "alternates": [],
+    "sourceWidth": 640,
+    "sourceHeight": 640,
+    "hasAlpha": false,
+    "blocked": false,
+    "variants": [
+      {
+        "size": 64,
+        "src": "/images/apps/diwaplay-64.webp"
+      },
+      {
+        "size": 128,
+        "src": "/images/apps/diwaplay-128.webp"
+      },
+      {
+        "size": 256,
+        "src": "/images/apps/diwaplay-256.webp"
+      }
+    ],
+    "identityNote": null,
+    "needsReview": false
+  },
+  "diwarummy": {
+    "slug": "diwarummy",
+    "source": "icons/Diwarummy.jpg",
+    "alternates": [],
+    "sourceWidth": 640,
+    "sourceHeight": 640,
+    "hasAlpha": false,
+    "blocked": false,
+    "variants": [
+      {
+        "size": 64,
+        "src": "/images/apps/diwarummy-64.webp"
+      },
+      {
+        "size": 128,
+        "src": "/images/apps/diwarummy-128.webp"
+      },
+      {
+        "size": 256,
+        "src": "/images/apps/diwarummy-256.webp"
+      }
+    ],
+    "identityNote": null,
+    "needsReview": false
+  },
+  "diwaslot": {
+    "slug": "diwaslot",
+    "source": "icons/Diwaslot.jpg",
+    "alternates": [],
+    "sourceWidth": 640,
+    "sourceHeight": 640,
+    "hasAlpha": false,
+    "blocked": false,
+    "variants": [
+      {
+        "size": 64,
+        "src": "/images/apps/diwaslot-64.webp"
+      },
+      {
+        "size": 128,
+        "src": "/images/apps/diwaslot-128.webp"
+      },
+      {
+        "size": 256,
+        "src": "/images/apps/diwaslot-256.webp"
+      }
+    ],
+    "identityNote": null,
+    "needsReview": false
+  },
+  "diwaspin": {
+    "slug": "diwaspin",
+    "source": "icons/DiwaSpin.jpg",
+    "alternates": [],
+    "sourceWidth": 640,
+    "sourceHeight": 640,
+    "hasAlpha": false,
+    "blocked": false,
+    "variants": [
+      {
+        "size": 64,
+        "src": "/images/apps/diwaspin-64.webp"
+      },
+      {
+        "size": 128,
+        "src": "/images/apps/diwaspin-128.webp"
+      },
+      {
+        "size": 256,
+        "src": "/images/apps/diwaspin-256.webp"
+      }
+    ],
+    "identityNote": null,
+    "needsReview": false
+  },
+  "diwatop": {
+    "slug": "diwatop",
+    "source": "icons/DiwaTop.jpg",
+    "alternates": [],
+    "sourceWidth": 640,
+    "sourceHeight": 640,
+    "hasAlpha": false,
+    "blocked": false,
+    "variants": [
+      {
+        "size": 64,
+        "src": "/images/apps/diwatop-64.webp"
+      },
+      {
+        "size": 128,
+        "src": "/images/apps/diwatop-128.webp"
+      },
+      {
+        "size": 256,
+        "src": "/images/apps/diwatop-256.webp"
+      }
+    ],
+    "identityNote": null,
+    "needsReview": false
+  },
+  "diwavip": {
+    "slug": "diwavip",
+    "source": "icons/DiwaVIP.jpg",
+    "alternates": [],
+    "sourceWidth": 640,
+    "sourceHeight": 640,
+    "hasAlpha": false,
+    "blocked": false,
+    "variants": [
+      {
+        "size": 64,
+        "src": "/images/apps/diwavip-64.webp"
+      },
+      {
+        "size": 128,
+        "src": "/images/apps/diwavip-128.webp"
+      },
+      {
+        "size": 256,
+        "src": "/images/apps/diwavip-256.webp"
+      }
+    ],
+    "identityNote": null,
+    "needsReview": false
+  },
+  "diwawin": {
+    "slug": "diwawin",
+    "source": "icons/Diwawin.jpg",
+    "alternates": [],
+    "sourceWidth": 640,
+    "sourceHeight": 640,
+    "hasAlpha": false,
+    "blocked": false,
+    "variants": [
+      {
+        "size": 64,
+        "src": "/images/apps/diwawin-64.webp"
+      },
+      {
+        "size": 128,
+        "src": "/images/apps/diwawin-128.webp"
+      },
+      {
+        "size": 256,
+        "src": "/images/apps/diwawin-256.webp"
+      }
+    ],
+    "identityNote": null,
+    "needsReview": false
+  },
+  "diwawow": {
+    "slug": "diwawow",
+    "source": "icons/Diwawow.jpg",
+    "alternates": [],
+    "sourceWidth": 640,
+    "sourceHeight": 640,
+    "hasAlpha": false,
+    "blocked": false,
+    "variants": [
+      {
+        "size": 64,
+        "src": "/images/apps/diwawow-64.webp"
+      },
+      {
+        "size": 128,
+        "src": "/images/apps/diwawow-128.webp"
+      },
+      {
+        "size": 256,
+        "src": "/images/apps/diwawow-256.webp"
+      }
+    ],
+    "identityNote": null,
+    "needsReview": false
+  },
+  "diwax": {
+    "slug": "diwax",
+    "source": "icons/DiwaX.jpg",
+    "alternates": [],
+    "sourceWidth": 640,
+    "sourceHeight": 640,
+    "hasAlpha": false,
+    "blocked": false,
+    "variants": [
+      {
+        "size": 64,
+        "src": "/images/apps/diwax-64.webp"
+      },
+      {
+        "size": 128,
+        "src": "/images/apps/diwax-128.webp"
+      },
+      {
+        "size": 256,
+        "src": "/images/apps/diwax-256.webp"
+      }
+    ],
+    "identityNote": null,
+    "needsReview": false
+  },
+  "game-rummy": {
+    "slug": "game-rummy",
+    "source": "icons/Game Rummy.webp",
+    "alternates": [],
+    "sourceWidth": 190,
+    "sourceHeight": 190,
+    "hasAlpha": true,
+    "blocked": false,
+    "variants": [
+      {
+        "size": 64,
+        "src": "/images/apps/game-rummy-64.webp"
+      },
+      {
+        "size": 128,
+        "src": "/images/apps/game-rummy-128.webp"
+      }
+    ],
+    "identityNote": null,
+    "needsReview": false
+  },
+  "gogo-rummy": {
+    "slug": "gogo-rummy",
+    "source": "icons/Gogo Rummy.webp",
+    "alternates": [],
+    "sourceWidth": 190,
+    "sourceHeight": 190,
+    "hasAlpha": true,
+    "blocked": false,
+    "variants": [
+      {
+        "size": 64,
+        "src": "/images/apps/gogo-rummy-64.webp"
+      },
+      {
+        "size": 128,
+        "src": "/images/apps/gogo-rummy-128.webp"
+      }
+    ],
+    "identityNote": null,
+    "needsReview": false
+  },
+  "goodslots": {
+    "slug": "goodslots",
+    "source": "icons/Goodslots.jpg",
+    "alternates": [],
+    "sourceWidth": 640,
+    "sourceHeight": 640,
+    "hasAlpha": false,
+    "blocked": false,
+    "variants": [
+      {
+        "size": 64,
+        "src": "/images/apps/goodslots-64.webp"
+      },
+      {
+        "size": 128,
+        "src": "/images/apps/goodslots-128.webp"
+      },
+      {
+        "size": 256,
+        "src": "/images/apps/goodslots-256.webp"
+      }
+    ],
+    "identityNote": null,
+    "needsReview": false
+  },
+  "hi-rummy": {
+    "slug": "hi-rummy",
+    "source": "icons/Hi Rummy.webp",
+    "alternates": [],
+    "sourceWidth": 190,
+    "sourceHeight": 190,
+    "hasAlpha": true,
+    "blocked": false,
+    "variants": [
+      {
+        "size": 64,
+        "src": "/images/apps/hi-rummy-64.webp"
+      },
+      {
+        "size": 128,
+        "src": "/images/apps/hi-rummy-128.webp"
+      }
+    ],
+    "identityNote": null,
+    "needsReview": false
+  },
+  "hindi777": {
+    "slug": "hindi777",
+    "source": "icons/Hindi777.webp",
+    "alternates": [],
+    "sourceWidth": 500,
+    "sourceHeight": 500,
+    "hasAlpha": false,
+    "blocked": false,
+    "variants": [
+      {
+        "size": 64,
+        "src": "/images/apps/hindi777-64.webp"
+      },
+      {
+        "size": 128,
+        "src": "/images/apps/hindi777-128.webp"
+      },
+      {
+        "size": 256,
+        "src": "/images/apps/hindi777-256.webp"
+      }
+    ],
+    "identityNote": null,
+    "needsReview": false
+  },
+  "ind-bingo": {
+    "slug": "ind-bingo",
+    "source": "icons/Ind Bingo.webp",
+    "alternates": [],
+    "sourceWidth": 190,
+    "sourceHeight": 190,
+    "hasAlpha": true,
+    "blocked": false,
+    "variants": [
+      {
+        "size": 64,
+        "src": "/images/apps/ind-bingo-64.webp"
+      },
+      {
+        "size": 128,
+        "src": "/images/apps/ind-bingo-128.webp"
+      }
+    ],
+    "identityNote": null,
+    "needsReview": false
+  },
+  "ind-club": {
+    "slug": "ind-club",
+    "source": "icons/Ind Club.webp",
+    "alternates": [],
+    "sourceWidth": 190,
+    "sourceHeight": 190,
+    "hasAlpha": true,
+    "blocked": false,
+    "variants": [
+      {
+        "size": 64,
+        "src": "/images/apps/ind-club-64.webp"
+      },
+      {
+        "size": 128,
+        "src": "/images/apps/ind-club-128.webp"
+      }
+    ],
+    "identityNote": null,
+    "needsReview": false
+  },
+  "ind-rummy": {
+    "slug": "ind-rummy",
+    "source": "icons/Ind Rummy.webp",
+    "alternates": [],
+    "sourceWidth": 190,
+    "sourceHeight": 190,
+    "hasAlpha": true,
+    "blocked": false,
+    "variants": [
+      {
+        "size": 64,
+        "src": "/images/apps/ind-rummy-64.webp"
+      },
+      {
+        "size": 128,
+        "src": "/images/apps/ind-rummy-128.webp"
+      }
+    ],
+    "identityNote": null,
+    "needsReview": false
+  },
+  "ind-slots": {
+    "slug": "ind-slots",
+    "source": "icons/Ind Slots.webp",
+    "alternates": [],
+    "sourceWidth": 190,
+    "sourceHeight": 190,
+    "hasAlpha": true,
+    "blocked": false,
+    "variants": [
+      {
+        "size": 64,
+        "src": "/images/apps/ind-slots-64.webp"
+      },
+      {
+        "size": 128,
+        "src": "/images/apps/ind-slots-128.webp"
+      }
+    ],
+    "identityNote": null,
+    "needsReview": false
+  },
+  "inr-rummy": {
+    "slug": "inr-rummy",
+    "source": "icons/INR-Rummy.webp",
+    "alternates": [],
+    "sourceWidth": 1024,
+    "sourceHeight": 1024,
+    "hasAlpha": true,
+    "blocked": false,
+    "variants": [
+      {
+        "size": 64,
+        "src": "/images/apps/inr-rummy-64.webp"
+      },
+      {
+        "size": 128,
+        "src": "/images/apps/inr-rummy-128.webp"
+      },
+      {
+        "size": 256,
+        "src": "/images/apps/inr-rummy-256.webp"
+      }
+    ],
+    "identityNote": null,
+    "needsReview": false
+  },
+  "jaiho-777": {
+    "slug": "jaiho-777",
+    "source": "icons/Jaiho 777.png",
+    "alternates": [
+      "icons/Jahio 777.webp"
+    ],
+    "sourceWidth": 1024,
+    "sourceHeight": 1024,
+    "hasAlpha": true,
+    "blocked": false,
+    "variants": [
+      {
+        "size": 64,
+        "src": "/images/apps/jaiho-777-64.webp"
+      },
+      {
+        "size": 128,
+        "src": "/images/apps/jaiho-777-128.webp"
+      },
+      {
+        "size": 256,
+        "src": "/images/apps/jaiho-777-256.webp"
+      }
+    ],
+    "identityNote": "Jahio 777.webp: Two different artworks exist for 'Jaiho 777' (Jaiho 777.png and Jahio 777.webp). Confirm which is current before approval.",
+    "needsReview": true
+  },
+  "jaiho-arcade": {
+    "slug": "jaiho-arcade",
+    "source": "icons/Jaiho Arcade.webp",
+    "alternates": [
+      "icons/Jaiho-Arcade.webp"
+    ],
+    "sourceWidth": 190,
+    "sourceHeight": 190,
+    "hasAlpha": true,
+    "blocked": false,
+    "variants": [
+      {
+        "size": 64,
+        "src": "/images/apps/jaiho-arcade-64.webp"
+      },
+      {
+        "size": 128,
+        "src": "/images/apps/jaiho-arcade-128.webp"
+      }
+    ],
+    "identityNote": null,
+    "needsReview": true
+  },
+  "jaiho-play": {
+    "slug": "jaiho-play",
+    "source": "icons/Jaiho Play.webp",
+    "alternates": [],
+    "sourceWidth": 1254,
+    "sourceHeight": 1254,
+    "hasAlpha": false,
+    "blocked": false,
+    "variants": [
+      {
+        "size": 64,
+        "src": "/images/apps/jaiho-play-64.webp"
+      },
+      {
+        "size": 128,
+        "src": "/images/apps/jaiho-play-128.webp"
+      },
+      {
+        "size": 256,
+        "src": "/images/apps/jaiho-play-256.webp"
+      }
+    ],
+    "identityNote": null,
+    "needsReview": false
+  },
+  "jaiho-rummy": {
+    "slug": "jaiho-rummy",
+    "source": "icons/Jaiho Rummy.webp",
+    "alternates": [],
+    "sourceWidth": 190,
+    "sourceHeight": 190,
+    "hasAlpha": true,
+    "blocked": false,
+    "variants": [
+      {
+        "size": 64,
+        "src": "/images/apps/jaiho-rummy-64.webp"
+      },
+      {
+        "size": 128,
+        "src": "/images/apps/jaiho-rummy-128.webp"
+      }
+    ],
+    "identityNote": null,
+    "needsReview": false
+  },
+  "jaiho-slot": {
+    "slug": "jaiho-slot",
+    "source": "icons/Jaiho Slot.webp",
+    "alternates": [],
+    "sourceWidth": 190,
+    "sourceHeight": 190,
+    "hasAlpha": true,
+    "blocked": false,
+    "variants": [
+      {
+        "size": 64,
+        "src": "/images/apps/jaiho-slot-64.webp"
+      },
+      {
+        "size": 128,
+        "src": "/images/apps/jaiho-slot-128.webp"
+      }
+    ],
+    "identityNote": "Jaiho Slot.webp: Resolved 2026-11-29: artwork reads 'JAIHO SLOTS' and the app's website (jaihoslots.com) uses 'Jaiho Slots'. The app record is now jaiho-slots; the asset slug stays jaiho-slot.",
+    "needsReview": false
+  },
+  "jaiho-spin": {
+    "slug": "jaiho-spin",
+    "source": "icons/Jaiho Spin.webp",
+    "alternates": [],
+    "sourceWidth": 190,
+    "sourceHeight": 190,
+    "hasAlpha": true,
+    "blocked": false,
+    "variants": [
+      {
+        "size": 64,
+        "src": "/images/apps/jaiho-spin-64.webp"
+      },
+      {
+        "size": 128,
+        "src": "/images/apps/jaiho-spin-128.webp"
+      }
+    ],
+    "identityNote": null,
+    "needsReview": false
+  },
+  "jaiho-win": {
+    "slug": "jaiho-win",
+    "source": "icons/Jaiho Win.webp",
+    "alternates": [],
+    "sourceWidth": 190,
+    "sourceHeight": 190,
+    "hasAlpha": true,
+    "blocked": false,
+    "variants": [
+      {
+        "size": 64,
+        "src": "/images/apps/jaiho-win-64.webp"
+      },
+      {
+        "size": 128,
+        "src": "/images/apps/jaiho-win-128.webp"
+      }
+    ],
+    "identityNote": "Jaiho Win.webp: Corrected 2026-11-29: artwork reads 'JAIHO WIN'. An earlier review misread it as Jaiho Arcade because both use the same frame (dHash distance 0 is the shared template, not the same logo; SHA-256 differs). Owner confirmed this is the Jaiho Win logo; site jaihowin.cc.",
+    "needsReview": false
+  },
+  "jaiho91": {
+    "slug": "jaiho91",
+    "source": "icons/Jaiho91.webp",
+    "alternates": [],
+    "sourceWidth": 1024,
+    "sourceHeight": 1024,
+    "hasAlpha": true,
+    "blocked": false,
+    "variants": [
+      {
+        "size": 64,
+        "src": "/images/apps/jaiho91-64.webp"
+      },
+      {
+        "size": 128,
+        "src": "/images/apps/jaiho91-128.webp"
+      },
+      {
+        "size": 256,
+        "src": "/images/apps/jaiho91-256.webp"
+      }
+    ],
+    "identityNote": null,
+    "needsReview": false
+  },
+  "jeet-spin": {
+    "slug": "jeet-spin",
+    "source": "icons/Jeet Spin.png",
+    "alternates": [
+      "icons/Jeetspin.jpg"
+    ],
+    "sourceWidth": 1536,
+    "sourceHeight": 1536,
+    "hasAlpha": true,
+    "blocked": false,
+    "variants": [
+      {
+        "size": 64,
+        "src": "/images/apps/jeet-spin-64.webp"
+      },
+      {
+        "size": 128,
+        "src": "/images/apps/jeet-spin-128.webp"
+      },
+      {
+        "size": 256,
+        "src": "/images/apps/jeet-spin-256.webp"
+      }
+    ],
+    "identityNote": null,
+    "needsReview": true
+  },
+  "joy-rummy": {
+    "slug": "joy-rummy",
+    "source": "icons/Joy-Rummy.webp",
+    "alternates": [],
+    "sourceWidth": 190,
+    "sourceHeight": 190,
+    "hasAlpha": true,
+    "blocked": false,
+    "variants": [
+      {
+        "size": 64,
+        "src": "/images/apps/joy-rummy-64.webp"
+      },
+      {
+        "size": 128,
+        "src": "/images/apps/joy-rummy-128.webp"
+      }
+    ],
+    "identityNote": null,
+    "needsReview": false
+  },
+  "love-rummy": {
+    "slug": "love-rummy",
+    "source": "icons/Love Rummy.webp",
+    "alternates": [
+      "icons/at9zwghcmujmrj8fze1h.webp"
+    ],
+    "sourceWidth": 190,
+    "sourceHeight": 190,
+    "hasAlpha": true,
+    "blocked": false,
+    "variants": [
+      {
+        "size": 64,
+        "src": "/images/apps/love-rummy-64.webp"
+      },
+      {
+        "size": 128,
+        "src": "/images/apps/love-rummy-128.webp"
+      }
+    ],
+    "identityNote": null,
+    "needsReview": true
+  },
+  "maha-games": {
+    "slug": "maha-games",
+    "source": "icons/Maha Games.webp",
+    "alternates": [],
+    "sourceWidth": 190,
+    "sourceHeight": 190,
+    "hasAlpha": true,
+    "blocked": false,
+    "variants": [
+      {
+        "size": 64,
+        "src": "/images/apps/maha-games-64.webp"
+      },
+      {
+        "size": 128,
+        "src": "/images/apps/maha-games-128.webp"
+      }
+    ],
+    "identityNote": null,
+    "needsReview": false
+  },
+  "max-rummy": {
+    "slug": "max-rummy",
+    "source": "icons/Max rummy.png",
+    "alternates": [],
+    "sourceWidth": 1024,
+    "sourceHeight": 1024,
+    "hasAlpha": true,
+    "blocked": false,
+    "variants": [
+      {
+        "size": 64,
+        "src": "/images/apps/max-rummy-64.webp"
+      },
+      {
+        "size": 128,
+        "src": "/images/apps/max-rummy-128.webp"
+      },
+      {
+        "size": 256,
+        "src": "/images/apps/max-rummy-256.webp"
+      }
+    ],
+    "identityNote": null,
+    "needsReview": false
+  },
+  "mbm-bet": {
+    "slug": "mbm-bet",
+    "source": "icons/MBM Bet.webp",
+    "alternates": [],
+    "sourceWidth": 128,
+    "sourceHeight": 128,
+    "hasAlpha": true,
+    "blocked": false,
+    "variants": [
+      {
+        "size": 64,
+        "src": "/images/apps/mbm-bet-64.webp"
+      },
+      {
+        "size": 128,
+        "src": "/images/apps/mbm-bet-128.webp"
+      }
+    ],
+    "identityNote": null,
+    "needsReview": false
+  },
+  "moneyrummy": {
+    "slug": "moneyrummy",
+    "source": "icons/Moneyrummy.jpg",
+    "alternates": [],
+    "sourceWidth": 190,
+    "sourceHeight": 190,
+    "hasAlpha": false,
+    "blocked": false,
+    "variants": [
+      {
+        "size": 64,
+        "src": "/images/apps/moneyrummy-64.webp"
+      },
+      {
+        "size": 128,
+        "src": "/images/apps/moneyrummy-128.webp"
+      }
+    ],
+    "identityNote": null,
+    "needsReview": false
+  },
+  "neta-vip": {
+    "slug": "neta-vip",
+    "source": "icons/Neta Vip.webp",
+    "alternates": [],
+    "sourceWidth": 190,
+    "sourceHeight": 190,
+    "hasAlpha": true,
+    "blocked": false,
+    "variants": [
+      {
+        "size": 64,
+        "src": "/images/apps/neta-vip-64.webp"
+      },
+      {
+        "size": 128,
+        "src": "/images/apps/neta-vip-128.webp"
+      }
+    ],
+    "identityNote": null,
+    "needsReview": false
+  },
+  "ok-rummy": {
+    "slug": "ok-rummy",
+    "source": "icons/Ok Rummy.webp",
+    "alternates": [],
+    "sourceWidth": 353,
+    "sourceHeight": 353,
+    "hasAlpha": true,
+    "blocked": false,
+    "variants": [
+      {
+        "size": 64,
+        "src": "/images/apps/ok-rummy-64.webp"
+      },
+      {
+        "size": 128,
+        "src": "/images/apps/ok-rummy-128.webp"
+      },
+      {
+        "size": 256,
+        "src": "/images/apps/ok-rummy-256.webp"
+      }
+    ],
+    "identityNote": null,
+    "needsReview": false
+  },
+  "rumble-rummy": {
+    "slug": "rumble-rummy",
+    "source": "icons/Rumble Rummy.webp",
+    "alternates": [],
+    "sourceWidth": 190,
+    "sourceHeight": 190,
+    "hasAlpha": true,
+    "blocked": false,
+    "variants": [
+      {
+        "size": 64,
+        "src": "/images/apps/rumble-rummy-64.webp"
+      },
+      {
+        "size": 128,
+        "src": "/images/apps/rumble-rummy-128.webp"
+      }
+    ],
+    "identityNote": null,
+    "needsReview": false
+  },
+  "rummy-91": {
+    "slug": "rummy-91",
+    "source": "icons/Rummy 91.webp",
+    "alternates": [],
+    "sourceWidth": 190,
+    "sourceHeight": 190,
+    "hasAlpha": true,
+    "blocked": false,
+    "variants": [
+      {
+        "size": 64,
+        "src": "/images/apps/rummy-91-64.webp"
+      },
+      {
+        "size": 128,
+        "src": "/images/apps/rummy-91-128.webp"
+      }
+    ],
+    "identityNote": null,
+    "needsReview": false
+  },
+  "rummy-ludo": {
+    "slug": "rummy-ludo",
+    "source": "icons/Rummy ludo.webp",
+    "alternates": [],
+    "sourceWidth": 512,
+    "sourceHeight": 512,
+    "hasAlpha": true,
+    "blocked": false,
+    "variants": [
+      {
+        "size": 64,
+        "src": "/images/apps/rummy-ludo-64.webp"
+      },
+      {
+        "size": 128,
+        "src": "/images/apps/rummy-ludo-128.webp"
+      },
+      {
+        "size": 256,
+        "src": "/images/apps/rummy-ludo-256.webp"
+      }
+    ],
+    "identityNote": null,
+    "needsReview": false
+  },
+  "rummy-zip": {
+    "slug": "rummy-zip",
+    "source": "icons/Rummy Zip.png",
+    "alternates": [],
+    "sourceWidth": 190,
+    "sourceHeight": 190,
+    "hasAlpha": true,
+    "blocked": false,
+    "variants": [
+      {
+        "size": 64,
+        "src": "/images/apps/rummy-zip-64.webp"
+      },
+      {
+        "size": 128,
+        "src": "/images/apps/rummy-zip-128.webp"
+      }
+    ],
+    "identityNote": null,
+    "needsReview": false
+  },
+  "rummy77": {
+    "slug": "rummy77",
+    "source": "icons/Rummy77.webp",
+    "alternates": [],
+    "sourceWidth": 190,
+    "sourceHeight": 190,
+    "hasAlpha": true,
+    "blocked": false,
+    "variants": [
+      {
+        "size": 64,
+        "src": "/images/apps/rummy77-64.webp"
+      },
+      {
+        "size": 128,
+        "src": "/images/apps/rummy77-128.webp"
+      }
+    ],
+    "identityNote": null,
+    "needsReview": false
+  },
+  "rummy888": {
+    "slug": "rummy888",
+    "source": "icons/Rummy888.webp",
+    "alternates": [],
+    "sourceWidth": 512,
+    "sourceHeight": 512,
+    "hasAlpha": true,
+    "blocked": false,
+    "variants": [
+      {
+        "size": 64,
+        "src": "/images/apps/rummy888-64.webp"
+      },
+      {
+        "size": 128,
+        "src": "/images/apps/rummy888-128.webp"
+      },
+      {
+        "size": 256,
+        "src": "/images/apps/rummy888-256.webp"
+      }
+    ],
+    "identityNote": null,
+    "needsReview": false
+  },
+  "rush-gala": {
+    "slug": "rush-gala",
+    "source": "icons/Rush Gala.png",
+    "alternates": [
+      "icons/Rush-Gala.png"
+    ],
+    "sourceWidth": 1536,
+    "sourceHeight": 1536,
+    "hasAlpha": true,
+    "blocked": false,
+    "variants": [
+      {
+        "size": 64,
+        "src": "/images/apps/rush-gala-64.webp"
+      },
+      {
+        "size": 128,
+        "src": "/images/apps/rush-gala-128.webp"
+      },
+      {
+        "size": 256,
+        "src": "/images/apps/rush-gala-256.webp"
+      }
+    ],
+    "identityNote": null,
+    "needsReview": true
+  },
+  "saga-slots": {
+    "slug": "saga-slots",
+    "source": "icons/Saga Slots.webp",
+    "alternates": [],
+    "sourceWidth": 190,
+    "sourceHeight": 190,
+    "hasAlpha": true,
+    "blocked": false,
+    "variants": [
+      {
+        "size": 64,
+        "src": "/images/apps/saga-slots-64.webp"
+      },
+      {
+        "size": 128,
+        "src": "/images/apps/saga-slots-128.webp"
+      }
+    ],
+    "identityNote": null,
+    "needsReview": false
+  },
+  "share-slots": {
+    "slug": "share-slots",
+    "source": "icons/Share Slots.webp",
+    "alternates": [],
+    "sourceWidth": 190,
+    "sourceHeight": 190,
+    "hasAlpha": true,
+    "blocked": false,
+    "variants": [
+      {
+        "size": 64,
+        "src": "/images/apps/share-slots-64.webp"
+      },
+      {
+        "size": 128,
+        "src": "/images/apps/share-slots-128.webp"
+      }
+    ],
+    "identityNote": null,
+    "needsReview": false
+  },
+  "slot-spin": {
+    "slug": "slot-spin",
+    "source": "icons/Slot Spin.webp",
+    "alternates": [],
+    "sourceWidth": 190,
+    "sourceHeight": 190,
+    "hasAlpha": true,
+    "blocked": false,
+    "variants": [
+      {
+        "size": 64,
+        "src": "/images/apps/slot-spin-64.webp"
+      },
+      {
+        "size": 128,
+        "src": "/images/apps/slot-spin-128.webp"
+      }
+    ],
+    "identityNote": null,
+    "needsReview": false
+  },
+  "slots-winner": {
+    "slug": "slots-winner",
+    "source": "icons/Slots Winner.webp",
+    "alternates": [],
+    "sourceWidth": 190,
+    "sourceHeight": 190,
+    "hasAlpha": true,
+    "blocked": false,
+    "variants": [
+      {
+        "size": 64,
+        "src": "/images/apps/slots-winner-64.webp"
+      },
+      {
+        "size": 128,
+        "src": "/images/apps/slots-winner-128.webp"
+      }
+    ],
+    "identityNote": null,
+    "needsReview": false
+  },
+  "spin-101": {
+    "slug": "spin-101",
+    "source": "icons/Spin 101.webp",
+    "alternates": [],
+    "sourceWidth": 190,
+    "sourceHeight": 190,
+    "hasAlpha": true,
+    "blocked": false,
+    "variants": [
+      {
+        "size": 64,
+        "src": "/images/apps/spin-101-64.webp"
+      },
+      {
+        "size": 128,
+        "src": "/images/apps/spin-101-128.webp"
+      }
+    ],
+    "identityNote": null,
+    "needsReview": false
+  },
+  "spin-777": {
+    "slug": "spin-777",
+    "source": "icons/Spin 777.webp",
+    "alternates": [],
+    "sourceWidth": 190,
+    "sourceHeight": 190,
+    "hasAlpha": true,
+    "blocked": false,
+    "variants": [
+      {
+        "size": 64,
+        "src": "/images/apps/spin-777-64.webp"
+      },
+      {
+        "size": 128,
+        "src": "/images/apps/spin-777-128.webp"
+      }
+    ],
+    "identityNote": null,
+    "needsReview": false
+  },
+  "spin-crush": {
+    "slug": "spin-crush",
+    "source": "icons/Spin Crush.webp",
+    "alternates": [],
+    "sourceWidth": 190,
+    "sourceHeight": 190,
+    "hasAlpha": true,
+    "blocked": false,
+    "variants": [
+      {
+        "size": 64,
+        "src": "/images/apps/spin-crush-64.webp"
+      },
+      {
+        "size": 128,
+        "src": "/images/apps/spin-crush-128.webp"
+      }
+    ],
+    "identityNote": null,
+    "needsReview": false
+  },
+  "spin-gold": {
+    "slug": "spin-gold",
+    "source": "icons/Spin Gold.webp",
+    "alternates": [],
+    "sourceWidth": 190,
+    "sourceHeight": 190,
+    "hasAlpha": true,
+    "blocked": false,
+    "variants": [
+      {
+        "size": 64,
+        "src": "/images/apps/spin-gold-64.webp"
+      },
+      {
+        "size": 128,
+        "src": "/images/apps/spin-gold-128.webp"
+      }
+    ],
+    "identityNote": null,
+    "needsReview": false
+  },
+  "spin-lucky": {
+    "slug": "spin-lucky",
+    "source": "icons/Spin Lucky.webp",
+    "alternates": [],
+    "sourceWidth": 190,
+    "sourceHeight": 190,
+    "hasAlpha": true,
+    "blocked": false,
+    "variants": [
+      {
+        "size": 64,
+        "src": "/images/apps/spin-lucky-64.webp"
+      },
+      {
+        "size": 128,
+        "src": "/images/apps/spin-lucky-128.webp"
+      }
+    ],
+    "identityNote": null,
+    "needsReview": false
+  },
+  "spin-rummy": {
+    "slug": "spin-rummy",
+    "source": "icons/spin-rummy.webp",
+    "alternates": [
+      "icons/Spin rummy.jpg"
+    ],
+    "sourceWidth": 512,
+    "sourceHeight": 512,
+    "hasAlpha": true,
+    "blocked": false,
+    "variants": [
+      {
+        "size": 64,
+        "src": "/images/apps/spin-rummy-64.webp"
+      },
+      {
+        "size": 128,
+        "src": "/images/apps/spin-rummy-128.webp"
+      },
+      {
+        "size": 256,
+        "src": "/images/apps/spin-rummy-256.webp"
+      }
+    ],
+    "identityNote": null,
+    "needsReview": true
+  },
+  "spin-winner": {
+    "slug": "spin-winner",
+    "source": "icons/Spin Winner.webp",
+    "alternates": [],
+    "sourceWidth": 190,
+    "sourceHeight": 190,
+    "hasAlpha": true,
+    "blocked": false,
+    "variants": [
+      {
+        "size": 64,
+        "src": "/images/apps/spin-winner-64.webp"
+      },
+      {
+        "size": 128,
+        "src": "/images/apps/spin-winner-128.webp"
+      }
+    ],
+    "identityNote": null,
+    "needsReview": false
+  },
+  "top-rummy": {
+    "slug": "top-rummy",
+    "source": "icons/Top Rummy.webp",
+    "alternates": [],
+    "sourceWidth": 190,
+    "sourceHeight": 190,
+    "hasAlpha": true,
+    "blocked": false,
+    "variants": [
+      {
+        "size": 64,
+        "src": "/images/apps/top-rummy-64.webp"
+      },
+      {
+        "size": 128,
+        "src": "/images/apps/top-rummy-128.webp"
+      }
+    ],
+    "identityNote": null,
+    "needsReview": false
+  },
+  "vip-rummy": {
+    "slug": "vip-rummy",
+    "source": "icons/VIP Rummy.png",
+    "alternates": [],
+    "sourceWidth": 536,
+    "sourceHeight": 504,
+    "hasAlpha": true,
+    "blocked": false,
+    "variants": [
+      {
+        "size": 64,
+        "src": "/images/apps/vip-rummy-64.webp"
+      },
+      {
+        "size": 128,
+        "src": "/images/apps/vip-rummy-128.webp"
+      },
+      {
+        "size": 256,
+        "src": "/images/apps/vip-rummy-256.webp"
+      }
+    ],
+    "identityNote": null,
+    "needsReview": false
+  },
+  "winrummy": {
+    "slug": "winrummy",
+    "source": "icons/Winrummy.png",
+    "alternates": [],
+    "sourceWidth": 1401,
+    "sourceHeight": 1401,
+    "hasAlpha": true,
+    "blocked": false,
+    "variants": [
+      {
+        "size": 64,
+        "src": "/images/apps/winrummy-64.webp"
+      },
+      {
+        "size": 128,
+        "src": "/images/apps/winrummy-128.webp"
+      },
+      {
+        "size": 256,
+        "src": "/images/apps/winrummy-256.webp"
+      }
+    ],
+    "identityNote": null,
+    "needsReview": false
+  },
+  "yes-spin": {
+    "slug": "yes-spin",
+    "source": "icons/Yes Spin.webp",
+    "alternates": [],
+    "sourceWidth": 190,
+    "sourceHeight": 190,
+    "hasAlpha": true,
+    "blocked": false,
+    "variants": [
+      {
+        "size": 64,
+        "src": "/images/apps/yes-spin-64.webp"
+      },
+      {
+        "size": 128,
+        "src": "/images/apps/yes-spin-128.webp"
+      }
+    ],
+    "identityNote": null,
+    "needsReview": false
+  },
+  "yn-777": {
+    "slug": "yn-777",
+    "source": "icons/Yn 777.webp",
+    "alternates": [],
+    "sourceWidth": 190,
+    "sourceHeight": 190,
+    "hasAlpha": true,
+    "blocked": false,
+    "variants": [
+      {
+        "size": 64,
+        "src": "/images/apps/yn-777-64.webp"
+      },
+      {
+        "size": 128,
+        "src": "/images/apps/yn-777-128.webp"
+      }
+    ],
+    "identityNote": null,
+    "needsReview": false
+  },
+  "yono-777": {
+    "slug": "yono-777",
+    "source": "icons/Yono 777.webp",
+    "alternates": [],
+    "sourceWidth": 190,
+    "sourceHeight": 190,
+    "hasAlpha": true,
+    "blocked": false,
+    "variants": [
+      {
+        "size": 64,
+        "src": "/images/apps/yono-777-64.webp"
+      },
+      {
+        "size": 128,
+        "src": "/images/apps/yono-777-128.webp"
+      }
+    ],
+    "identityNote": null,
+    "needsReview": false
+  },
+  "yono-arcade": {
+    "slug": "yono-arcade",
+    "source": "icons/Yono Arcade.webp",
+    "alternates": [],
+    "sourceWidth": 190,
+    "sourceHeight": 190,
+    "hasAlpha": true,
+    "blocked": false,
+    "variants": [
+      {
+        "size": 64,
+        "src": "/images/apps/yono-arcade-64.webp"
+      },
+      {
+        "size": 128,
+        "src": "/images/apps/yono-arcade-128.webp"
+      }
+    ],
+    "identityNote": null,
+    "needsReview": false
+  },
+  "yono-games": {
+    "slug": "yono-games",
+    "source": "icons/Yono Games.webp",
+    "alternates": [],
+    "sourceWidth": 148,
+    "sourceHeight": 148,
+    "hasAlpha": true,
+    "blocked": false,
+    "variants": [
+      {
+        "size": 64,
+        "src": "/images/apps/yono-games-64.webp"
+      },
+      {
+        "size": 128,
+        "src": "/images/apps/yono-games-128.webp"
+      }
+    ],
+    "identityNote": "Yono Games.webp: Owner-verified 2026-11-29 as the real logo: one shared logo is used by Yono Games, Yono Rummy and Yono Slots (byte-identical to Yono Rummy.webp and Yono Slots.webp).",
+    "needsReview": false
+  },
+  "yono-rummy": {
+    "slug": "yono-rummy",
+    "source": "icons/Yono Rummy.webp",
+    "alternates": [],
+    "sourceWidth": 148,
+    "sourceHeight": 148,
+    "hasAlpha": true,
+    "blocked": false,
+    "variants": [
+      {
+        "size": 64,
+        "src": "/images/apps/yono-rummy-64.webp"
+      },
+      {
+        "size": 128,
+        "src": "/images/apps/yono-rummy-128.webp"
+      }
+    ],
+    "identityNote": "Yono Rummy.webp: Owner-verified 2026-11-29 as the real logo: one shared logo is used by Yono Games, Yono Rummy and Yono Slots (byte-identical to Yono Games.webp and Yono Slots.webp).",
+    "needsReview": false
+  },
+  "yono-slots": {
+    "slug": "yono-slots",
+    "source": "icons/Yono Slots.webp",
+    "alternates": [],
+    "sourceWidth": 148,
+    "sourceHeight": 148,
+    "hasAlpha": true,
+    "blocked": false,
+    "variants": [
+      {
+        "size": 64,
+        "src": "/images/apps/yono-slots-64.webp"
+      },
+      {
+        "size": 128,
+        "src": "/images/apps/yono-slots-128.webp"
+      }
+    ],
+    "identityNote": "Yono Slots.webp: Owner-verified 2026-11-29 as the real logo: one shared logo is used by Yono Games, Yono Rummy and Yono Slots (byte-identical to Yono Games.webp and Yono Rummy.webp).",
+    "needsReview": false
+  },
+  "yono-vip": {
+    "slug": "yono-vip",
+    "source": "icons/Yono Vip.webp",
+    "alternates": [],
+    "sourceWidth": 190,
+    "sourceHeight": 190,
+    "hasAlpha": true,
+    "blocked": false,
+    "variants": [
+      {
+        "size": 64,
+        "src": "/images/apps/yono-vip-64.webp"
+      },
+      {
+        "size": 128,
+        "src": "/images/apps/yono-vip-128.webp"
+      }
+    ],
+    "identityNote": null,
+    "needsReview": false
+  }
+}

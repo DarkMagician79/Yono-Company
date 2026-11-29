@@ -1,0 +1,78 @@
+---
+import DocLayout from '../layouts/DocLayout.astro';
+import { OWNER } from '../config/site';
+---
+<DocLayout
+  title="About YonoCompany – Gaming Information Platform"
+  h1="About YonoCompany"
+  description="Who runs YonoCompany, why the directory exists, how app information is verified, how referral links are disclosed, and why it is unrelated to YONO SBI."
+  path="/about/"
+  pageType="AboutPage"
+  ogImage="/images/og/about.jpg"
+  ogImageAlt="About YonoCompany — an independent editorial directory"
+  lede="YonoCompany is a reference website about gaming applications that share the Yono name and similar names. It earns referral commissions from some of the apps it lists, and says so wherever a referral link appears."
+>
+  <h2>Why this site exists</h2>
+  <p>
+    Search for “Yono Games” and you will find dozens of apps with near-identical names and icons — Yono Rummy, Yono 777,
+    Yono Arcade, and many more using names like Diwa, Jaiho or Spin. It is often hard to tell who makes them, whether two
+    similar apps are related, or whether an app involves real money. YonoCompany exists to answer those questions with
+    checked facts and visible sources, so readers can decide for themselves.
+  </p>
+
+  <h2>Who operates YonoCompany</h2>
+  {
+    OWNER.operatorName ? (
+      <p>YonoCompany is operated by {OWNER.operatorName}.</p>
+    ) : (
+      <p>
+        The operator’s legal identity will be published here once confirmed. Profiles on this site are reviewed by the
+        YonoCompany Editorial Team, and questions about them can be sent through the <a href="/contact/">contact page</a>.
+      </p>
+    )
+  }
+
+  <h2>Referral relationships with listed apps</h2>
+  {
+    OWNER.commercialRelationships ? (
+      <p>{OWNER.commercialRelationships}</p>
+    ) : (
+      <p>
+        Any commercial relationship between YonoCompany’s operator and a listed app — advertising, referral fees, or shared
+        ownership — must be disclosed on this page and on the app’s profile before that profile is published. Each profile
+        has a “Relationship with YonoCompany” line for exactly this reason.
+      </p>
+    )
+  }
+
+  <h2>Not affiliated with YONO SBI</h2>
+  <p>
+    YONO is the name of a digital banking product of the State Bank of India. YonoCompany has no connection with SBI or any
+    other bank or financial institution, and does not provide banking services, logins or support. If you are looking for
+    SBI’s YONO app, go to the State Bank of India’s official website.
+  </p>
+
+  <h2>What we publish</h2>
+  <ul>
+    <li><strong>Application profiles</strong> — identity, publisher, platform, game content, business model and permissions, each with a cited source.</li>
+    <li><strong>Category explainers</strong> — plain definitions of game types such as rummy, slots or bingo.</li>
+    <li><strong>Guides</strong> — practical articles on topics like package names, APK files and app permissions.</li>
+    <li><strong>Labelled referral links</strong> — on some profiles, a “Visit website” button marked “Referral link”.</li>
+  </ul>
+  <p>
+    We do not host downloads, present links as downloads, run games, take payments or publish user reviews or ratings.
+    Referral links are never used as evidence of who owns or publishes an app, and a profile reads the same whether or not it has one.
+  </p>
+
+  <h2>How information is checked</h2>
+  <p>
+    Every published fact links to a source, and each profile shows when it was last verified and by whom. Unknown details are
+    labelled “Not verified” rather than guessed. The full process — sourcing hierarchy, updates and corrections — is set out
+    in the <a href="/editorial-policy/">editorial policy</a>.
+  </p>
+
+  <h2>Contact and corrections</h2>
+  <p>
+    Questions, corrections and rights requests are welcome through the <a href="/contact/">contact page</a>.
+  </p>
+</DocLayout>

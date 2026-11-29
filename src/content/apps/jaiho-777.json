@@ -1,0 +1,173 @@
+{
+  "slug": "jaiho-777",
+  "name": "Jaiho 777",
+  "aliases": [
+    "Jaiho777"
+  ],
+  "categories": [
+    "multi-game",
+    "rummy",
+    "777"
+  ],
+  "candidateCategories": [
+    "777"
+  ],
+  "summary": "Jaiho 777 is a card-game app whose only website we could find is jaiho777agent2.com — an “agent” address reached through a referral link. The page uses the “Play over 60+ Games and Win Cash” template with rummy, Teen Patti and poker tiles, and gives no company, licence or contact e-mail.",
+  "publisher": null,
+  "packageName": null,
+  "operatingSystems": [
+    "Android"
+  ],
+  "version": null,
+  "releaseDate": null,
+  "availability": "available",
+  "businessModel": "real-money",
+  "networkRelationship": "commercial",
+  "iconAsset": "jaiho-777",
+  "iconApproved": true,
+  "screenshots": [],
+  "features": [
+    {
+      "text": "Game tiles shown on its website: Rummy, Teen Patti, Texas Poker, Domino, Ludo, Dragon & Tiger, Andar Bahar and Up Down. The site says it offers “over 60+ Games”.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "The website has a single download button and contact links (Telegram, WhatsApp, live chat); it does not describe an iOS or app-store version.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "Promotional text on the website: “Play over 60+ Games and Win Cash”, “Get 100 Bonus” and “Cashback”.",
+      "sourceIds": [
+        "website"
+      ]
+    }
+  ],
+  "permissions": [],
+  "versionHistory": [],
+  "risks": [
+    {
+      "text": "Jaiho 777’s website promises cash wins and cashback, which indicates real-money play. Real-money gaming carries a risk of losing money and may be restricted or prohibited where you live.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "The website names no operating company, licence, address or e-mail address.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "The same page layout and wording appear on several other app websites under different names, so the page itself says little about who runs this app.",
+      "sourceIds": [
+        "website"
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "What is an “agent” website?",
+      "answer": "In referral-driven gaming apps, “agents” earn commission for bringing in players and are often given their own links or domains. An agent site is a promoter’s page, not necessarily the operator’s."
+    },
+    {
+      "question": "Is Jaiho 777 a slots game?",
+      "answer": "The “777” suggests slots, but the website shows rummy, Teen Patti, poker, Domino and Ludo tiles."
+    }
+  ],
+  "relatedAppIds": [
+    "jaiho-arcade",
+    "jaiho-slots",
+    "hindi777"
+  ],
+  "sources": [
+    {
+      "id": "website",
+      "url": "https://www.jaiho777agent2.com/",
+      "title": "Jaiho 777 – “Join in Jaiho 777!”",
+      "publisher": "Self-described app website (operator not independently verified)",
+      "sourceType": "app-website",
+      "accessed": "2026-11-29",
+      "supports": "Game tiles, “Play over 60+ Games and Win Cash”, “Get 100 Bonus”; no operator, licence or e-mail stated."
+    },
+    {
+      "id": "prosafebet",
+      "url": "https://prosafebet.com/casinos/detail?sign=JAIHO-777",
+      "title": "JAIHO 777 – Pro Safe Bet listing",
+      "publisher": "Pro Safe Bet (gambling affiliate directory)",
+      "sourceType": "directory",
+      "accessed": "2026-11-29",
+      "supports": "Links to jaiho777agent2.com with a referral code; mentions a ₹10 starting deposit and “Fast withdrawals”."
+    },
+    {
+      "id": "website-2",
+      "url": "https://jaiho777.com/",
+      "title": "Jaiho 777 | Trusted Online Gaming site (jaiho777.com)",
+      "publisher": "Self-described app website (operator not independently verified)",
+      "sourceType": "app-website",
+      "accessed": "2026-11-29",
+      "supports": "Uses the “Yono Tech Co.Ltd. Inc.” template (different from the agent page); contact support@jaiho777.com, footer also links support@101z.com."
+    }
+  ],
+  "sourceConflicts": [
+    {
+      "field": "Website address",
+      "note": "The only site we found is jaiho777agent2.com — an “agent” domain reached through a referral link, not a site that calls itself official."
+    },
+    {
+      "field": "Icon",
+      "note": "Two different Jaiho 777 artworks exist in the owner’s folder (a silver-and-blue logo and a green one). We could not determine which is current."
+    },
+    {
+      "field": "Website template",
+      "note": "jaiho777.com uses the “Yono Tech Co.Ltd. Inc.” template, while jaiho777agent2.com uses the “Join in … Win Cash” template. Two presentations exist for one name."
+    }
+  ],
+  "lastVerified": "2026-11-29",
+  "dateModified": "2026-11-29",
+  "reviewedBy": "YonoCompany Editorial Team",
+  "status": "published",
+  "editorNotes": [
+    "Scaffolded from icons/Jaiho 777.png. Name is a filename-derived candidate; confirm the exact name from an official source.",
+    "Asset review: Jahio 777.webp: Two different artworks exist for 'Jaiho 777' (Jaiho 777.png and Jahio 777.webp). Confirm which is current before approval.",
+    "Alternate artwork files: icons/Jahio 777.webp.",
+    "Researched 2026-11-29 from the app's own website (Google Play excluded by owner instruction). Before publishing: re-open each source, confirm identity, disclose networkRelationship, set reviewedBy/lastVerified, confirm icon rights.",
+    "Researched 2026-11-29 (round 1) from the app's own website. Before publishing: re-open each source, confirm identity, set reviewedBy/lastVerified, confirm icon rights.",
+    "Researched 2026-11-29 (round 1) from the app's own website. Verified by the site owner on 2026-11-29 from the staging copy and published as reviewed by YonoCompany Editorial Team."
+  ],
+  "statedOperator": {
+    "name": "Yono Tech Co.Ltd. Inc. (as named on jaiho777.com)",
+    "contact": "support@jaiho777.com",
+    "sourceIds": [
+      "website-2"
+    ]
+  },
+  "businessModelSourceIds": [
+    "website"
+  ],
+  "websiteDomains": [
+    "jaiho777agent2.com",
+    "jaiho777.com"
+  ],
+  "research": {
+    "level": "website",
+    "date": "2026-11-29",
+    "notes": "The website uses a “Join in …! Play over 60+ Games and Win Cash” template shared with several other apps in this directory."
+  },
+  "referral": {
+    "url": "https://jaiho77791.com/?code=98XZGUZTKLT&t=1795058078",
+    "suppliedName": "Jaiho 777",
+    "destinationBrand": "Jaiho 777",
+    "check": "match",
+    "checkedOn": "2026-11-29",
+    "conflict": null,
+    "note": null,
+    "enabled": true
+  },
+  "availabilitySourceIds": [
+    "website"
+  ]
+}

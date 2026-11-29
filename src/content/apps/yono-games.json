@@ -1,0 +1,136 @@
+{
+  "slug": "yono-games",
+  "name": "Yono Games",
+  "aliases": [
+    "YonoGames"
+  ],
+  "categories": [
+    "multi-game",
+    "rummy"
+  ],
+  "candidateCategories": [
+    "multi-game"
+  ],
+  "summary": "Yono Games is the app that gives this whole family of names its label. Its site at yonogames.com — titled “Online Ludo, Rummy, Poker & Best India App” — offers an Android APK with card, Ludo, crash and lottery-style games and advertises cash withdrawals. Many other app websites use the same template and mention “Yono Games”, which is why the name is so widely copied.",
+  "publisher": null,
+  "packageName": null,
+  "operatingSystems": [
+    "Android"
+  ],
+  "version": null,
+  "releaseDate": null,
+  "availability": "available",
+  "businessModel": "real-money",
+  "networkRelationship": "commercial",
+  "iconAsset": "yono-games",
+  "iconApproved": true,
+  "screenshots": [],
+  "features": [
+    {
+      "text": "Game types listed on its website: Rummy, Ludo, Poker, Crash, Andar Bahar, Wingo Lottery, 7 Up Down, Dragon & Tiger, Jhandi Munda, Roulette, Baccarat and casual games.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "Offered as an Android APK download from the website; no iOS app or app-store listing is described.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "Money features on the website: “Instant Withdrawals of Winnings in 24X7”.",
+      "sourceIds": [
+        "website"
+      ]
+    }
+  ],
+  "permissions": [],
+  "versionHistory": [],
+  "risks": [
+    {
+      "text": "Yono Games’s website describes cash deposits or withdrawals. Real-money gaming carries a risk of losing money and may be restricted or prohibited where you live.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "The website names “Yono Tech Co.Ltd. Inc.” and shows no gaming licence, regulator or postal address.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "Much of the page repeats template text found on many other app websites, including passages about a different product (the fantasy-cricket app Gamezy).",
+      "sourceIds": [
+        "website"
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is Yono Games a single app or a group of apps?",
+      "answer": "yonogames.com presents one app called Yono Games. Many other apps’ websites mention “Yono Games” in copied template text, but that does not show they belong to it."
+    }
+  ],
+  "relatedAppIds": [
+    "yono-777",
+    "yono-vip",
+    "yono-rummy"
+  ],
+  "sources": [
+    {
+      "id": "website",
+      "url": "https://yonogames.com/",
+      "title": "Yono Games – Online Ludo, Rummy, Poker & Best India App",
+      "publisher": "Self-described app website (operator not independently verified)",
+      "sourceType": "app-website",
+      "accessed": "2026-11-29",
+      "supports": "Game list, Android APK, withdrawals; names “Yono Tech Co.Ltd. Inc.”; contact support@yonogames.com; chat on playwithyono.com."
+    }
+  ],
+  "sourceConflicts": [],
+  "lastVerified": "2026-11-29",
+  "dateModified": "2026-11-29",
+  "reviewedBy": "YonoCompany Editorial Team",
+  "status": "published",
+  "editorNotes": [
+    "Scaffolded from icons/Yono Games.webp. Name is a filename-derived candidate; confirm the exact name from an official source.",
+    "Asset review: Yono Games.webp: Byte-identical to Yono Rummy.webp and Yono Slots.webp. Artwork is a generic chat-bubble mark resembling a third-party messaging logo, not application artwork.",
+    "Directory-only evidence (2026-11-29): ProSafeBet detail page shows no website domain, only an APK link and Telegram. No own website identified. Many unrelated “Yono Games” portals exist. Not publishable on directory evidence alone.",
+    "Icon owner-verified 2026-11-29 (iconApproved).",
+    "Researched 2026-11-29 (round 2) from the app's own website. Before publishing: re-open each source, confirm identity, set reviewedBy/lastVerified, confirm icon rights.",
+    "Researched 2026-11-29 (round 2) from the app's own website. Verified by the site owner on 2026-11-29 from the staging copy and published as reviewed by YonoCompany Editorial Team."
+  ],
+  "research": {
+    "level": "website",
+    "date": "2026-11-29",
+    "notes": "The website uses the shared “Launched in 2017 … Tech Co.Ltd. Inc.” template found on many apps in this directory."
+  },
+  "referral": {
+    "url": "https://youonogamelotto.com/?code=LHSN3NARHU5&t=1795059508",
+    "suppliedName": "Yono Games",
+    "destinationBrand": "Yono Games",
+    "check": "match",
+    "checkedOn": "2026-11-29",
+    "conflict": null,
+    "note": null,
+    "enabled": true
+  },
+  "statedOperator": {
+    "name": "Yono Tech Co.Ltd. Inc. (as named on the website)",
+    "contact": "support@yonogames.com",
+    "sourceIds": [
+      "website"
+    ]
+  },
+  "businessModelSourceIds": [
+    "website"
+  ],
+  "websiteDomains": [
+    "yonogames.com"
+  ],
+  "availabilitySourceIds": [
+    "website"
+  ]
+}

@@ -1,0 +1,177 @@
+{
+  "slug": "yono-rummy",
+  "name": "Yono Rummy",
+  "aliases": [
+    "Yonorummy",
+    "YonoRummy"
+  ],
+  "categories": [
+    "multi-game",
+    "rummy"
+  ],
+  "candidateCategories": [
+    "rummy"
+  ],
+  "summary": "Yono Rummy is one of the most widely copied names in this group: many websites claim to be its official home. The one we examined, gameyonorummy.com, presents a real-money Android app with 13-card rummy, Teen Patti, Aviator and casino games, deposit and withdrawal guides and an agent programme — yet it names a different domain as the official site, and identifies no company. It has no link to SBI’s YONO that we could find.",
+  "publisher": null,
+  "packageName": null,
+  "operatingSystems": [
+    "Android"
+  ],
+  "version": null,
+  "releaseDate": null,
+  "availability": "available",
+  "businessModel": "real-money",
+  "networkRelationship": "commercial",
+  "iconAsset": "yono-rummy",
+  "iconApproved": true,
+  "screenshots": [],
+  "features": [
+    {
+      "text": "Games named on the website: 13-card rummy, Teen Patti, Mines, Aviator, Ludo, Andar Bahar, Crash and Roulette.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "The site says the Android APK lets users install the app “without using an app store”; no iOS version is described.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "It publishes guides on deposits (UPI), withdrawals, linking a bank account, a first-deposit bonus, promo codes, “invite and earn” and an agent programme.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "It includes a responsible-gaming section that tells players to “Never treat gaming as a guaranteed income source.”",
+      "sourceIds": [
+        "website"
+      ]
+    }
+  ],
+  "permissions": [],
+  "versionHistory": [],
+  "risks": [
+    {
+      "text": "The website describes deposits, withdrawals and a bank-account link — a real-money service. Real-money gaming carries a risk of losing money and may be restricted or prohibited where you live.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "It names no operating company, licence or address. Do not share banking passwords or OTPs with any gaming app.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "The “Yono” name is shared with State Bank of India’s YONO banking product. We found no connection between this game and SBI.",
+      "sourceIds": [
+        "website"
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Which is the official Yono Rummy website?",
+      "answer": "We could not establish one. gameyonorummy.com calls itself official but points to yonorummy-official.com, and many other sites make the same claim. No site we read names a verifiable company."
+    },
+    {
+      "question": "Is Yono Rummy made by SBI?",
+      "answer": "No evidence suggests so. YONO is a State Bank of India banking product; Yono Rummy is a gaming app whose websites never mention SBI."
+    },
+    {
+      "question": "Why does the Yono Rummy website ask about bank accounts?",
+      "answer": "Because it is a real-money app: its guides explain linking a bank account or UPI for withdrawals. Never share banking passwords or OTPs with a game."
+    }
+  ],
+  "relatedAppIds": [
+    "yono-arcade",
+    "yono-games",
+    "hi-rummy"
+  ],
+  "sources": [
+    {
+      "id": "website",
+      "url": "https://gameyonorummy.com/",
+      "title": "Yonorummy Official – Yono Rummy APK Download 2026",
+      "publisher": "Self-described app website (operator not independently verified)",
+      "sourceType": "app-website",
+      "accessed": "2026-11-29",
+      "supports": "Games (Teen Patti, Mines, Aviator, Ludo, Andar Bahar, Crash, Roulette, 13-card rummy), Android APK “without using an app store”, deposit/withdrawal and bank-account guides, referral and agent programmes, responsible-gaming section; names “www.yonorummy-official.com” as the official site."
+    },
+    {
+      "id": "prosafebet",
+      "url": "https://prosafebet.com/casinos",
+      "title": "Pro Safe Bet – online casinos list",
+      "publisher": "Pro Safe Bet (gambling affiliate directory)",
+      "sourceType": "directory",
+      "accessed": "2026-11-29",
+      "supports": "Lists \"Yono Rummy\" among its \"online casino\" entries; no website domain is shown for it on the list page."
+    },
+    {
+      "id": "website-2",
+      "url": "https://yonorummy.com/",
+      "title": "Yono Rummy | YonoRummy, Teen Patti and Game Guides (yonorummy.com)",
+      "publisher": "Self-described app website (operator not independently verified)",
+      "sourceType": "app-website",
+      "accessed": "2026-11-29",
+      "supports": "A guide/content site about Yono Rummy with links to game guides and an APK information page; not itself an app page; responsible-play advice."
+    }
+  ],
+  "sourceConflicts": [
+    {
+      "field": "Official website",
+      "note": "gameyonorummy.com calls itself “Yonorummy Official” but names a different address, www.yonorummy-official.com, as the official site. Many other sites also claim to be the official Yono Rummy site."
+    },
+    {
+      "field": "Identity",
+      "note": "Several unrelated apps and download pages use the name “Yono Rummy”. This profile describes the app presented on gameyonorummy.com."
+    },
+    {
+      "field": "Brand address",
+      "note": "yonorummy.com is a guide site, not an app page; the app page we examined is gameyonorummy.com."
+    }
+  ],
+  "lastVerified": "2026-11-29",
+  "dateModified": "2026-11-29",
+  "reviewedBy": "YonoCompany Editorial Team",
+  "status": "published",
+  "editorNotes": [
+    "Scaffolded from icons/Yono Rummy.webp. Name is a filename-derived candidate; confirm the exact name from an official source.",
+    "Asset review: Yono Rummy.webp: Byte-identical to Yono Games.webp and Yono Slots.webp. Artwork is a generic chat-bubble mark resembling a third-party messaging logo, not application artwork.",
+    "Researched 2026-11-29 from the app's own website (Google Play excluded by owner instruction). Before publishing: re-open each source, confirm identity, disclose networkRelationship, set reviewedBy/lastVerified, confirm icon rights.",
+    "Icon owner-verified 2026-11-29 (iconApproved).",
+    "Researched 2026-11-29 (round 1) from the app's own website. Before publishing: re-open each source, confirm identity, set reviewedBy/lastVerified, confirm icon rights.",
+    "Researched 2026-11-29 (round 1) from the app's own website. Verified by the site owner on 2026-11-29 from the staging copy and published as reviewed by YonoCompany Editorial Team."
+  ],
+  "statedOperator": null,
+  "businessModelSourceIds": [
+    "website"
+  ],
+  "websiteDomains": [
+    "gameyonorummy.com",
+    "yonorummy.com"
+  ],
+  "research": {
+    "level": "website",
+    "date": "2026-11-29",
+    "notes": null
+  },
+  "referral": {
+    "url": "https://yonorummy065.com/?code=DAARJX9WDGJ&t=1795059464",
+    "suppliedName": "Yono Rummy",
+    "destinationBrand": "yonorummy (yono rummy)",
+    "check": "match",
+    "checkedOn": "2026-11-29",
+    "conflict": null,
+    "note": null,
+    "enabled": true
+  },
+  "availabilitySourceIds": [
+    "website"
+  ]
+}

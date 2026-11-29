@@ -1,0 +1,310 @@
+@import 'tailwindcss';
+
+/* ---------------------------------------------------------------
+   Design tokens. Contrast checked (WCAG 2.2 AA, normal text):
+   ink/paper 13.9:1 · primary/paper 5.9:1 · muted/paper 6.4:1
+   paper/forest 11.6:1 · gold/forest 4.8:1 (gold is never used on paper for text)
+   --------------------------------------------------------------- */
+@theme {
+  --color-forest: #123d32;
+  --color-forest-2: #0c2c24;
+  --color-primary: #196b55;
+  --color-primary-dark: #12523f;
+  --color-paper: #f6f7f4;
+  --color-paper-2: #ecefe9;
+  --color-white: #ffffff;
+  --color-ink: #202923;
+  --color-muted: #4d5a52;
+  --color-rule: #d5dbd3;
+  --color-rule-strong: #b7c1b8;
+  --color-gold: #bda171;
+  --color-warn-bg: #fbf3e3;
+  --color-warn-ink: #6b4a10;
+  --color-placeholder: #6b726d;
+
+  /* Dark "forest band" used by the header, page heroes and footer.
+     On --color-band: white 14:1, on-dark-muted 8.9:1, mint 9.6:1, gold-2 9.4:1. */
+  --color-band: #0b2a22;
+  --color-band-2: #071d17;
+  --color-band-hi: #0f392d;
+  --color-on-dark: #f3f8f5;
+  --color-on-dark-muted: #c3d4cb;
+  --color-mint: #93e3c1;
+  --color-gold-2: #e8d09c;
+  --color-gold-3: #e2c385;
+  --color-gold-ink: #22190a;
+
+  /* Light tints and accents (single source; previously literal values in components). */
+  --color-tint: #f0f6f2;        /* app-card top wash */
+  --color-tint-2: #eef4ef;      /* tinted sections, short-answer box */
+  --color-tint-3: #f9fbf8;      /* tinted section top */
+  --color-tint-hover: #dbe9e2;  /* citation hover */
+  --color-select: #cfe3da;      /* text selection */
+  --color-primary-hi: #1f7d63;  /* button gradient top */
+  --color-gold-hi: #f1dcab;     /* gold button gradient top */
+  --color-gold-line: #d2b16c;   /* gold button border */
+  --color-warn-line: #e3cd9b;   /* notice border */
+  --color-warn-strong: #4a3208; /* notice emphasis */
+  --color-error: #a3271b;
+  --color-mint-soft: #9fc5b6;   /* wordmark accent on dark */
+
+  --font-display: 'Manrope Variable', ui-sans-serif, system-ui, 'Segoe UI', Roboto, sans-serif;
+  --font-body: 'Atkinson Hyperlegible Next Variable', 'Atkinson Fallback', ui-sans-serif, system-ui, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: ui-monospace, 'Cascadia Mono', Consolas, monospace;
+
+  --radius-s: 4px;
+  --radius-m: 8px;
+  --radius-l: 14px;
+}
+
+:root {
+  --gutter: 1rem;
+  --measure: 35em; /* ~72–75 characters in Atkinson Hyperlegible Next (its "0" is wide, so ch units overshoot) */
+  --header-h: 4rem;
+  color-scheme: light;
+}
+@media (min-width: 768px) {
+  :root { --gutter: 2rem; }
+}
+
+/* Metric-matched fallback so the swap to Atkinson Hyperlegible Next does not reflow text
+   (computed with fontTools from the latin woff2 against Arial: average advance + vertical metrics). */
+@font-face {
+  font-family: 'Atkinson Fallback';
+  src: local('Arial'), local('Helvetica'), local('Liberation Sans');
+  size-adjust: 98.13%;
+  ascent-override: 100.27%;
+  descent-override: 32.2%;
+  line-gap-override: 0%;
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+    scroll-padding-top: calc(var(--header-h) + 1rem);
+  }
+  body {
+    margin: 0;
+    background: var(--color-paper);
+    color: var(--color-ink);
+    font-family: var(--font-body);
+    font-size: 1.0625rem;
+    line-height: 1.65;
+    overflow-wrap: break-word;
+  }
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    color: var(--color-forest);
+    line-height: 1.2;
+    letter-spacing: -0.015em;
+    font-weight: 750;
+    text-wrap: balance;
+  }
+  h1 { font-size: clamp(1.9rem, 1.3rem + 2.6vw, 3.1rem); letter-spacing: -0.025em; }
+  h2 { font-size: clamp(1.4rem, 1.15rem + 1vw, 1.85rem); }
+  h3 { font-size: 1.15rem; }
+  p, li, dd { text-wrap-style: pretty; }
+  a { color: var(--color-primary); text-underline-offset: 0.18em; text-decoration-thickness: 1px; }
+  a:hover { color: var(--color-primary-dark); text-decoration-thickness: 2px; }
+  :focus-visible {
+    outline: 3px solid var(--color-primary);
+    outline-offset: 2px;
+    border-radius: 2px;
+  }
+  img { max-width: 100%; height: auto; }
+  /* Preflight removes list markers; restore them for content lists (the .list-none utility still wins). */
+  main ul { list-style: disc; }
+  main ol { list-style: decimal; }
+  li::marker { color: var(--color-primary); }
+  ::selection { background: var(--color-select); }
+}
+
+/* Reduced motion: every movement effect is opted in under prefers-reduced-motion: no-preference (motion.css),
+   so colour/opacity feedback keeps working here; only smooth scrolling is switched off. */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
+
+@layer components {
+  .wrap {
+    width: 100%;
+    max-width: 75rem;
+    margin-inline: auto;
+    padding-inline: var(--gutter);
+    box-sizing: border-box;
+  }
+  .skip-link {
+    position: absolute;
+    left: 0.5rem;
+    top: -4rem;
+    z-index: 100;
+    background: var(--color-forest);
+    color: var(--color-paper);
+    padding: 0.75rem 1rem;
+    border-radius: var(--radius-m);
+    font-weight: 600;
+  }
+  .skip-link:focus { top: 0.5rem; color: var(--color-paper); }
+
+  /* Small-caps section label, used instead of decorative badges. */
+  .eyebrow {
+    font-family: var(--font-display);
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--color-primary);
+  }
+
+  /* Ruled "ledger" surface — the site's main visual motif. */
+  .ledger {
+    background-color: var(--color-paper);
+    background-image: repeating-linear-gradient(to bottom, transparent 0 31px, rgb(18 61 50 / 0.04) 31px 32px);
+  }
+
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    min-height: 44px;
+    padding: 0.6rem 1.1rem;
+    border-radius: var(--radius-m);
+    border: 1.5px solid var(--color-primary);
+    background: var(--color-primary);
+    color: var(--color-white);
+    font-family: var(--font-display);
+    font-weight: 700;
+    font-size: 0.97rem;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background-color 0.15s, color 0.15s;
+  }
+  .btn:hover { background: var(--color-primary-dark); color: var(--color-white); text-decoration: none; }
+  .btn-quiet { background: transparent; color: var(--color-primary); }
+  .btn-quiet:hover { background: var(--color-paper-2); color: var(--color-primary-dark); }
+
+  .field {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    min-height: 44px;
+    padding: 0.6rem 0.8rem;
+    border: 1.5px solid var(--color-rule-strong);
+    border-radius: var(--radius-m);
+    background: var(--color-white);
+    color: var(--color-ink);
+    font: inherit;
+    font-size: 1rem;
+  }
+  .field:focus-visible { outline-offset: 0; border-color: var(--color-primary); }
+  .field::placeholder { color: var(--color-placeholder); opacity: 1; }
+  .field[aria-invalid='true'] { border-color: var(--color-error); }
+  .label { display: block; font-weight: 600; font-size: 0.95rem; margin-bottom: 0.35rem; color: var(--color-ink); }
+  .hint { font-size: 0.875rem; color: var(--color-muted); }
+  .error-text { font-size: 0.875rem; color: var(--color-error); font-weight: 600; }
+
+  .chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3rem;
+    padding: 0.1rem 0.55rem;
+    border: 1px solid var(--color-rule-strong);
+    border-radius: var(--radius-s);
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: var(--color-muted);
+    background: var(--color-white);
+    text-decoration: none;
+    line-height: 1.6;
+  }
+  a.chip:hover { border-color: var(--color-primary); color: var(--color-primary); }
+
+  .notice {
+    border: 1px solid var(--color-warn-line);
+    background: var(--color-warn-bg);
+    color: var(--color-warn-ink);
+    padding: 0.9rem 1rem;
+    border-radius: var(--radius-m);
+    font-size: 0.95rem;
+  }
+  .notice strong { color: var(--color-warn-strong); }
+
+  .card {
+    background: var(--color-white);
+    border: 1px solid var(--color-rule);
+    border-radius: var(--radius-l);
+  }
+
+  /* Long-form text. */
+  .prose { max-width: var(--measure); }
+  .prose > * + * { margin-top: 1em; }
+  .prose h2 { margin-top: 2.2em; padding-top: 0.6em; border-top: 1px solid var(--color-rule); }
+  .prose h3 { margin-top: 1.8em; }
+  .prose ul, .prose ol { padding-left: 1.3em; }
+  .prose li + li { margin-top: 0.35em; }
+  .prose li::marker { color: var(--color-primary); }
+  .prose table { width: 100%; border-collapse: collapse; font-size: 0.95rem; display: block; overflow-x: auto; }
+  .prose th, .prose td { border-bottom: 1px solid var(--color-rule); padding: 0.55rem 0.6rem; text-align: left; vertical-align: top; }
+  .prose th { font-family: var(--font-display); color: var(--color-forest); background: var(--color-paper-2); }
+  .prose blockquote { margin-left: 0; padding-left: 1rem; border-left: 3px solid var(--color-gold); color: var(--color-muted); }
+  .prose code { font-family: var(--font-mono); font-size: 0.9em; background: var(--color-paper-2); padding: 0.1em 0.35em; border-radius: 4px; }
+  .prose strong { color: var(--color-forest); }
+
+  /* Fact table used on profiles. */
+  .facts { width: 100%; border-collapse: collapse; font-size: 0.97rem; }
+  .prose .facts th, .facts th { background: transparent; font-family: var(--font-body); width: 40%; text-align: left; font-weight: 600; color: var(--color-muted); padding: 0.6rem 0.75rem 0.6rem 0; vertical-align: top; }
+  .facts td { padding: 0.6rem 0; }
+  .facts tr + tr th, .facts tr + tr td { border-top: 1px solid var(--color-rule); }
+  .unverified { color: var(--color-muted); font-style: italic; }
+
+  .visually-hidden {
+    position: absolute !important;
+    width: 1px; height: 1px;
+    padding: 0; margin: -1px;
+    overflow: hidden; clip: rect(0, 0, 0, 0);
+    white-space: nowrap; border: 0;
+  }
+}
+
+/* ---------------------------------------------------------------
+   Layout rhythm + mobile-first card grids (2 columns on phones).
+   --------------------------------------------------------------- */
+:root {
+  --space-section: 2.75rem;
+}
+@media (min-width: 768px) {
+  :root { --space-section: 4rem; }
+}
+@layer components {
+  .section { padding-block: var(--space-section); }
+  .card-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.65rem;
+    margin-inline: 0;
+    padding: 0;
+    list-style: none;
+  }
+  @media (min-width: 640px) { .card-grid { gap: 0.85rem; } }
+  @media (min-width: 900px) { .card-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+  @media (min-width: 1200px) { .card-grid:not(.card-grid-narrow) { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+  .card-grid-narrow { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  @media (min-width: 900px) { .card-grid-narrow { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+}
+
+/* Tap targets for citation markers (WCAG 2.5.8 minimum 24×24). */
+.prose sup a {
+  display: inline-grid;
+  place-items: center;
+  min-width: 24px;
+  min-height: 24px;
+  margin-inline: 1px;
+  border-radius: 6px;
+  font-size: 0.78rem;
+  text-decoration: none;
+  background: var(--color-paper-2);
+}
+.prose sup a:hover { background: var(--color-tint-hover); }
+.prose sup { vertical-align: 0.35em; line-height: 0; }

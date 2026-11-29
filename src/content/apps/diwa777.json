@@ -1,0 +1,161 @@
+{
+  "slug": "diwa777",
+  "name": "Diwa777",
+  "aliases": [
+    "Diwa 777",
+    "Diva 777",
+    "Diwa777 Casino"
+  ],
+  "categories": [
+    "multi-game",
+    "slots",
+    "777"
+  ],
+  "candidateCategories": [
+    "777"
+  ],
+  "summary": "Diwa777 — also written Diwa 777 and, on one site, “Diva 777” — is an online casino brand promoted on several look-alike domains. The two we read, diwa-777.com and diva-777.com, offer slots, live casino, crash and table games (one adds sports betting), and are the only sites in this research to name a company and licence: “M.JJ.B GREAT THE FUTURE” with a Cyprus-issued licence “B067”, both unverified.",
+  "publisher": null,
+  "packageName": null,
+  "operatingSystems": [
+    "Android",
+    "Web"
+  ],
+  "version": null,
+  "releaseDate": null,
+  "availability": "available",
+  "businessModel": "real-money",
+  "networkRelationship": "none",
+  "iconAsset": "diwa777",
+  "iconApproved": true,
+  "screenshots": [],
+  "features": [
+    {
+      "text": "Game types on its website: slots, live casino, fishing, table games (blackjack, roulette, baccarat, poker) and crash games; the diva-777.com variant adds sports betting.",
+      "sourceIds": [
+        "website",
+        "website-2"
+      ]
+    },
+    {
+      "text": "Both sites have an “App Download” page and a web login; no iOS app is described.",
+      "sourceIds": [
+        "website",
+        "website-2"
+      ]
+    },
+    {
+      "text": "The websites describe deposits, withdrawals, net banking and percentage bonuses.",
+      "sourceIds": [
+        "website",
+        "website-2"
+      ]
+    }
+  ],
+  "permissions": [],
+  "versionHistory": [],
+  "risks": [
+    {
+      "text": "Diwa777 presents itself as an online casino and betting platform. Gambling carries a risk of losing money and may be restricted or prohibited where you live.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "The footer licence statement (“B067”, Cyprus) is garbled and refers to a different domain, Diwa.bet. We could not verify the company or the licence.",
+      "sourceIds": [
+        "website"
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is it Diwa777 or Diva 777?",
+      "answer": "Both spellings are used, on separate websites that share the same footer text. We treat them as the same brand presentation, but could not verify that one operator controls both."
+    },
+    {
+      "question": "Is Diwa777 licensed?",
+      "answer": "Its website footer claims licence “B067” from a provider regulated by the Government of Cyprus, for a company registered as HE453694. The text is garbled and we could not verify it."
+    },
+    {
+      "question": "Are all “Diwa” apps from the same company?",
+      "answer": "We found no evidence of that. A third-party Diwa download site explicitly says it is not connected to any official Diwa operator."
+    }
+  ],
+  "relatedAppIds": [
+    "hindi777",
+    "jaiho-777",
+    "diwaplay"
+  ],
+  "sources": [
+    {
+      "id": "website",
+      "url": "https://diwa-777.com/",
+      "title": "Diwa 777 Official | Diwa777 Game Apk Download",
+      "publisher": "Self-described app website (operator not independently verified)",
+      "sourceType": "app-website",
+      "accessed": "2026-11-29",
+      "supports": "Slots, live casino, fishing, table and crash games; deposits and withdrawals; footer names operator “M.JJ.B GREAT THE FUTURE” (registration HE453694) running “Diwa.bet” and licence “B067” said to be issued by a provider regulated by the Government of Cyprus."
+    },
+    {
+      "id": "website-2",
+      "url": "https://diva-777.com/",
+      "title": "Diva 777 is India’s Leading Online Casino & Sports Betting Platform",
+      "publisher": "Self-described app website (operator not independently verified)",
+      "sourceType": "app-website",
+      "accessed": "2026-11-29",
+      "supports": "Same footer and operator text as diwa-777.com; adds sports betting; spells the brand “Diva”."
+    },
+    {
+      "id": "diwagaming",
+      "url": "https://diwagaming.com/",
+      "title": "Diwa Game – All Diwa Games APK (diwagaming.com)",
+      "publisher": "DiwaGaming.com (third-party APK information site; states it is not affiliated with any Diwa operator)",
+      "sourceType": "directory",
+      "accessed": "2026-11-29",
+      "supports": "Third-party APK site listing Diwa 777 among Diwa-branded games; says it is not operated by any official Diwa company."
+    }
+  ],
+  "sourceConflicts": [
+    {
+      "field": "Website and spelling",
+      "note": "Two sites (diwa-777.com and diva-777.com) use the same footer but spell the brand differently; at least two other domains also claim to be the official Diwa777 site, and one of them did not resolve when checked."
+    },
+    {
+      "field": "Operator",
+      "note": "Both footers say the site is operated as “Diwa.bet”, a domain neither of them uses."
+    }
+  ],
+  "lastVerified": "2026-11-29",
+  "dateModified": "2026-11-29",
+  "reviewedBy": "YonoCompany Editorial Team",
+  "status": "published",
+  "editorNotes": [
+    "Scaffolded from icons/Diwa777.jpg. Name is a filename-derived candidate; confirm the exact name from an official source.",
+    "Researched 2026-11-29 from the app's own website (Google Play excluded by owner instruction). Before publishing: re-open each source, confirm identity, disclose networkRelationship, set reviewedBy/lastVerified, confirm icon rights.",
+    "Researched 2026-11-29 (round 1) from the app's own website. Before publishing: re-open each source, confirm identity, set reviewedBy/lastVerified, confirm icon rights.",
+    "Researched 2026-11-29 (round 1) from the app's own website. Verified by the site owner on 2026-11-29 from the staging copy and published as reviewed by YonoCompany Editorial Team."
+  ],
+  "statedOperator": {
+    "name": "M.JJ.B GREAT THE FUTURE, operating “Diwa.bet” (as stated in the website footer)",
+    "contact": null,
+    "sourceIds": [
+      "website"
+    ]
+  },
+  "businessModelSourceIds": [
+    "website"
+  ],
+  "websiteDomains": [
+    "diwa-777.com",
+    "diva-777.com"
+  ],
+  "research": {
+    "level": "website",
+    "date": "2026-11-29",
+    "notes": null
+  },
+  "availabilitySourceIds": [
+    "website"
+  ]
+}

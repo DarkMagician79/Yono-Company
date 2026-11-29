@@ -1,0 +1,108 @@
+{
+  "slug": "example-rummy-one",
+  "name": "Example Rummy One",
+  "aliases": [
+    "ERX1"
+  ],
+  "categories": [
+    "rummy"
+  ],
+  "candidateCategories": [],
+  "summary": "Example Rummy One is a FICTIONAL test fixture used only by the automated fixture build to exercise the published-profile template. It does not describe a real application.",
+  "publisher": {
+    "name": "Fixture Publisher Ltd (fictional)",
+    "url": "https://example.com/",
+    "sourceIds": [
+      "fixture-src"
+    ]
+  },
+  "packageName": "com.example.fixture1",
+  "operatingSystems": [
+    "Android"
+  ],
+  "version": "1.0.0",
+  "releaseDate": "2026-01-01",
+  "availability": "available",
+  "businessModel": "free-to-play",
+  "networkRelationship": "commercial",
+  "iconAsset": "rummy-91",
+  "iconApproved": true,
+  "screenshots": [],
+  "features": [
+    {
+      "text": "Fictional feature for template testing.",
+      "sourceIds": [
+        "fixture-src"
+      ]
+    }
+  ],
+  "permissions": [
+    {
+      "name": "Internet",
+      "purpose": "Fictional purpose.",
+      "sourceIds": [
+        "fixture-src"
+      ]
+    }
+  ],
+  "versionHistory": [
+    {
+      "version": "1.0.0",
+      "date": "2026-01-01",
+      "notes": "Fictional release.",
+      "sourceIds": [
+        "fixture-src"
+      ]
+    }
+  ],
+  "risks": [
+    {
+      "text": "Fictional risk note.",
+      "sourceIds": [
+        "fixture-src"
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is Example Rummy One real?",
+      "answer": "No, it is a fictional test fixture."
+    }
+  ],
+  "relatedAppIds": [
+    "example-rummy-two",
+    "example-rummy-three"
+  ],
+  "sources": [
+    {
+      "id": "fixture-src",
+      "url": "https://example.com/",
+      "title": "Example Domain",
+      "publisher": "IANA (reserved example domain)",
+      "sourceType": "reference",
+      "accessed": "2026-11-29",
+      "supports": "Fixture only; supports nothing."
+    }
+  ],
+  "sourceConflicts": [],
+  "lastVerified": "2026-11-21",
+  "dateModified": "2026-11-21",
+  "reviewedBy": "Fixture Reviewer",
+  "status": "published",
+  "editorNotes": [
+    "TEST FIXTURE — never copy into src/content."
+  ],
+  "businessModelSourceIds": [
+    "fixture-src"
+  ],
+  "referral": {
+    "url": "https://referral.example.org/?code=FIXTURE01&t=1795000000",
+    "suppliedName": "Example Rummy One",
+    "destinationBrand": "Example Rummy One",
+    "check": "match",
+    "checkedOn": "2026-11-29",
+    "conflict": null,
+    "note": "Fictional fixture link (reserved example domain).",
+    "enabled": true
+  }
+}

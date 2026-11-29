@@ -1,0 +1,29 @@
+{
+  "$comment": "Human-reviewed overrides for scripts/audit-assets.mjs, keyed by exact filename in icons/. 'slug' re-files an icon under another slug group (as an alternate unless it wins the primary rule). 'blocked' prevents the artwork from being shown for that slug; the site then uses a monogram. Visual review performed 2026-11-29 from a contact sheet of all 90 files. None of these notes establish app identity, ownership or rights.",
+  "aliases": {
+    "at9zwghcmujmrj8fze1h.webp": {
+      "slug": "love-rummy",
+      "reason": "Opaque filename; artwork wordmark reads 'LOVE RUMMY' and is near-identical (dHash distance 1) to 'Love Rummy.webp'."
+    },
+    "Jahio 777.webp": {
+      "slug": "jaiho-777",
+      "reason": "Filename misspelling; artwork wordmark reads 'JAIHO 777'.",
+      "identityNote": "Two different artworks exist for 'Jaiho 777' (Jaiho 777.png and Jahio 777.webp). Confirm which is current before approval."
+    },
+    "Jaiho Win.webp": {
+      "identityNote": "Corrected 2026-11-29: artwork reads 'JAIHO WIN'. An earlier review misread it as Jaiho Arcade because both use the same frame (dHash distance 0 is the shared template, not the same logo; SHA-256 differs). Owner confirmed this is the Jaiho Win logo; site jaihowin.cc."
+    },
+    "Yono Games.webp": {
+      "identityNote": "Owner-verified 2026-11-29 as the real logo: one shared logo is used by Yono Games, Yono Rummy and Yono Slots (byte-identical to Yono Rummy.webp and Yono Slots.webp)."
+    },
+    "Yono Rummy.webp": {
+      "identityNote": "Owner-verified 2026-11-29 as the real logo: one shared logo is used by Yono Games, Yono Rummy and Yono Slots (byte-identical to Yono Games.webp and Yono Slots.webp)."
+    },
+    "Yono Slots.webp": {
+      "identityNote": "Owner-verified 2026-11-29 as the real logo: one shared logo is used by Yono Games, Yono Rummy and Yono Slots (byte-identical to Yono Games.webp and Yono Rummy.webp)."
+    },
+    "Jaiho Slot.webp": {
+      "identityNote": "Resolved 2026-11-29: artwork reads 'JAIHO SLOTS' and the app's website (jaihoslots.com) uses 'Jaiho Slots'. The app record is now jaiho-slots; the asset slug stays jaiho-slot."
+    }
+  }
+}

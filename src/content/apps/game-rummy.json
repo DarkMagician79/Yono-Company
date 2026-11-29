@@ -1,0 +1,134 @@
+{
+  "slug": "game-rummy",
+  "name": "Game Rummy",
+  "aliases": [],
+  "categories": [
+    "multi-game",
+    "rummy"
+  ],
+  "candidateCategories": [
+    "rummy",
+    "multi-game"
+  ],
+  "summary": "Game Rummy is an Android card-game app whose brand address gamerummy.com redirects to gamerummy.fun. The page offers rummy, poker, Ludo and casino-style games with a bonus on cash deposits, and credits “Yono Tech Co.Ltd. Inc.”",
+  "publisher": null,
+  "packageName": null,
+  "operatingSystems": [
+    "Android"
+  ],
+  "version": null,
+  "releaseDate": null,
+  "availability": "available",
+  "businessModel": "real-money",
+  "networkRelationship": "commercial",
+  "iconAsset": "game-rummy",
+  "iconApproved": true,
+  "screenshots": [],
+  "features": [
+    {
+      "text": "Game types listed on its website: Rummy, Poker, Ludo, Crash, Andar Bahar, Wingo Lottery, 7 Up Down, Dragon & Tiger, Jhandi Munda, Roulette and Baccarat.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "Offered as an Android APK download from the website; no iOS app or app-store listing is described.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "Money features on the website: “Get 5% Bonus on every Add Cash up to ₹100,000” and “Instant Withdrawals of Winnings in 24X7”.",
+      "sourceIds": [
+        "website"
+      ]
+    }
+  ],
+  "permissions": [],
+  "versionHistory": [],
+  "risks": [
+    {
+      "text": "Game Rummy’s website describes cash deposits or withdrawals. Real-money gaming carries a risk of losing money and may be restricted or prohibited where you live.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "The website names “Yono Tech Co.Ltd. Inc.” and shows no gaming licence, regulator or postal address.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "Much of the page repeats template text found on many other app websites, including passages about a different product (the fantasy-cricket app Gamezy).",
+      "sourceIds": [
+        "website"
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Which address does Game Rummy use?",
+      "answer": "gamerummy.com forwards permanently to gamerummy.fun. A referral page for the app is at gamerummyn.com — another variation of the name."
+    }
+  ],
+  "relatedAppIds": [
+    "abc-rummy",
+    "gogo-rummy",
+    "rummy77"
+  ],
+  "sources": [
+    {
+      "id": "website",
+      "url": "https://gamerummy.com/",
+      "title": "Game Rummy | Trusted Online Gaming site (gamerummy.com → gamerummy.fun)",
+      "publisher": "Self-described app website (operator not independently verified)",
+      "sourceType": "app-website",
+      "accessed": "2026-11-29",
+      "supports": "gamerummy.com redirects (301) to gamerummy.fun; game list, Android APK, deposits and withdrawals; names “Yono Tech Co.Ltd. Inc.”; contact support@GameRummy.com."
+    }
+  ],
+  "sourceConflicts": [],
+  "lastVerified": "2026-11-29",
+  "dateModified": "2026-11-29",
+  "reviewedBy": "YonoCompany Editorial Team",
+  "status": "published",
+  "editorNotes": [
+    "Scaffolded from icons/Game Rummy.webp. Name is a filename-derived candidate; confirm the exact name from an official source.",
+    "Directory-only evidence (2026-11-29): Listed only. Not publishable on directory evidence alone.",
+    "Researched 2026-11-29 (round 2) from the app's own website. Before publishing: re-open each source, confirm identity, set reviewedBy/lastVerified, confirm icon rights.",
+    "Researched 2026-11-29 (round 2) from the app's own website. Verified by the site owner on 2026-11-29 from the staging copy and published as reviewed by YonoCompany Editorial Team."
+  ],
+  "research": {
+    "level": "website",
+    "date": "2026-11-29",
+    "notes": "The website uses the shared “Launched in 2017 … Tech Co.Ltd. Inc.” template found on many apps in this directory."
+  },
+  "referral": {
+    "url": "https://gamerummyn.com/?code=Q6WC8KD1LZH&t=1795064623",
+    "suppliedName": "Game Rummy",
+    "destinationBrand": "Game Rummy",
+    "check": "match",
+    "checkedOn": "2026-11-29",
+    "conflict": null,
+    "note": null,
+    "enabled": true
+  },
+  "statedOperator": {
+    "name": "Yono Tech Co.Ltd. Inc. (as named on the website)",
+    "contact": "support@GameRummy.com",
+    "sourceIds": [
+      "website"
+    ]
+  },
+  "businessModelSourceIds": [
+    "website"
+  ],
+  "websiteDomains": [
+    "gamerummy.com",
+    "gamerummy.fun"
+  ],
+  "availabilitySourceIds": [
+    "website"
+  ]
+}

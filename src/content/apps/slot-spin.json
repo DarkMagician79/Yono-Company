@@ -1,0 +1,52 @@
+{
+  "slug": "slot-spin",
+  "name": "Slot Spin",
+  "aliases": [],
+  "categories": [],
+  "candidateCategories": [
+    "slots",
+    "spin"
+  ],
+  "summary": null,
+  "publisher": null,
+  "packageName": null,
+  "operatingSystems": [],
+  "version": null,
+  "releaseDate": null,
+  "availability": "unknown",
+  "businessModel": "unknown",
+  "networkRelationship": "commercial",
+  "iconAsset": "slot-spin",
+  "iconApproved": false,
+  "screenshots": [],
+  "features": [],
+  "permissions": [],
+  "versionHistory": [],
+  "risks": [],
+  "faq": [],
+  "relatedAppIds": [],
+  "sources": [],
+  "sourceConflicts": [],
+  "lastVerified": null,
+  "dateModified": null,
+  "reviewedBy": null,
+  "status": "draft",
+  "editorNotes": [
+    "Scaffolded from icons/Slot Spin.webp. Name is a filename-derived candidate; confirm the exact name from an official source."
+  ],
+  "research": {
+    "level": "none",
+    "date": "2026-11-29",
+    "notes": "No own website or directory listing found in the 2026-11-29 research rounds. Brand-domain check: slotspin.com does not resolve."
+  },
+  "referral": {
+    "url": "https://www.slotsspini.com/?code=XJBN9XTDKBN&t=1795063498",
+    "suppliedName": "Slot Spin",
+    "destinationBrand": "Slots Spin",
+    "check": "match",
+    "checkedOn": "2026-11-29",
+    "conflict": null,
+    "note": "Page spells the brand “Slots Spin”; artwork and inventory say “Slot Spin”.",
+    "enabled": true
+  }
+}

@@ -1,0 +1,134 @@
+{
+  "slug": "spin-101",
+  "name": "Spin 101",
+  "aliases": [
+    "Spin101"
+  ],
+  "categories": [
+    "multi-game",
+    "rummy"
+  ],
+  "candidateCategories": [
+    "spin"
+  ],
+  "summary": "Spin 101 (Spin101) is an Android gaming app at spin101.com whose title presents it as a “TeenPatti and Game Guide”, although the page itself is the familiar app template offering rummy, Teen Patti and crash games with a bonus on cash deposits.",
+  "publisher": null,
+  "packageName": null,
+  "operatingSystems": [
+    "Android"
+  ],
+  "version": null,
+  "releaseDate": null,
+  "availability": "available",
+  "businessModel": "real-money",
+  "networkRelationship": "commercial",
+  "iconAsset": "spin-101",
+  "iconApproved": true,
+  "screenshots": [],
+  "features": [
+    {
+      "text": "Game types listed on its website: Rummy, Ludo, Poker, Crash, Andar Bahar, Wingo Lottery, 7 Up Down, Dragon & Tiger, Jhandi Munda, Roulette and Teen Patti.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "Offered as an Android APK download from the website; no iOS app or app-store listing is described.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "Money features on the website: “Get 5% Bonus on every Add Cash up to ₹100,000” and “Instant Withdrawals of Winnings in 24X7”.",
+      "sourceIds": [
+        "website"
+      ]
+    }
+  ],
+  "permissions": [],
+  "versionHistory": [],
+  "risks": [
+    {
+      "text": "Spin 101’s website describes cash deposits or withdrawals. Real-money gaming carries a risk of losing money and may be restricted or prohibited where you live.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "The website names “Yono Tech Co.Ltd. Inc.” and shows no gaming licence, regulator or postal address.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "Much of the page repeats template text found on many other app websites, including passages about a different product (the fantasy-cricket app Gamezy).",
+      "sourceIds": [
+        "website"
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is spin101.com a guide or the app?",
+      "answer": "Its title says “Game Guide”, but the page content is an app download page with deposit and withdrawal promotions."
+    }
+  ],
+  "relatedAppIds": [
+    "spin-winner",
+    "spin-gold",
+    "spin-lucky"
+  ],
+  "sources": [
+    {
+      "id": "website",
+      "url": "https://spin101.com/",
+      "title": "Spin 101 | Spin101, TeenPatti and Game Guide",
+      "publisher": "Self-described app website (operator not independently verified)",
+      "sourceType": "app-website",
+      "accessed": "2026-11-29",
+      "supports": "Game list, Android APK, deposit bonus and withdrawals; names “Yono Tech Co.Ltd. Inc.”; contact support@spin101.com."
+    }
+  ],
+  "sourceConflicts": [],
+  "lastVerified": "2026-11-29",
+  "dateModified": "2026-11-29",
+  "reviewedBy": "YonoCompany Editorial Team",
+  "status": "published",
+  "editorNotes": [
+    "Scaffolded from icons/Spin 101.webp. Name is a filename-derived candidate; confirm the exact name from an official source.",
+    "Directory-only evidence (2026-11-29): Listed only. Not publishable on directory evidence alone.",
+    "Researched 2026-11-29 (round 2) from the app's own website. Before publishing: re-open each source, confirm identity, set reviewedBy/lastVerified, confirm icon rights.",
+    "Researched 2026-11-29 (round 2) from the app's own website. Verified by the site owner on 2026-11-29 from the staging copy and published as reviewed by YonoCompany Editorial Team."
+  ],
+  "research": {
+    "level": "website",
+    "date": "2026-11-29",
+    "notes": "The website uses the shared “Launched in 2017 … Tech Co.Ltd. Inc.” template found on many apps in this directory."
+  },
+  "referral": {
+    "url": "https://spin101-e.net/?code=Z9BC97JZ451&t=1795059767",
+    "suppliedName": "Spin 101",
+    "destinationBrand": "Spin 101",
+    "check": "match",
+    "checkedOn": "2026-11-29",
+    "conflict": null,
+    "note": null,
+    "enabled": true
+  },
+  "statedOperator": {
+    "name": "Yono Tech Co.Ltd. Inc. (as named on the website)",
+    "contact": "support@spin101.com",
+    "sourceIds": [
+      "website"
+    ]
+  },
+  "businessModelSourceIds": [
+    "website"
+  ],
+  "websiteDomains": [
+    "spin101.com"
+  ],
+  "availabilitySourceIds": [
+    "website"
+  ]
+}

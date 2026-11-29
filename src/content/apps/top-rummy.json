@@ -1,0 +1,139 @@
+{
+  "slug": "top-rummy",
+  "name": "Top Rummy",
+  "aliases": [],
+  "categories": [
+    "multi-game",
+    "rummy"
+  ],
+  "candidateCategories": [
+    "rummy"
+  ],
+  "summary": "Top Rummy is an Android card-game app promoted at toprummy.xyz. Its website uses the same “Join in …! Play over 60+ Games and Win Cash” page found on several other apps, offering rummy, Teen Patti, poker and Ludo tiles, a sign-up bonus and cashback, without naming who runs it.",
+  "publisher": null,
+  "packageName": null,
+  "operatingSystems": [
+    "Android"
+  ],
+  "version": null,
+  "releaseDate": null,
+  "availability": "available",
+  "businessModel": "real-money",
+  "networkRelationship": "commercial",
+  "iconAsset": "top-rummy",
+  "iconApproved": true,
+  "screenshots": [],
+  "features": [
+    {
+      "text": "Game tiles shown on its website: Rummy, Teen Patti, Texas Poker, Domino, Ludo, Dragon & Tiger, Andar Bahar and Up Down. The site says it offers “over 60+ Games”.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "The website has a single download button and contact links (Telegram, WhatsApp, live chat); it does not describe an iOS or app-store version.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "Promotional text on the website: “Play over 60+ Games and Win Cash”, “Get 100 Bonus” and “Cashback”.",
+      "sourceIds": [
+        "website"
+      ]
+    }
+  ],
+  "permissions": [],
+  "versionHistory": [],
+  "risks": [
+    {
+      "text": "Top Rummy’s website promises cash wins and cashback, which indicates real-money play. Real-money gaming carries a risk of losing money and may be restricted or prohibited where you live.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "The website names no operating company, licence, address or e-mail address.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "The same page layout and wording appear on several other app websites under different names, so the page itself says little about who runs this app.",
+      "sourceIds": [
+        "website"
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is Top Rummy connected to Yono apps?",
+      "answer": "The artwork for Top Rummy includes a “you only need one games app” tagline, but its website does not mention Yono and we found no source linking them."
+    },
+    {
+      "question": "Why does Top Rummy’s website look like other apps’ sites?",
+      "answer": "It uses the same “Join in …! Play over 60+ Games and Win Cash” template as OK Rummy, Love Rummy and others. A shared template does not show who runs the app."
+    }
+  ],
+  "relatedAppIds": [
+    "love-rummy",
+    "win-rummy",
+    "ok-rummy"
+  ],
+  "sources": [
+    {
+      "id": "website",
+      "url": "https://www.toprummy.xyz/",
+      "title": "Top Rummy – “Join in Top Rummy!”",
+      "publisher": "Self-described app website (operator not independently verified)",
+      "sourceType": "app-website",
+      "accessed": "2026-11-29",
+      "supports": "Game tiles, “Play over 60+ Games and Win Cash”, “Get 100 Bonus”, “Cashback”; no operator stated."
+    },
+    {
+      "id": "prosafebet",
+      "url": "https://prosafebet.com/casinos/detail?sign=Top-rummy",
+      "title": "TOP RUMMY – Pro Safe Bet listing",
+      "publisher": "Pro Safe Bet (gambling affiliate directory)",
+      "sourceType": "directory",
+      "accessed": "2026-11-29",
+      "supports": "Links to toprummy.xyz; describes “Fast withdrawals” and “Fast recharge”, Android, version 1.0.0."
+    }
+  ],
+  "sourceConflicts": [],
+  "lastVerified": "2026-11-29",
+  "dateModified": "2026-11-29",
+  "reviewedBy": "YonoCompany Editorial Team",
+  "status": "published",
+  "editorNotes": [
+    "Scaffolded from icons/Top Rummy.webp. Name is a filename-derived candidate; confirm the exact name from an official source.",
+    "Researched 2026-11-29 from the app's own website (Google Play excluded by owner instruction). Before publishing: re-open each source, confirm identity, disclose networkRelationship, set reviewedBy/lastVerified, confirm icon rights.",
+    "Researched 2026-11-29 (round 1) from the app's own website. Before publishing: re-open each source, confirm identity, set reviewedBy/lastVerified, confirm icon rights.",
+    "Researched 2026-11-29 (round 1) from the app's own website. Verified by the site owner on 2026-11-29 from the staging copy and published as reviewed by YonoCompany Editorial Team."
+  ],
+  "statedOperator": null,
+  "businessModelSourceIds": [
+    "website"
+  ],
+  "websiteDomains": [
+    "toprummy.xyz"
+  ],
+  "research": {
+    "level": "website",
+    "date": "2026-11-29",
+    "notes": "The website uses a “Join in …! Play over 60+ Games and Win Cash” template shared with several other apps in this directory."
+  },
+  "referral": {
+    "url": "https://spinrummy.now/?code=R3JHN23HLWH&t=1795059728",
+    "suppliedName": "Top Rummy",
+    "destinationBrand": "Spin Rummy",
+    "check": "owner-verified",
+    "checkedOn": "2026-11-29",
+    "conflict": null,
+    "note": "Owner-verified 2026-11-29. Our check (2026-11-29): mismatch, page branded “Spin Rummy”. Previously flagged: Top Rummy / Spin Rummy share one URL. Domain and page are branded Spin Rummy, not Top Rummy.",
+    "enabled": true
+  },
+  "availabilitySourceIds": [
+    "website"
+  ]
+}

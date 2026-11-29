@@ -1,0 +1,88 @@
+---
+import type { GetStaticPaths } from 'astro';
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import AppCard from '../../../components/AppCard.astro';
+import Breadcrumbs from '../../../components/Breadcrumbs.astro';
+import CategoryIcon from '../../../components/CategoryIcon.astro';
+import { appPath, categoryPath, getCategoryRoutes, referralFirst, type CategoryRoute } from '../../../lib/applications';
+import { breadcrumbList, ids, itemList, webPage } from '../../../lib/schema';
+
+export const getStaticPaths = (async () => {
+  const routes = await getCategoryRoutes();
+  return routes.map((route) => ({ params: { slug: route.category.slug }, props: { route, all: routes } }));
+}) satisfies GetStaticPaths;
+
+interface Props {
+  route: CategoryRoute;
+  all: CategoryRoute[];
+}
+const { route, all } = Astro.props;
+const { category, indexable } = route;
+const apps = referralFirst(route.apps);
+const path = categoryPath(category);
+
+const seo = {
+  title: `${category.name} – Yono Games Directory`,
+  description: `${category.definition} ${apps.length} ${apps.length === 1 ? 'profile' : 'profiles'} listed with sourced details.`,
+  path,
+  noindex: !indexable,
+  ogImage: `/images/og/category-${category.slug}.png`,
+  ogImageAlt: `${category.name} — category guide on YonoCompany`,
+};
+const crumbs = [
+  { name: 'Home', path: '/' },
+  { name: 'Yono Games', path: '/yono-games/' },
+  { name: category.name, path },
+];
+const schema = [
+  webPage({ path, name: category.name, description: seo.description, type: 'CollectionPage', breadcrumb: true, mainEntityId: ids.itemList(path) }),
+  itemList(path, apps.map((a) => ({ name: a.name, path: appPath(a) }))),
+  breadcrumbList(path, crumbs),
+];
+---
+<BaseLayout seo={seo} schema={schema}>
+  <div class="ledger border-b border-rule">
+    <div class="wrap py-10">
+      <Breadcrumbs items={crumbs} />
+      <div class="mt-6 flex items-center gap-3 text-primary"><CategoryIcon slug={category.slug} size={40} /></div>
+      <h1 class="mt-3 mb-0">{category.name}</h1>
+      <p class="mt-4 max-w-[36em] text-[1.08rem] text-muted">{category.definition}</p>
+    </div>
+  </div>
+
+  <div class="wrap grid gap-12 py-10 lg:grid-cols-[minmax(0,1fr)_22rem]">
+    <div class="min-w-0">
+      <h2 class="mt-0">Listed applications</h2>
+      <ul class="card-grid card-grid-narrow mt-5">
+        {apps.map((app) => <AppCard app={app} />)}
+      </ul>
+
+      <section class="prose mt-12" aria-labelledby="about-cat">
+        <h2 id="about-cat">About this category</h2>
+        {category.body.map((p) => <p>{p}</p>)}
+      </section>
+    </div>
+    <aside class="space-y-6 lg:sticky lg:top-[calc(var(--header-h)+1.25rem)] lg:self-start">
+      <div class="card p-5">
+        <h2 class="m-0 text-[1.05rem]">Questions to ask before installing</h2>
+        <ul class="mt-3 mb-0 space-y-2 pl-5 text-[0.95rem]">
+          {category.checks.map((c) => <li>{c}</li>)}
+        </ul>
+      </div>
+      {
+        all.length > 1 && (
+          <nav class="card p-5" aria-label="Other categories">
+            <h2 class="m-0 text-[1.05rem]">Other game types</h2>
+            <ul class="mt-3 mb-0 list-none space-y-1 p-0">
+              {all
+                .filter((r) => r.category.slug !== category.slug)
+                .map((r) => (
+                  <li><a href={categoryPath(r.category)}>{r.category.name}</a></li>
+                ))}
+            </ul>
+          </nav>
+        )
+      }
+    </aside>
+  </div>
+</BaseLayout>

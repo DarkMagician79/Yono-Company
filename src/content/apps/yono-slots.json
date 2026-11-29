@@ -1,0 +1,131 @@
+{
+  "slug": "yono-slots",
+  "name": "Yono Slots",
+  "aliases": [
+    "YonoSlots"
+  ],
+  "categories": [
+    "multi-game",
+    "slots"
+  ],
+  "candidateCategories": [
+    "slots"
+  ],
+  "summary": "Yono Slots is a real-cash slots platform at yonoslots.com with a much larger named catalogue than most sites here — Fortune Gems, Gates of Olympus, Aviator, JetX and fishing games — available as an Android APK or, for iPhone, in Safari. It promises instant UPI withdrawals and cites unnamed “independent testing laboratories”.",
+  "publisher": null,
+  "packageName": null,
+  "operatingSystems": [
+    "Android",
+    "Web"
+  ],
+  "version": null,
+  "releaseDate": null,
+  "availability": "available",
+  "businessModel": "real-money",
+  "networkRelationship": "commercial",
+  "iconAsset": "yono-slots",
+  "iconApproved": true,
+  "screenshots": [],
+  "features": [
+    {
+      "text": "Games on its website include slots (Fortune Gems, Gates of Olympus, Sugar Rush 1000), crash games (Aviator, JetX, CricketX), fishing games, Teen Patti, Dragon Tiger, Andar Bahar, blackjack, Mines and Plinko.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "Android APK, and the site says iPhone users can use the platform through the Safari browser.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "Money features: a ₹50 sign-up bonus and “Win real cash, withdraw instantly via UPI.”",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "States “Only 18+ players permitted” and “Play responsibly.”",
+      "sourceIds": [
+        "website"
+      ]
+    }
+  ],
+  "permissions": [],
+  "versionHistory": [],
+  "risks": [
+    {
+      "text": "Yono Slots presents itself as a real-cash slots platform. Real-money gaming carries a risk of losing money and may be restricted or prohibited where you live.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "It cites “certified RNG” and “independent testing laboratories” without naming them, and names no operator, licence or address.",
+      "sourceIds": [
+        "website"
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Does Yono Slots work on iPhone?",
+      "answer": "Its website says iPhone users can access it through the Safari browser; there is no iOS app."
+    }
+  ],
+  "relatedAppIds": [
+    "yono-games",
+    "yono-777",
+    "saga-slots"
+  ],
+  "sources": [
+    {
+      "id": "website",
+      "url": "https://yonoslots.com/",
+      "title": "Yono Slots – India’s Online Slots App | ₹50 Free Bonus, APK Download 2026",
+      "publisher": "Self-described app website (operator not independently verified)",
+      "sourceType": "app-website",
+      "accessed": "2026-11-29",
+      "supports": "Named slots, crash and fishing games plus Teen Patti and table games; Android APK and iPhone access via Safari; “Win real cash, withdraw instantly via UPI”; 18+ notice; no operator or e-mail stated."
+    }
+  ],
+  "sourceConflicts": [],
+  "lastVerified": "2026-11-29",
+  "dateModified": "2026-11-29",
+  "reviewedBy": "YonoCompany Editorial Team",
+  "status": "published",
+  "editorNotes": [
+    "Scaffolded from icons/Yono Slots.webp. Name is a filename-derived candidate; confirm the exact name from an official source.",
+    "Asset review: Yono Slots.webp: Byte-identical to Yono Games.webp and Yono Rummy.webp. Artwork is a generic chat-bubble mark resembling a third-party messaging logo, not application artwork.",
+    "Directory-only evidence (2026-11-29): No own website identified; ProSafeBet detail page has APK + Telegram only. 789jackpots.info mentions “YonoSlots” in a guide. Not publishable on directory evidence alone.",
+    "Icon owner-verified 2026-11-29 (iconApproved).",
+    "Researched 2026-11-29 (round 2) from the app's own website. Before publishing: re-open each source, confirm identity, set reviewedBy/lastVerified, confirm icon rights.",
+    "Researched 2026-11-29 (round 2) from the app's own website. Verified by the site owner on 2026-11-29 from the staging copy and published as reviewed by YonoCompany Editorial Team."
+  ],
+  "research": {
+    "level": "website",
+    "date": "2026-11-29",
+    "notes": null
+  },
+  "referral": {
+    "url": "https://www.yonoslotst.com/?code=KU8KBPX5EZB&t=1795059432",
+    "suppliedName": "Yono Slots",
+    "destinationBrand": "Yono Slots",
+    "check": "match",
+    "checkedOn": "2026-11-29",
+    "conflict": null,
+    "note": null,
+    "enabled": true
+  },
+  "statedOperator": null,
+  "businessModelSourceIds": [
+    "website"
+  ],
+  "websiteDomains": [
+    "yonoslots.com"
+  ],
+  "availabilitySourceIds": [
+    "website"
+  ]
+}

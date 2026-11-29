@@ -1,0 +1,23 @@
+---
+/** Hand-authored category pictograms on a shared 32px grid, 1.75px stroke. Decorative. */
+import type { CategorySlug } from '../lib/categories';
+
+const ICONS: Record<CategorySlug, string> = {
+  rummy: '<rect x="5" y="7" width="13" height="19" rx="2" transform="rotate(-10 11.5 16.5)"/><rect x="14" y="6" width="13" height="19" rx="2" transform="rotate(8 20.5 15.5)"/><path d="M20.5 12.5l1.8 3-1.8 3-1.8-3z"/>',
+  slots: '<rect x="4" y="7" width="24" height="18" rx="3"/><path d="M12 7v18M20 7v18"/><path d="M6.5 16h3M14.5 16h3M22.5 16h3"/>',
+  spin: '<circle cx="16" cy="17" r="10"/><path d="M16 7v20M6 17h20M9 10l14 14M23 10 9 24"/><path d="M13 3.5h6L16 7z"/>',
+  '777': '<rect x="4" y="6" width="24" height="20" rx="3"/><path d="M9 11h5l-3 10M14.5 11h5l-3 10M20 11h4"/>',
+  arcade: '<rect x="5" y="19" width="22" height="8" rx="2.5"/><path d="M16 19v-8"/><circle cx="16" cy="8" r="3.5"/><path d="M22 23h.01M10 23h2"/>',
+  bingo: '<rect x="4" y="5" width="24" height="22" rx="2.5"/><path d="M4 12h24M4 19.5h24M12 5v22M20 5v22"/><circle cx="16" cy="15.75" r="2.2"/>',
+  'multi-game': '<rect x="4" y="4" width="10.5" height="10.5" rx="2"/><rect x="17.5" y="4" width="10.5" height="10.5" rx="2"/><rect x="4" y="17.5" width="10.5" height="10.5" rx="2"/><circle cx="22.75" cy="22.75" r="5.25"/>',
+  offline: '<rect x="9" y="3.5" width="14" height="25" rx="2.5"/><path d="M14 25h4"/><path d="M12.5 14a5 5 0 0 1 7 0M14.3 16.6a2.2 2.2 0 0 1 3.4 0M10.5 9.5l11 11"/>',
+};
+
+interface Props {
+  slug: CategorySlug;
+  size?: number;
+  class?: string;
+}
+const { slug, size = 32, class: cls } = Astro.props;
+---
+<svg viewBox="0 0 32 32" width={size} height={size} fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" class={cls} set:html={ICONS[slug]} />

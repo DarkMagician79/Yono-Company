@@ -1,0 +1,203 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import Icon from '../../components/Icon.astro';
+import { OWNER } from '../../config/site';
+import { breadcrumbList, webPage } from '../../lib/schema';
+
+const path = '/contact/';
+const seo = {
+  title: 'Contact YonoCompany – Inquiries & Corrections',
+  description: 'Contact YonoCompany with questions, corrections to app profiles, artwork or rights requests, and privacy requests. We do not provide app support.',
+  path,
+  ogImage: '/images/og/contact.jpg',
+  ogImageAlt: 'Contact YonoCompany — questions and corrections',
+};
+const crumbs = [
+  { name: 'Home', path: '/' },
+  { name: 'Contact Us', path },
+];
+const schema = [webPage({ path, name: seo.title, description: seo.description, type: 'ContactPage', breadcrumb: true }), breadcrumbList(path, crumbs)];
+const topics = [
+  ['general', 'General question'],
+  ['correction', 'Correction to a profile or guide'],
+  ['developer', 'I represent an app or its developer'],
+  ['rights', 'Artwork, trademark or rights request'],
+  ['privacy', 'Privacy or data request'],
+  ['other', 'Something else'],
+] as const;
+---
+<BaseLayout seo={seo} schema={schema}>
+  <div class="ledger border-b border-rule">
+    <div class="wrap py-10">
+      <Breadcrumbs items={crumbs} />
+      <h1 class="mt-5 mb-0">Contact YonoCompany</h1>
+      <p class="mt-4 mb-0 max-w-[35em] text-[1.08rem] text-muted">
+        Questions, corrections and rights requests are read by the editors. For the fastest correction, include a link to a
+        source that shows the right information.
+      </p>
+    </div>
+  </div>
+
+  <div class="wrap grid gap-12 py-10 lg:grid-cols-[minmax(0,1fr)_20rem]">
+    <form
+      name="contact"
+      method="POST"
+      action="/contact/thanks/"
+      data-netlify="true"
+      netlify-honeypot="company"
+      class="card max-w-2xl space-y-5 p-5 sm:p-7"
+      novalidate
+      data-contact-form
+    >
+      <input type="hidden" name="form-name" value="contact" />
+      <div class="error-summary notice" data-error-summary tabindex="-1" hidden>
+        <strong>Please fix the highlighted fields.</strong>
+        <ul class="mt-2 mb-0 pl-5" data-error-list></ul>
+      </div>
+      <p class="hp" aria-hidden="true">
+        <label>Leave this field empty <input name="company" tabindex="-1" autocomplete="off" /></label>
+      </p>
+
+      <div class="grid gap-5 sm:grid-cols-2">
+        <div>
+          <label class="label" for="c-name">Your name</label>
+          <input class="field" id="c-name" name="name" required maxlength="100" autocomplete="name" aria-describedby="c-name-err" />
+          <p class="error-text m-0 mt-1" id="c-name-err" hidden></p>
+        </div>
+        <div>
+          <label class="label" for="c-email">E-mail address</label>
+          <input class="field" id="c-email" name="email" type="email" required maxlength="200" autocomplete="email" aria-describedby="c-email-err" />
+          <p class="error-text m-0 mt-1" id="c-email-err" hidden></p>
+        </div>
+      </div>
+
+      <div>
+        <label class="label" for="c-topic">Type of enquiry</label>
+        <select class="field" id="c-topic" name="topic" required aria-describedby="c-topic-err">
+          <option value="">Choose one…</option>
+          {topics.map(([v, l]) => <option value={v}>{l}</option>)}
+        </select>
+        <p class="error-text m-0 mt-1" id="c-topic-err" hidden></p>
+      </div>
+
+      <div>
+        <label class="label" for="c-subject">Subject</label>
+        <input class="field" id="c-subject" name="subject" required maxlength="150" aria-describedby="c-subject-err" />
+        <p class="error-text m-0 mt-1" id="c-subject-err" hidden></p>
+      </div>
+
+      <div>
+        <label class="label" for="c-app">App name <span class="font-normal text-muted">(optional)</span></label>
+        <input class="field" id="c-app" name="app" maxlength="100" />
+      </div>
+
+      <div>
+        <label class="label" for="c-message">Message</label>
+        <textarea class="field min-h-40" id="c-message" name="message" required minlength="20" maxlength="5000" rows="7" aria-describedby="c-message-hint c-message-err"></textarea>
+        <p class="hint m-0 mt-1" id="c-message-hint">At least 20 characters. Please include source links for corrections.</p>
+        <p class="error-text m-0 mt-1" id="c-message-err" hidden></p>
+      </div>
+
+      <div>
+        <label class="flex items-start gap-3">
+          <input type="checkbox" name="privacy" value="accepted" required class="mt-1 h-5 w-5 flex-none accent-primary" aria-describedby="c-privacy-err" />
+          <span class="text-[0.95rem]">
+            I understand my details will be stored to reply to this message, as described in the
+            <a href="/privacy-policy/">privacy policy</a>.
+          </span>
+        </label>
+        <p class="error-text m-0 mt-1" id="c-privacy-err" hidden></p>
+      </div>
+
+      <button class="btn" type="submit"><Icon name="mail" size={18} /> Send message</button>
+    </form>
+
+    <aside class="space-y-6">
+      <div class="card p-5 text-[0.95rem]">
+        <h2 class="m-0 text-[1.05rem]">Before you write</h2>
+        <ul class="mt-3 mb-0 space-y-2 pl-5">
+          <li>We cannot help with app accounts, deposits, withdrawals or game disputes — contact the app’s developer.</li>
+          <li>For YONO SBI banking help, contact the State Bank of India directly. We are not connected to SBI.</li>
+          <li>Never send passwords, OTPs or bank details.</li>
+        </ul>
+      </div>
+      {
+        OWNER.contactEmail && (
+          <div class="card p-5 text-[0.95rem]">
+            <h2 class="m-0 text-[1.05rem]">E-mail</h2>
+            <p class="mt-2 mb-0"><a href={`mailto:${OWNER.contactEmail}`}>{OWNER.contactEmail}</a></p>
+          </div>
+        )
+      }
+    </aside>
+  </div>
+</BaseLayout>
+
+<style>
+  .hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+</style>
+
+<script>
+  const form = document.querySelector<HTMLFormElement>('[data-contact-form]');
+  if (form) {
+    // Prefill from links such as /contact/?topic=correction&app=Yono%20Rummy
+    const params = new URLSearchParams(location.search);
+    const topic = form.elements.namedItem('topic') as HTMLSelectElement;
+    const app = form.elements.namedItem('app') as HTMLInputElement;
+    const t = params.get('topic');
+    if (t && Array.from(topic.options).some((o) => o.value === t)) topic.value = t;
+    const a = params.get('app');
+    if (a) app.value = a.slice(0, 100);
+
+    const summary = form.querySelector<HTMLElement>('[data-error-summary]')!;
+    const list = form.querySelector<HTMLUListElement>('[data-error-list]')!;
+    const fields = Array.from(form.querySelectorAll<HTMLInputElement | HTMLSelectElement | HTMLTextAreaElement>('[required]'));
+
+    const message = (el: HTMLInputElement | HTMLSelectElement | HTMLTextAreaElement): string => {
+      const v = el.validity;
+      const label = form.querySelector(`label[for="${el.id}"]`)?.textContent?.trim() ?? 'This field';
+      if (el.type === 'checkbox') return v.valueMissing ? 'Please confirm you have read the privacy notice.' : '';
+      if (v.valueMissing || (el.value.trim() === '' && el.required)) return `${label} is required.`;
+      if (v.typeMismatch) return 'Enter a valid e-mail address, like name@example.com.';
+      if (v.tooShort) return `Please write at least ${(el as HTMLTextAreaElement).minLength} characters.`;
+      if (v.tooLong) return 'This is too long.';
+      return '';
+    };
+
+    const show = (el: HTMLInputElement | HTMLSelectElement | HTMLTextAreaElement, msg: string) => {
+      const err = form.querySelector<HTMLElement>(`#${CSS.escape(el.getAttribute('aria-describedby')?.split(' ').find((id) => id.endsWith('-err')) ?? '')}`);
+      el.setAttribute('aria-invalid', msg ? 'true' : 'false');
+      if (err) {
+        err.textContent = msg;
+        err.hidden = !msg;
+      }
+    };
+
+    fields.forEach((el) => el.addEventListener('blur', () => el.getAttribute('aria-invalid') && show(el, message(el))));
+
+    form.addEventListener('submit', (e) => {
+      const errors = fields.map((el) => ({ el, msg: message(el) })).filter((x) => x.msg);
+      fields.forEach((el) => show(el, message(el)));
+      if (errors.length) {
+        e.preventDefault();
+        list.replaceChildren(
+          ...errors.map(({ el, msg }) => {
+            const li = document.createElement('li');
+            const link = document.createElement('a');
+            link.href = `#${el.id || el.name}`;
+            link.textContent = msg;
+            link.addEventListener('click', (ev) => {
+              ev.preventDefault();
+              el.focus();
+            });
+            li.append(link);
+            return li;
+          }),
+        );
+        summary.hidden = false;
+        summary.focus();
+      }
+    });
+  }
+</script>

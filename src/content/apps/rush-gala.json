@@ -1,0 +1,135 @@
+{
+  "slug": "rush-gala",
+  "name": "Rush Gala",
+  "aliases": [
+    "RushGala"
+  ],
+  "categories": [
+    "multi-game",
+    "rummy"
+  ],
+  "candidateCategories": [],
+  "summary": "Rush Gala is a card-game app promoted at rushgala.net with rummy, Teen Patti, poker and Ludo tiles under the slogan “365 Days of Non-Stop Cash Drops”. Its own website names no licence or company, although a third-party promotional listing claims it holds a Curaçao gaming licence.",
+  "publisher": null,
+  "packageName": null,
+  "operatingSystems": [
+    "Android"
+  ],
+  "version": null,
+  "releaseDate": null,
+  "availability": "available",
+  "businessModel": "real-money",
+  "networkRelationship": "none",
+  "iconAsset": "rush-gala",
+  "iconApproved": true,
+  "screenshots": [],
+  "features": [
+    {
+      "text": "Game tiles shown on its website: Rummy, Teen Patti, Texas Poker, Domino, Ludo, Dragon & Tiger, Andar Bahar and Up Down. The site says it offers “over 60+ Games”.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "The website has a single download button and contact links (Telegram, WhatsApp, live chat); it does not describe an iOS or app-store version.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "Promotional text on the website: “Play over 60+ Games and Win Cash”, “Get 100 Bonus” and “Cashback”.",
+      "sourceIds": [
+        "website"
+      ]
+    }
+  ],
+  "permissions": [],
+  "versionHistory": [],
+  "risks": [
+    {
+      "text": "Rush Gala’s website promises cash wins and cashback, which indicates real-money play. Real-money gaming carries a risk of losing money and may be restricted or prohibited where you live.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "The website names no operating company, licence, address or e-mail address.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "The same page layout and wording appear on several other app websites under different names, so the page itself says little about who runs this app.",
+      "sourceIds": [
+        "website"
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is Rush Gala licensed?",
+      "answer": "Its own website does not claim a licence. A promotional listing elsewhere quotes a Curaçao licence number, but we could not verify it, and the app’s site does not repeat it."
+    },
+    {
+      "question": "Why are there two identical Rush Gala icons?",
+      "answer": "The owner’s artwork folder contains the same image under “Rush Gala.png” and “Rush-Gala.png”. They are byte-for-byte identical."
+    }
+  ],
+  "relatedAppIds": [
+    "top-rummy",
+    "love-rummy",
+    "win-rummy"
+  ],
+  "sources": [
+    {
+      "id": "website",
+      "url": "https://rushgala.net/",
+      "title": "Rush Gala – home page",
+      "publisher": "Self-described app website (operator not independently verified)",
+      "sourceType": "app-website",
+      "accessed": "2026-11-29",
+      "supports": "Game tiles, “Play over 60+ Games and Win Cash”, “365 Days of Non-Stop Cash Drops”, “Cashback”; no operator or licence stated."
+    },
+    {
+      "id": "prosafebet",
+      "url": "https://prosafebet.com/casinos/detail?sign=RUSH-GALA",
+      "title": "RUSH GALA – Pro Safe Bet listing",
+      "publisher": "Pro Safe Bet (gambling affiliate directory)",
+      "sourceType": "directory",
+      "accessed": "2026-11-29",
+      "supports": "Links to rushgala.net; claims a Curaçao gaming licence “GLH-OCCHKTW0703052023” that the Rush Gala website itself does not show."
+    }
+  ],
+  "sourceConflicts": [
+    {
+      "field": "Licence",
+      "note": "A third-party listing claims a Curaçao licence (GLH-OCCHKTW0703052023); the Rush Gala website shows no licence. We could not verify the claim."
+    }
+  ],
+  "lastVerified": "2026-11-29",
+  "dateModified": "2026-11-29",
+  "reviewedBy": "YonoCompany Editorial Team",
+  "status": "published",
+  "editorNotes": [
+    "Scaffolded from icons/Rush Gala.png. Name is a filename-derived candidate; confirm the exact name from an official source.",
+    "Alternate artwork files: icons/Rush-Gala.png.",
+    "Researched 2026-11-29 from the app's own website (Google Play excluded by owner instruction). Before publishing: re-open each source, confirm identity, disclose networkRelationship, set reviewedBy/lastVerified, confirm icon rights.",
+    "Researched 2026-11-29 (round 1) from the app's own website. Before publishing: re-open each source, confirm identity, set reviewedBy/lastVerified, confirm icon rights.",
+    "Researched 2026-11-29 (round 1) from the app's own website. Verified by the site owner on 2026-11-29 from the staging copy and published as reviewed by YonoCompany Editorial Team."
+  ],
+  "statedOperator": null,
+  "businessModelSourceIds": [
+    "website"
+  ],
+  "websiteDomains": [
+    "rushgala.net"
+  ],
+  "research": {
+    "level": "website",
+    "date": "2026-11-29",
+    "notes": "The website uses a “Join in …! Play over 60+ Games and Win Cash” template shared with several other apps in this directory."
+  },
+  "availabilitySourceIds": [
+    "website"
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "slug": "789-jackpots",
+  "name": "789 Jackpots",
+  "aliases": [
+    "789-Jackpots",
+    "789Jackpots",
+    "789 Jackpot"
+  ],
+  "categories": [
+    "multi-game",
+    "slots",
+    "arcade"
+  ],
+  "candidateCategories": [
+    "slots"
+  ],
+  "summary": "789 Jackpots (written 789-Jackpots on its site, 789jackpots.info) is a casino-style app focused on slots and jackpot slots, with blackjack, roulette, baccarat and live-dealer games. Its website contradicts itself — its FAQ calls it a “skill-based online rummy” platform — and names “789-Jackpots Casino India” without a licence.",
+  "publisher": null,
+  "packageName": null,
+  "operatingSystems": [
+    "Android"
+  ],
+  "version": null,
+  "releaseDate": null,
+  "availability": "available",
+  "businessModel": "real-money",
+  "networkRelationship": "commercial",
+  "iconAsset": "789-jackpot",
+  "iconApproved": true,
+  "screenshots": [],
+  "features": [
+    {
+      "text": "Game types on its website: slots and jackpot slots, blackjack, roulette, baccarat, live-dealer games, instant-win games, card and arcade games.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "The website says it works on mobile, tablet and desktop and has a separate “Download App” page.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "It promotes “Win Real Money Games India”, “Real cash prizes”, cashback offers and a welcome bonus, and includes a “Play responsibly” reminder.",
+      "sourceIds": [
+        "website"
+      ]
+    }
+  ],
+  "permissions": [],
+  "versionHistory": [],
+  "risks": [
+    {
+      "text": "789 Jackpots presents itself as a real-money casino. Real-money gaming carries a risk of losing money and may be restricted or prohibited where you live.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "The website names “789-Jackpots Casino India” but shows no licence, address or registration number.",
+      "sourceIds": [
+        "website"
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is 789 Jackpots a rummy app or a casino?",
+      "answer": "Its website does both: the main content describes slots and casino games, while the FAQ calls it a skill-based rummy platform. The casino description matches the games listed."
+    },
+    {
+      "question": "Does the 789 Jackpots website mention other apps?",
+      "answer": "Yes, it mentions “YonoSlots” and “JaiHoWin” in guides. That does not establish any business relationship between them."
+    }
+  ],
+  "relatedAppIds": [
+    "567-slots",
+    "hindi777",
+    "spin-gold"
+  ],
+  "sources": [
+    {
+      "id": "website",
+      "url": "https://789jackpots.info/",
+      "title": "Welcome to 789-Jackpots – Your Gateway to Online Jackpot",
+      "publisher": "Self-described app website (operator not independently verified)",
+      "sourceType": "app-website",
+      "accessed": "2026-11-29",
+      "supports": "Slots, jackpot slots, casino classics, live dealer, instant win, card and arcade games; “Win Real Money Games India”; “Play responsibly”; calls itself “789-Jackpots official site”; FAQ calls it “a secure, skill-based online rummy gaming platform”; mentions “YonoSlots” and “JaiHoWin”."
+    },
+    {
+      "id": "prosafebet",
+      "url": "https://prosafebet.com/casinos",
+      "title": "Pro Safe Bet – online casinos list",
+      "publisher": "Pro Safe Bet (gambling affiliate directory)",
+      "sourceType": "directory",
+      "accessed": "2026-11-29",
+      "supports": "Lists \"789 JACKPOTS\" among its \"online casino\" entries; no website domain is shown for it on the list page."
+    }
+  ],
+  "sourceConflicts": [
+    {
+      "field": "Game type",
+      "note": "The website describes a slots-and-casino product, but its FAQ calls 789 Jackpots “a secure, skill-based online rummy gaming platform” — contradictory self-descriptions."
+    }
+  ],
+  "lastVerified": "2026-11-29",
+  "dateModified": "2026-11-29",
+  "reviewedBy": "YonoCompany Editorial Team",
+  "status": "published",
+  "editorNotes": [
+    "Scaffolded from icons/789 Jackpot.webp. Name is a filename-derived candidate; confirm the exact name from an official source.",
+    "Researched 2026-11-29 from the app's own website (Google Play excluded by owner instruction). Before publishing: re-open each source, confirm identity, disclose networkRelationship, set reviewedBy/lastVerified, confirm icon rights.",
+    "Researched 2026-11-29 (round 1) from the app's own website. Before publishing: re-open each source, confirm identity, set reviewedBy/lastVerified, confirm icon rights.",
+    "Researched 2026-11-29 (round 1) from the app's own website. Verified by the site owner on 2026-11-29 from the staging copy and published as reviewed by YonoCompany Editorial Team."
+  ],
+  "statedOperator": {
+    "name": "789-Jackpots Casino India (as named on the website)",
+    "contact": null,
+    "sourceIds": [
+      "website"
+    ]
+  },
+  "businessModelSourceIds": [
+    "website"
+  ],
+  "websiteDomains": [
+    "789jackpots.info"
+  ],
+  "research": {
+    "level": "website",
+    "date": "2026-11-29",
+    "notes": null
+  },
+  "referral": {
+    "url": "https://join789jackpots1.com/?code=XYU46A1ZQ2F&t=1795056814",
+    "suppliedName": "789 Jackpot",
+    "destinationBrand": "789Jackpots",
+    "check": "match",
+    "checkedOn": "2026-11-29",
+    "conflict": null,
+    "note": null,
+    "enabled": true
+  },
+  "availabilitySourceIds": [
+    "website"
+  ]
+}

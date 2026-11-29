@@ -1,0 +1,146 @@
+{
+  "slug": "bingo-101",
+  "name": "Bingo 101",
+  "aliases": [
+    "Bingo101"
+  ],
+  "categories": [
+    "multi-game",
+    "rummy"
+  ],
+  "candidateCategories": [
+    "bingo"
+  ],
+  "summary": "Bingo 101 is an app promoted at bin3go101.com — note the “3” replacing the “g” in the domain. Despite its name, the website shows no bingo game: its tiles are rummy, Teen Patti, poker, Domino and Ludo, presented with the slogan “Play over 60+ Games and Win Cash”.",
+  "publisher": null,
+  "packageName": null,
+  "operatingSystems": [
+    "Android"
+  ],
+  "version": null,
+  "releaseDate": null,
+  "availability": "available",
+  "businessModel": "real-money",
+  "networkRelationship": "commercial",
+  "iconAsset": "bingo-101",
+  "iconApproved": true,
+  "screenshots": [],
+  "features": [
+    {
+      "text": "Game tiles shown on its website: Rummy, Teen Patti, Texas Poker, Domino, Ludo, Dragon & Tiger, Andar Bahar and Up Down. The site says it offers “over 60+ Games”.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "The website has a single download button and contact links (Telegram, WhatsApp, live chat); it does not describe an iOS or app-store version.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "Promotional text on the website: “Play over 60+ Games and Win Cash”, “Get 100 Bonus” and “Cashback”.",
+      "sourceIds": [
+        "website"
+      ]
+    }
+  ],
+  "permissions": [],
+  "versionHistory": [],
+  "risks": [
+    {
+      "text": "Bingo 101’s website promises cash wins and cashback, which indicates real-money play. Real-money gaming carries a risk of losing money and may be restricted or prohibited where you live.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "The website names no operating company, licence, address or e-mail address.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "The same page layout and wording appear on several other app websites under different names, so the page itself says little about who runs this app.",
+      "sourceIds": [
+        "website"
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Does Bingo 101 actually have bingo?",
+      "answer": "Its website does not show one. The listed games are card, dice and table games. The app may contain more than the page shows, but we could not confirm a bingo game."
+    },
+    {
+      "question": "Why is the domain spelled bin3go101.com?",
+      "answer": "The website does not explain it. Look-alike spellings make it harder to know whether you are on an authoritative site."
+    }
+  ],
+  "relatedAppIds": [
+    "win-rummy",
+    "ok-rummy",
+    "rummy-ludo"
+  ],
+  "sources": [
+    {
+      "id": "website",
+      "url": "https://bin3go101.com/",
+      "title": "Bingo 101 – “Join in Bingo 101!”",
+      "publisher": "Self-described app website (operator not independently verified)",
+      "sourceType": "app-website",
+      "accessed": "2026-11-29",
+      "supports": "Game tiles (rummy, Teen Patti, poker, Domino, Ludo, Dragon & Tiger, Andar Bahar, Up Down), “Play over 60+ Games and Win Cash”; no bingo game is named; no operator stated."
+    },
+    {
+      "id": "prosafebet",
+      "url": "https://prosafebet.com/casinos",
+      "title": "Pro Safe Bet – online casinos list",
+      "publisher": "Pro Safe Bet (gambling affiliate directory)",
+      "sourceType": "directory",
+      "accessed": "2026-11-29",
+      "supports": "Lists \"Bingo101\" among its \"online casino\" entries; no website domain is shown for it on the list page."
+    }
+  ],
+  "sourceConflicts": [
+    {
+      "field": "Game type",
+      "note": "The name suggests bingo, but the website’s game tiles name no bingo game — only rummy, card and table games."
+    }
+  ],
+  "lastVerified": "2026-11-29",
+  "dateModified": "2026-11-29",
+  "reviewedBy": "YonoCompany Editorial Team",
+  "status": "published",
+  "editorNotes": [
+    "Scaffolded from icons/Bingo 101.webp. Name is a filename-derived candidate; confirm the exact name from an official source.",
+    "Researched 2026-11-29 from the app's own website (Google Play excluded by owner instruction). Before publishing: re-open each source, confirm identity, disclose networkRelationship, set reviewedBy/lastVerified, confirm icon rights.",
+    "Researched 2026-11-29 (round 1) from the app's own website. Before publishing: re-open each source, confirm identity, set reviewedBy/lastVerified, confirm icon rights.",
+    "Researched 2026-11-29 (round 1) from the app's own website. Verified by the site owner on 2026-11-29 from the staging copy and published as reviewed by YonoCompany Editorial Team."
+  ],
+  "statedOperator": null,
+  "businessModelSourceIds": [
+    "website"
+  ],
+  "websiteDomains": [
+    "bin3go101.com"
+  ],
+  "research": {
+    "level": "website",
+    "date": "2026-11-29",
+    "notes": "The website uses a “Join in …! Play over 60+ Games and Win Cash” template shared with several other apps in this directory."
+  },
+  "referral": {
+    "url": "https://bingo101cc.com/?code=3WFMNGA5D3C&t=1795056928",
+    "suppliedName": "Bingo 101",
+    "destinationBrand": "Bingo101",
+    "check": "match",
+    "checkedOn": "2026-11-29",
+    "conflict": null,
+    "note": null,
+    "enabled": true
+  },
+  "availabilitySourceIds": [
+    "website"
+  ]
+}

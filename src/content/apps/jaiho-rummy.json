@@ -1,0 +1,138 @@
+{
+  "slug": "jaiho-rummy",
+  "name": "Jaiho Rummy",
+  "aliases": [],
+  "categories": [
+    "multi-game",
+    "rummy",
+    "slots"
+  ],
+  "candidateCategories": [
+    "rummy"
+  ],
+  "summary": "Jaiho Rummy is an Android card-game app at jaihorummy.com with rummy, Teen Patti, Aviator and slots, advertising cash withdrawals. Its page mixes two brands — the logo says Jaiho Rummy while the title and social links say Rush Gala — so the app’s identity is flagged as unresolved.",
+  "publisher": null,
+  "packageName": null,
+  "operatingSystems": [
+    "Android"
+  ],
+  "version": null,
+  "releaseDate": null,
+  "availability": "available",
+  "businessModel": "real-money",
+  "networkRelationship": "commercial",
+  "iconAsset": "jaiho-rummy",
+  "iconApproved": true,
+  "screenshots": [],
+  "features": [
+    {
+      "text": "Game types listed on its website: Rummy, Teen Patti, Ludo, Poker, Crash/Aviator, Andar Bahar, Wingo Lottery, 7 Up Down, Dragon & Tiger, Jhandi Munda, Roulette, Baccarat and slots.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "Offered as an Android APK download from the website; no iOS app or app-store listing is described.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "Money features on the website: “Instant Withdrawals of Winnings in 24X7”.",
+      "sourceIds": [
+        "website"
+      ]
+    }
+  ],
+  "permissions": [],
+  "versionHistory": [],
+  "risks": [
+    {
+      "text": "Jaiho Rummy’s website describes cash deposits or withdrawals. Real-money gaming carries a risk of losing money and may be restricted or prohibited where you live.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "The website names “Yono Tech Co.Ltd. Inc.” and shows no gaming licence, regulator or postal address.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "Much of the page repeats template text found on many other app websites, including passages about a different product (the fantasy-cricket app Gamezy).",
+      "sourceIds": [
+        "website"
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Why does the Jaiho Rummy site mention Rush Gala?",
+      "answer": "Its page title and social links point to Rush Gala. This may be a reused template or a rebrand; we could not tell which, so we flag it rather than guess."
+    }
+  ],
+  "relatedAppIds": [
+    "rush-gala",
+    "jaiho-play",
+    "jaiho-win"
+  ],
+  "sources": [
+    {
+      "id": "website",
+      "url": "https://jaihorummy.com/",
+      "title": "Rush Gala | Trusted Online Gaming site (jaihorummy.com)",
+      "publisher": "Self-described app website (operator not independently verified)",
+      "sourceType": "app-website",
+      "accessed": "2026-11-29",
+      "supports": "Body logo says Jaiho Rummy, page title and social links say Rush Gala; withdrawals; names “Yono Tech Co.Ltd. Inc.”; contact support@jaihorummy.com."
+    }
+  ],
+  "sourceConflicts": [
+    {
+      "field": "Branding",
+      "note": "jaihorummy.com shows the Jaiho Rummy logo but its title and social links belong to Rush Gala; the referral page supplied for Jaiho Rummy has the same mix. Whether Jaiho Rummy and Rush Gala are one product is unresolved."
+    }
+  ],
+  "lastVerified": "2026-11-29",
+  "dateModified": "2026-11-29",
+  "reviewedBy": "YonoCompany Editorial Team",
+  "status": "published",
+  "editorNotes": [
+    "Scaffolded from icons/Jaiho Rummy.webp. Name is a filename-derived candidate; confirm the exact name from an official source.",
+    "Directory-only evidence (2026-11-29): jaihorummy.bond returned only a “Wait…” placeholder when fetched; content unreadable. Not publishable on directory evidence alone.",
+    "Researched 2026-11-29 (round 2) from the app's own website. Before publishing: re-open each source, confirm identity, set reviewedBy/lastVerified, confirm icon rights.",
+    "Researched 2026-11-29 (round 2) from the app's own website. Verified by the site owner on 2026-11-29 from the staging copy and published as reviewed by YonoCompany Editorial Team."
+  ],
+  "research": {
+    "level": "website",
+    "date": "2026-11-29",
+    "notes": "The website uses the shared “Launched in 2017 … Tech Co.Ltd. Inc.” template found on many apps in this directory."
+  },
+  "referral": {
+    "url": "https://jaihoclud.com/?code=3NPRFXP2FR2&t=1795058375",
+    "suppliedName": "Jaiho Rummy",
+    "destinationBrand": "Jaiho Rummy / Rush Gala",
+    "check": "owner-verified",
+    "checkedOn": "2026-11-29",
+    "conflict": null,
+    "note": "Owner-verified 2026-11-29. Our check (2026-11-29): unclear, page branded “Jaiho Rummy / Rush Gala”. Mixed branding: body says Jaiho Rummy, banner says “Join in Rush Gala!” and social links point to rushgala domains.",
+    "enabled": true
+  },
+  "statedOperator": {
+    "name": "Yono Tech Co.Ltd. Inc. (as named on the website)",
+    "contact": "support@jaihorummy.com",
+    "sourceIds": [
+      "website"
+    ]
+  },
+  "businessModelSourceIds": [
+    "website"
+  ],
+  "websiteDomains": [
+    "jaihorummy.com"
+  ],
+  "availabilitySourceIds": [
+    "website"
+  ]
+}

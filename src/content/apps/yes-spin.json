@@ -1,0 +1,53 @@
+{
+  "slug": "yes-spin",
+  "name": "Yes Spin",
+  "aliases": [],
+  "categories": [],
+  "candidateCategories": [
+    "spin"
+  ],
+  "summary": null,
+  "publisher": null,
+  "packageName": null,
+  "operatingSystems": [],
+  "version": null,
+  "releaseDate": null,
+  "availability": "unknown",
+  "businessModel": "unknown",
+  "networkRelationship": "unknown",
+  "iconAsset": "yes-spin",
+  "iconApproved": false,
+  "screenshots": [],
+  "features": [],
+  "permissions": [],
+  "versionHistory": [],
+  "risks": [],
+  "faq": [],
+  "relatedAppIds": [],
+  "sources": [
+    {
+      "id": "prosafebet",
+      "url": "https://prosafebet.com/casinos",
+      "title": "Pro Safe Bet – online casinos list",
+      "publisher": "Pro Safe Bet (gambling affiliate directory)",
+      "sourceType": "directory",
+      "accessed": "2026-11-29",
+      "supports": "Lists \"Yes spin\" among its \"online casino\" entries; no website domain is shown for it on the list page."
+    }
+  ],
+  "sourceConflicts": [],
+  "lastVerified": null,
+  "dateModified": null,
+  "reviewedBy": null,
+  "status": "draft",
+  "editorNotes": [
+    "Scaffolded from icons/Yes Spin.webp. Name is a filename-derived candidate; confirm the exact name from an official source.",
+    "Directory-only evidence (2026-11-29): Listed only. Not publishable on directory evidence alone.",
+    "Round 2 (2026-11-29): yesspin.com: only the title loaded (“YES SPIN – Rs 500 New User Bonus, Win Real Cash Daily”); content not readable. Kept in draft — not enough substance to publish."
+  ],
+  "research": {
+    "level": "website",
+    "date": "2026-11-29",
+    "notes": "Live site found but too thin for a useful profile: yesspin.com: only the title loaded (“YES SPIN – Rs 500 New User Bonus, Win Real Cash Daily”); content not readable."
+  }
+}

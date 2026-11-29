@@ -1,0 +1,133 @@
+{
+  "slug": "jeet-spin",
+  "name": "Jeet Spin",
+  "aliases": [
+    "JEETSPIN",
+    "JeetSpin"
+  ],
+  "categories": [
+    "multi-game",
+    "rummy",
+    "slots",
+    "spin"
+  ],
+  "candidateCategories": [
+    "spin"
+  ],
+  "summary": "Jeet Spin (“jeet” means win in Hindi) presents itself at jeetspin.com as “India’s real-cash app for Aviator, slots, rummy and teen patti”, playable in a browser or via an Android APK, with UPI deposits and withdrawals from ₹100. The page also calls itself an information platform and admits to containing draft content.",
+  "publisher": null,
+  "packageName": null,
+  "operatingSystems": [
+    "Android",
+    "Web"
+  ],
+  "version": null,
+  "releaseDate": null,
+  "availability": "available",
+  "businessModel": "real-money",
+  "networkRelationship": "commercial",
+  "iconAsset": "jeet-spin",
+  "iconApproved": true,
+  "screenshots": [],
+  "features": [
+    {
+      "text": "Games on its website: Aviator, rummy, Teen Patti, crash games, around 30 slot titles, roulette, fishing and bingo.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "Playable in a browser or through an Android APK (Android 8.0 or later).",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "Money features: “UPI deposits, instant withdrawals from ₹100” and a welcome bonus of up to ₹500.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "Asks visitors to confirm they are at least 18 and includes a responsible-play section.",
+      "sourceIds": [
+        "website"
+      ]
+    }
+  ],
+  "permissions": [],
+  "versionHistory": [],
+  "risks": [
+    {
+      "text": "Jeet Spin calls itself “India’s real-cash app”. Real-money gaming carries a risk of losing money and may be restricted or prohibited where you live.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "The page names no operator or licence and says parts of it are draft content.",
+      "sourceIds": [
+        "website"
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Can I use Jeet Spin without installing an app?",
+      "answer": "Its website says you can “play in the browser or download the Jeet Spin APK”."
+    }
+  ],
+  "relatedAppIds": [
+    "spin-crush",
+    "spin-winner",
+    "yes-spin"
+  ],
+  "sources": [
+    {
+      "id": "website",
+      "url": "https://jeetspin.com/",
+      "title": "Jeet Spin – Aviator, slots, rummy & real cash games in India",
+      "publisher": "Self-described app website (operator not independently verified)",
+      "sourceType": "app-website",
+      "accessed": "2026-11-29",
+      "supports": "Aviator, rummy, Teen Patti, crash, ~30 slot titles, fishing and bingo; browser play or Android APK; “UPI deposits, instant withdrawals from ₹100”; welcome bonus up to ₹500; 18+ confirmation; page says it contains draft content; no operator named."
+    }
+  ],
+  "sourceConflicts": [],
+  "lastVerified": "2026-11-29",
+  "dateModified": "2026-11-29",
+  "reviewedBy": "YonoCompany Editorial Team",
+  "status": "published",
+  "editorNotes": [
+    "Scaffolded from icons/Jeet Spin.png. Name is a filename-derived candidate; confirm the exact name from an official source.",
+    "Alternate artwork files: icons/Jeetspin.jpg.",
+    "Directory-only evidence (2026-11-29): jeetspinchannel.com is a social-links hub pointing to www.jeetspin.com (not fetched). Fetch jeetspin.com next. Not publishable on directory evidence alone.",
+    "Researched 2026-11-29 (round 2) from the app's own website. Before publishing: re-open each source, confirm identity, set reviewedBy/lastVerified, confirm icon rights.",
+    "Researched 2026-11-29 (round 2) from the app's own website. Verified by the site owner on 2026-11-29 from the staging copy and published as reviewed by YonoCompany Editorial Team."
+  ],
+  "research": {
+    "level": "website",
+    "date": "2026-11-29",
+    "notes": null
+  },
+  "referral": {
+    "url": "https://www.jeetspin11.com/?code=F7RNDRLC4DT&t=1795063082",
+    "suppliedName": "Jeet Spin",
+    "destinationBrand": "Jeet Spin",
+    "check": "match",
+    "checkedOn": "2026-11-29",
+    "conflict": null,
+    "note": null,
+    "enabled": true
+  },
+  "statedOperator": null,
+  "businessModelSourceIds": [
+    "website"
+  ],
+  "websiteDomains": [
+    "jeetspin.com"
+  ],
+  "availabilitySourceIds": [
+    "website"
+  ]
+}

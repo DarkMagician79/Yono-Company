@@ -1,0 +1,137 @@
+{
+  "slug": "ind-slots",
+  "name": "Ind Slots",
+  "aliases": [
+    "INDSLOTS",
+    "Indslots"
+  ],
+  "categories": [
+    "multi-game",
+    "rummy",
+    "slots"
+  ],
+  "candidateCategories": [
+    "slots"
+  ],
+  "summary": "Ind Slots (INDSLOTS) bills itself as “The Best Slots Machine In India” at indslotsapp.com, where indslots.com redirects. Yet its game list names no slot titles — only rummy, poker, Ludo and table games — alongside deposit bonuses and withdrawals.",
+  "publisher": null,
+  "packageName": null,
+  "operatingSystems": [
+    "Android"
+  ],
+  "version": null,
+  "releaseDate": null,
+  "availability": "available",
+  "businessModel": "real-money",
+  "networkRelationship": "commercial",
+  "iconAsset": "ind-slots",
+  "iconApproved": true,
+  "screenshots": [],
+  "features": [
+    {
+      "text": "Game types listed on its website: Rummy, Ludo, Poker, Crash, Andar Bahar, Wingo Lottery, 7 Up Down, Dragon & Tiger, Jhandi Munda, Roulette and Baccarat.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "Offered as an Android APK download from the website; no iOS app or app-store listing is described.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "Money features on the website: “Get 5% Bonus on every Add Cash up to ₹100,000” and “Instant Withdrawals of Winnings in 24X7”.",
+      "sourceIds": [
+        "website"
+      ]
+    }
+  ],
+  "permissions": [],
+  "versionHistory": [],
+  "risks": [
+    {
+      "text": "Ind Slots’s website describes cash deposits or withdrawals. Real-money gaming carries a risk of losing money and may be restricted or prohibited where you live.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "The website names “Yono Tech Co.Ltd. Inc.” and shows no gaming licence, regulator or postal address.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "Much of the page repeats template text found on many other app websites, including passages about a different product (the fantasy-cricket app Gamezy).",
+      "sourceIds": [
+        "website"
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Does Ind Slots list slot games?",
+      "answer": "Its title promises slots, but the website’s game list names only card, dice and table games."
+    }
+  ],
+  "relatedAppIds": [
+    "ind-club",
+    "ind-bingo",
+    "ind-rummy"
+  ],
+  "sources": [
+    {
+      "id": "website",
+      "url": "https://indslots.com/",
+      "title": "Indslots | The Best Slots Machine In India (indslots.com → indslotsapp.com)",
+      "publisher": "Self-described app website (operator not independently verified)",
+      "sourceType": "app-website",
+      "accessed": "2026-11-29",
+      "supports": "indslots.com redirects (301) to indslotsapp.com; game list with no named slot titles; Android APK; deposits and withdrawals; names “Yono Tech Co.Ltd. Inc.”; contact support@indslots.com."
+    }
+  ],
+  "sourceConflicts": [],
+  "lastVerified": "2026-11-29",
+  "dateModified": "2026-11-29",
+  "reviewedBy": "YonoCompany Editorial Team",
+  "status": "published",
+  "editorNotes": [
+    "Scaffolded from icons/Ind Slots.webp. Name is a filename-derived candidate; confirm the exact name from an official source.",
+    "Directory-only evidence (2026-11-29): Listed only. Not publishable on directory evidence alone.",
+    "Researched 2026-11-29 (round 2) from the app's own website. Before publishing: re-open each source, confirm identity, set reviewedBy/lastVerified, confirm icon rights.",
+    "Researched 2026-11-29 (round 2) from the app's own website. Verified by the site owner on 2026-11-29 from the staging copy and published as reviewed by YonoCompany Editorial Team."
+  ],
+  "research": {
+    "level": "website",
+    "date": "2026-11-29",
+    "notes": "The website uses the shared “Launched in 2017 … Tech Co.Ltd. Inc.” template found on many apps in this directory."
+  },
+  "referral": {
+    "url": "https://www.indslotsofficial.in/?code=T2QMKM5XQZH&t=1795058014",
+    "suppliedName": "IND Slots",
+    "destinationBrand": "INDSLOTS",
+    "check": "match",
+    "checkedOn": "2026-11-29",
+    "conflict": null,
+    "note": null,
+    "enabled": true
+  },
+  "statedOperator": {
+    "name": "Yono Tech Co.Ltd. Inc. (as named on the website)",
+    "contact": "support@indslots.com",
+    "sourceIds": [
+      "website"
+    ]
+  },
+  "businessModelSourceIds": [
+    "website"
+  ],
+  "websiteDomains": [
+    "indslots.com",
+    "indslotsapp.com"
+  ],
+  "availabilitySourceIds": [
+    "website"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "slug": "bet-213",
+  "name": "Bet 213",
+  "aliases": [],
+  "categories": [],
+  "candidateCategories": [],
+  "summary": null,
+  "publisher": null,
+  "packageName": null,
+  "operatingSystems": [],
+  "version": null,
+  "releaseDate": null,
+  "availability": "unknown",
+  "businessModel": "unknown",
+  "networkRelationship": "unknown",
+  "iconAsset": "bet-213",
+  "iconApproved": false,
+  "screenshots": [],
+  "features": [],
+  "permissions": [],
+  "versionHistory": [],
+  "risks": [],
+  "faq": [],
+  "relatedAppIds": [],
+  "sources": [],
+  "sourceConflicts": [],
+  "lastVerified": null,
+  "dateModified": null,
+  "reviewedBy": null,
+  "status": "draft",
+  "editorNotes": [
+    "Scaffolded from icons/Bet 213.webp. Name is a filename-derived candidate; confirm the exact name from an official source."
+  ],
+  "research": {
+    "level": "none",
+    "date": "2026-11-29",
+    "notes": "No own website or directory listing found in the 2026-11-29 research rounds. Brand-domain check: bet213.com does not resolve."
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "slug": "yono-vip",
+  "name": "Yono VIP",
+  "aliases": [
+    "YonoVIP",
+    "UONO VIP",
+    "UONOVIP"
+  ],
+  "categories": [
+    "multi-game",
+    "rummy",
+    "slots"
+  ],
+  "candidateCategories": [],
+  "summary": "Yono VIP (written YonoVIP) is a multi-game Android app at yonovip.com whose page title also lists “UONO VIP” and “UONOVIP” — alternative spellings that sidestep the Yono name. The site advertises real-cash games with rummy, Teen Patti, Aviator and slots, and credits “Yono Tech Co.Ltd. Inc.”",
+  "publisher": null,
+  "packageName": null,
+  "operatingSystems": [
+    "Android"
+  ],
+  "version": null,
+  "releaseDate": null,
+  "availability": "available",
+  "businessModel": "real-money",
+  "networkRelationship": "commercial",
+  "iconAsset": "yono-vip",
+  "iconApproved": true,
+  "screenshots": [],
+  "features": [
+    {
+      "text": "Game types listed on its website: Rummy, Teen Patti, Ludo, Poker, Crash/Aviator, Andar Bahar, Wingo Lottery, 7 Up Down, Dragon & Tiger, Jhandi Munda, Roulette, Baccarat and slots.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "Offered as an Android APK download from the website; no iOS app or app-store listing is described.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "Money features on the website: “Real Cash Games, 100% Bonus Games, Gadget Leagues & Many More!” and withdrawals of winnings.",
+      "sourceIds": [
+        "website"
+      ]
+    }
+  ],
+  "permissions": [],
+  "versionHistory": [],
+  "risks": [
+    {
+      "text": "Yono VIP’s website describes cash deposits or withdrawals. Real-money gaming carries a risk of losing money and may be restricted or prohibited where you live.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "The website names “Yono Tech Co.Ltd. Inc.” and shows no gaming licence, regulator or postal address.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "Much of the page repeats template text found on many other app websites, including passages about a different product (the fantasy-cricket app Gamezy).",
+      "sourceIds": [
+        "website"
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "What is “Uono VIP”?",
+      "answer": "The yonovip.com page title lists “UONO VIP” and “UONOVIP” as other names for the app. Look-alike spellings like these are common in this group of apps."
+    }
+  ],
+  "relatedAppIds": [
+    "yono-777",
+    "yono-games",
+    "yono-arcade"
+  ],
+  "sources": [
+    {
+      "id": "website",
+      "url": "https://yonovip.com/",
+      "title": "YONOVIP | YONO VIP | UONOVIP | UONO VIP | Trusted Online Gaming site",
+      "publisher": "Self-described app website (operator not independently verified)",
+      "sourceType": "app-website",
+      "accessed": "2026-11-29",
+      "supports": "Title lists the UONO spellings; game list, Android APK, cash games; names “Yono Tech Co.Ltd. Inc.”; contact support@yonovip.com."
+    }
+  ],
+  "sourceConflicts": [],
+  "lastVerified": "2026-11-29",
+  "dateModified": "2026-11-29",
+  "reviewedBy": "YonoCompany Editorial Team",
+  "status": "published",
+  "editorNotes": [
+    "Scaffolded from icons/Yono Vip.webp. Name is a filename-derived candidate; confirm the exact name from an official source.",
+    "Directory-only evidence (2026-11-29): No own website identified. Not publishable on directory evidence alone.",
+    "Researched 2026-11-29 (round 2) from the app's own website. Before publishing: re-open each source, confirm identity, set reviewedBy/lastVerified, confirm icon rights.",
+    "Researched 2026-11-29 (round 2) from the app's own website. Verified by the site owner on 2026-11-29 from the staging copy and published as reviewed by YonoCompany Editorial Team."
+  ],
+  "research": {
+    "level": "website",
+    "date": "2026-11-29",
+    "notes": "The website uses the shared “Launched in 2017 … Tech Co.Ltd. Inc.” template found on many apps in this directory."
+  },
+  "referral": {
+    "url": "https://uonovipfast.com/?code=BHG2M4ZP59X&t=1795059387",
+    "suppliedName": "Yono VIP",
+    "destinationBrand": "YonoVIP",
+    "check": "match",
+    "checkedOn": "2026-11-29",
+    "conflict": null,
+    "note": null,
+    "enabled": true
+  },
+  "statedOperator": {
+    "name": "Yono Tech Co.Ltd. Inc. (as named on the website)",
+    "contact": "support@yonovip.com",
+    "sourceIds": [
+      "website"
+    ]
+  },
+  "businessModelSourceIds": [
+    "website"
+  ],
+  "websiteDomains": [
+    "yonovip.com"
+  ],
+  "availabilitySourceIds": [
+    "website"
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "slug": "hi-rummy",
+  "name": "Hi Rummy",
+  "aliases": [
+    "HiRummy",
+    "HiRummy Slots"
+  ],
+  "categories": [
+    "multi-game",
+    "rummy",
+    "slots"
+  ],
+  "candidateCategories": [
+    "rummy"
+  ],
+  "summary": "Hi Rummy (HiRummy) is a slots-and-rummy Android app promoted at hi-rummy.co, where its offer is headlined as “Welcome Bonus up to ₹50,000 + 100 Free Spins”. Besides rummy it lists slots, crash-style “Flight”, Chicken Road and fishing games, and says it is “Powered by YONO Corporation” — a name we could not verify and found no link to SBI.",
+  "publisher": null,
+  "packageName": null,
+  "operatingSystems": [
+    "Android"
+  ],
+  "version": null,
+  "releaseDate": null,
+  "availability": "available",
+  "businessModel": "real-money",
+  "networkRelationship": "commercial",
+  "iconAsset": "hi-rummy",
+  "iconApproved": true,
+  "screenshots": [],
+  "features": [
+    {
+      "text": "Game categories on its website: Slots, Flight (crash-style), Chicken Road, Rummy and Fishing; it claims “100+ Games”.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "Offered as an Android APK download; payments listed as UPI, Paytm and PhonePe.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "Promotions on the website: a first-deposit bonus “up to ₹50,000 + 100 Free Spins”, “10% Daily Cashback”, a VIP club and “Up to 60% revenue share” for referrers.",
+      "sourceIds": [
+        "website"
+      ]
+    }
+  ],
+  "permissions": [],
+  "versionHistory": [],
+  "risks": [
+    {
+      "text": "The website advertises deposits, cashback and VIP cash rewards. Real-money gaming carries a risk of losing money and may be restricted or prohibited where you live.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "It says it is “Powered by YONO Corporation” but gives no registration, address or licence; “RNG Certified” and SSL badges are not a gaming licence.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "A “60% revenue share” for referrers means promoters earn from referred players’ activity — a reason to be cautious of recommendations from people sharing referral links.",
+      "sourceIds": [
+        "website"
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "What is “YONO Corporation”?",
+      "answer": "It is the name Hi Rummy’s website gives as its power source. We found no registration or address for it, and nothing linking it to the State Bank of India’s YONO."
+    },
+    {
+      "question": "What does a referral “revenue share” mean?",
+      "answer": "Hi Rummy’s website offers referrers up to 60% of revenue from players they bring in. People sharing such links therefore have a financial interest in your sign-up."
+    }
+  ],
+  "relatedAppIds": [
+    "123-rummy",
+    "hindi777",
+    "money-rummy"
+  ],
+  "sources": [
+    {
+      "id": "website",
+      "url": "https://hi-rummy.co/",
+      "title": "HiRummy Slots – Welcome Bonus up to ₹50,000 + 100 Free Spins",
+      "publisher": "Self-described app website (operator not independently verified)",
+      "sourceType": "app-website",
+      "accessed": "2026-11-29",
+      "supports": "Categories (Slots, Flight, Chicken Road, Rummy, Fishing), APK download, first-deposit bonus, daily cashback, referral revenue share, UPI/Paytm/PhonePe; “Powered by YONO Corporation”; “18+ Only. Play Responsibly.”"
+    },
+    {
+      "id": "prosafebet",
+      "url": "https://prosafebet.com/casinos",
+      "title": "Pro Safe Bet – online casinos list",
+      "publisher": "Pro Safe Bet (gambling affiliate directory)",
+      "sourceType": "directory",
+      "accessed": "2026-11-29",
+      "supports": "Lists \"HI RUMMY\" among its \"online casino\" entries; no website domain is shown for it on the list page."
+    }
+  ],
+  "sourceConflicts": [],
+  "lastVerified": "2026-11-29",
+  "dateModified": "2026-11-29",
+  "reviewedBy": "YonoCompany Editorial Team",
+  "status": "published",
+  "editorNotes": [
+    "Scaffolded from icons/Hi Rummy.webp. Name is a filename-derived candidate; confirm the exact name from an official source.",
+    "Researched 2026-11-29 from the app's own website (Google Play excluded by owner instruction). Before publishing: re-open each source, confirm identity, disclose networkRelationship, set reviewedBy/lastVerified, confirm icon rights.",
+    "Researched 2026-11-29 (round 1) from the app's own website. Before publishing: re-open each source, confirm identity, set reviewedBy/lastVerified, confirm icon rights.",
+    "Researched 2026-11-29 (round 1) from the app's own website. Verified by the site owner on 2026-11-29 from the staging copy and published as reviewed by YonoCompany Editorial Team."
+  ],
+  "statedOperator": {
+    "name": "YONO Corporation (stated as “Powered by” on the website)",
+    "contact": null,
+    "sourceIds": [
+      "website"
+    ]
+  },
+  "businessModelSourceIds": [
+    "website"
+  ],
+  "websiteDomains": [
+    "hi-rummy.co"
+  ],
+  "research": {
+    "level": "website",
+    "date": "2026-11-29",
+    "notes": null
+  },
+  "referral": {
+    "url": "https://joinhirummy.net/?code=SERCT7JY2NM&t=1795062668",
+    "suppliedName": "Hi Rummy",
+    "destinationBrand": "Hi Rummy",
+    "check": "match",
+    "checkedOn": "2026-11-29",
+    "conflict": null,
+    "note": null,
+    "enabled": true
+  },
+  "availabilitySourceIds": [
+    "website"
+  ]
+}

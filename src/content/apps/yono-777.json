@@ -1,0 +1,138 @@
+{
+  "slug": "yono-777",
+  "name": "Yono 777",
+  "aliases": [
+    "YONO777",
+    "Yono777"
+  ],
+  "categories": [
+    "multi-game",
+    "rummy",
+    "slots",
+    "777"
+  ],
+  "candidateCategories": [
+    "777"
+  ],
+  "summary": "Yono 777 is a multi-game Android app whose brand address, yono777.com, redirects to yono777main.com — a page titled “Official YONO Platform” that lists rummy, Teen Patti, Aviator, slots and casino table games and advertises cash withdrawals. It credits “Yono Tech Co.Ltd. Inc.” and has no connection to SBI’s YONO that we could find.",
+  "publisher": null,
+  "packageName": null,
+  "operatingSystems": [
+    "Android"
+  ],
+  "version": null,
+  "releaseDate": null,
+  "availability": "available",
+  "businessModel": "real-money",
+  "networkRelationship": "commercial",
+  "iconAsset": "yono-777",
+  "iconApproved": true,
+  "screenshots": [],
+  "features": [
+    {
+      "text": "Game types listed on its website: Rummy, Teen Patti, Ludo, Poker, Crash/Aviator, Andar Bahar, Wingo Lottery, 7 Up Down, Dragon & Tiger, Jhandi Munda, Roulette, Baccarat and slots.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "Offered as an Android APK download from the website; no iOS app or app-store listing is described.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "Money features on the website: “Instant Withdrawals of Winnings in 24X7”; its title advertises “200%cashback”.",
+      "sourceIds": [
+        "website"
+      ]
+    }
+  ],
+  "permissions": [],
+  "versionHistory": [],
+  "risks": [
+    {
+      "text": "Yono 777’s website describes cash deposits or withdrawals. Real-money gaming carries a risk of losing money and may be restricted or prohibited where you live.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "The website names “Yono Tech Co.Ltd. Inc.” and shows no gaming licence, regulator or postal address.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "Much of the page repeats template text found on many other app websites, including passages about a different product (the fantasy-cricket app Gamezy).",
+      "sourceIds": [
+        "website"
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Why does yono777.com send me to a different address?",
+      "answer": "When we checked, yono777.com redirected permanently (301) to yono777main.com. Redirects like this let an app move between domains while keeping a memorable brand address."
+    }
+  ],
+  "relatedAppIds": [
+    "yono-games",
+    "yono-vip",
+    "yono-arcade"
+  ],
+  "sources": [
+    {
+      "id": "website",
+      "url": "https://yono777.com/",
+      "title": "YONO 777 | YONO777 | Official YONO Platform (yono777.com → yono777main.com)",
+      "publisher": "Self-described app website (operator not independently verified)",
+      "sourceType": "app-website",
+      "accessed": "2026-11-29",
+      "supports": "yono777.com redirects (301) to yono777main.com; game list, Android APK, withdrawals; names “Yono Tech Co.Ltd. Inc.”."
+    }
+  ],
+  "sourceConflicts": [],
+  "lastVerified": "2026-11-29",
+  "dateModified": "2026-11-29",
+  "reviewedBy": "YonoCompany Editorial Team",
+  "status": "published",
+  "editorNotes": [
+    "Scaffolded from icons/Yono 777.webp. Name is a filename-derived candidate; confirm the exact name from an official source.",
+    "Directory-only evidence (2026-11-29): No own website identified. Not publishable on directory evidence alone.",
+    "Researched 2026-11-29 (round 2) from the app's own website. Before publishing: re-open each source, confirm identity, set reviewedBy/lastVerified, confirm icon rights.",
+    "Researched 2026-11-29 (round 2) from the app's own website. Verified by the site owner on 2026-11-29 from the staging copy and published as reviewed by YonoCompany Editorial Team."
+  ],
+  "research": {
+    "level": "website",
+    "date": "2026-11-29",
+    "notes": "The website uses the shared “Launched in 2017 … Tech Co.Ltd. Inc.” template found on many apps in this directory."
+  },
+  "referral": {
+    "url": "https://yono777register2027.com/?code=F9MEN3QJN57&t=1795059604",
+    "suppliedName": "Yono 777",
+    "destinationBrand": null,
+    "check": "owner-verified",
+    "checkedOn": "2026-11-29",
+    "conflict": null,
+    "note": "Owner-verified 2026-11-29. Our check (2026-11-29): unclear. Root returned HTTP 202 with an empty page; branding could not be checked. Recheck.",
+    "enabled": true
+  },
+  "statedOperator": {
+    "name": "Yono Tech Co.Ltd. Inc. (as named on the website)",
+    "contact": null,
+    "sourceIds": [
+      "website"
+    ]
+  },
+  "businessModelSourceIds": [
+    "website"
+  ],
+  "websiteDomains": [
+    "yono777.com",
+    "yono777main.com"
+  ],
+  "availabilitySourceIds": [
+    "website"
+  ]
+}

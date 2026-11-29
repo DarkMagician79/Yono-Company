@@ -1,0 +1,62 @@
+---
+import { ANALYTICS_ENABLED, FOOTER_LEGAL, NAV, OWNER } from '../config/site';
+import Logo from './Logo.astro';
+
+const year = new Date().getFullYear();
+---
+<footer class="mt-20 bg-forest text-paper">
+  <div class="wrap grid gap-10 py-12 md:grid-cols-[1.4fr_1fr_1fr]">
+    <div>
+      <Logo variant="dark" size={56} />
+      <p class="mt-4 max-w-[27em] text-[0.95rem] leading-relaxed text-on-dark">
+        An editorial directory of gaming applications that use the Yono name and related names. YonoCompany is
+        <strong class="text-paper">not affiliated with YONO SBI, the State Bank of India</strong> or any financial institution, and does
+        not offer downloads, deposits or gameplay. Some pages contain labelled referral links; we may earn a commission from them.
+      </p>
+    </div>
+    <nav aria-label="Site">
+      <h2 class="footer-h">Explore</h2>
+      <ul class="footer-list">
+        {NAV.map((n) => <li><a href={n.href}>{n.label}</a></li>)}
+        <li><a href="/search/">Search</a></li>
+      </ul>
+    </nav>
+    <nav aria-label="Legal">
+      <h2 class="footer-h">Policies</h2>
+      <ul class="footer-list">
+        {FOOTER_LEGAL.map((n) => <li><a href={n.href}>{n.label}</a></li>)}
+        {ANALYTICS_ENABLED && <li><button type="button" class="consent-link" data-consent-reset>Analytics settings</button></li>}
+      </ul>
+    </nav>
+  </div>
+  <div class="border-t border-white/10">
+    <div class="wrap flex flex-col gap-2 py-5 text-[0.85rem] text-on-dark-muted sm:flex-row sm:justify-between">
+      <p class="m-0">© {year} {OWNER.operatorName ?? 'YonoCompany'}. App names and artwork belong to their respective owners.</p>
+      <p class="m-0"><a href="/contact/">Report an error or request a correction</a></p>
+    </div>
+  </div>
+</footer>
+
+<style>
+  .footer-h {
+    font-size: 0.8rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--color-gold);
+    margin: 0 0 0.75rem;
+  }
+  .footer-list { list-style: none; margin: 0; padding: 0; }
+  .footer-list a, footer a {
+    color: var(--color-paper);
+    text-decoration: none;
+  }
+  .footer-list a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 40px;
+  }
+  footer a:hover { color: var(--color-paper); text-decoration: underline; }
+  footer :focus-visible { outline-color: var(--color-gold); }
+  .consent-link { min-height: 40px; padding: 0; background: none; border: 0; color: var(--color-paper); font: inherit; cursor: pointer; }
+  .consent-link:hover { text-decoration: underline; }
+</style>

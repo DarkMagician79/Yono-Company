@@ -1,0 +1,163 @@
+{
+  "slug": "ind-rummy",
+  "name": "Ind Rummy",
+  "aliases": [
+    "IND Rummy",
+    "INDRUMMY"
+  ],
+  "categories": [
+    "multi-game",
+    "rummy"
+  ],
+  "candidateCategories": [
+    "rummy"
+  ],
+  "summary": "Ind Rummy (styled IND Rummy) is a card-game app promoted at indrummyvip12.com, a numbered domain, with the heading “Sign Up & Play on IND Rummy – Free Bonus Awaits!”. Its page offers rummy, Teen Patti, poker, Domino and Ludo, promises “365 Days of Non-Stop Cash Drops”, and gives no operator details.",
+  "publisher": null,
+  "packageName": null,
+  "operatingSystems": [
+    "Android"
+  ],
+  "version": null,
+  "releaseDate": null,
+  "availability": "available",
+  "businessModel": "real-money",
+  "networkRelationship": "commercial",
+  "iconAsset": "ind-rummy",
+  "iconApproved": true,
+  "screenshots": [],
+  "features": [
+    {
+      "text": "Game tiles shown on its website: Rummy, Teen Patti, Texas Poker, Domino, Ludo, Dragon & Tiger, Andar Bahar and Up Down. The site says it offers “over 60+ Games”.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "The website has a single download button and contact links (Telegram, WhatsApp, live chat); it does not describe an iOS or app-store version.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "Promotional text on the website: “Play over 60+ Games and Win Cash”, “Get 100 Bonus” and “Cashback”.",
+      "sourceIds": [
+        "website"
+      ]
+    }
+  ],
+  "permissions": [],
+  "versionHistory": [],
+  "risks": [
+    {
+      "text": "Ind Rummy’s website promises cash wins and cashback, which indicates real-money play. Real-money gaming carries a risk of losing money and may be restricted or prohibited where you live.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "The website names no operating company, licence, address or e-mail address.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "The same page layout and wording appear on several other app websites under different names, so the page itself says little about who runs this app.",
+      "sourceIds": [
+        "website"
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is Ind Rummy related to Ind Club, Ind Slots or Ind Bingo?",
+      "answer": "They share the “Ind” prefix, but we found no source connecting them. Ind Club’s website uses a different template and names an operator; Ind Rummy’s names none."
+    },
+    {
+      "question": "What does “Ind” stand for?",
+      "answer": "It most likely refers to India, but the website does not explain the name."
+    }
+  ],
+  "relatedAppIds": [
+    "ok-rummy",
+    "ind-club",
+    "win-rummy"
+  ],
+  "sources": [
+    {
+      "id": "website",
+      "url": "https://indrummyvip12.com/",
+      "title": "Sign Up & Play on IND Rummy – Free Bonus Awaits!",
+      "publisher": "Self-described app website (operator not independently verified)",
+      "sourceType": "app-website",
+      "accessed": "2026-11-29",
+      "supports": "Game tiles, download button, “365 Days of Non-Stop Cash Drops”, “Two Welcome Bonus”; no operator, licence or address stated."
+    },
+    {
+      "id": "prosafebet",
+      "url": "https://prosafebet.com/casinos",
+      "title": "Pro Safe Bet – online casinos list",
+      "publisher": "Pro Safe Bet (gambling affiliate directory)",
+      "sourceType": "directory",
+      "accessed": "2026-11-29",
+      "supports": "Lists \"INDRUMMY\" among its \"online casino\" entries; no website domain is shown for it on the list page."
+    },
+    {
+      "id": "website-2",
+      "url": "https://indrummy.com/",
+      "title": "IND Rummy (indrummy.com)",
+      "publisher": "Self-described app website (operator not independently verified)",
+      "sourceType": "app-website",
+      "accessed": "2026-11-29",
+      "supports": "Uses the “Yono Tech Co.Ltd. Inc.” template; contact indrummyofficial@gmail.com; referral-code banner."
+    }
+  ],
+  "sourceConflicts": [
+    {
+      "field": "Website template",
+      "note": "indrummy.com names “Yono Tech Co.Ltd. Inc.”, while indrummyvip12.com uses a different template naming no company."
+    }
+  ],
+  "lastVerified": "2026-11-29",
+  "dateModified": "2026-11-29",
+  "reviewedBy": "YonoCompany Editorial Team",
+  "status": "published",
+  "editorNotes": [
+    "Scaffolded from icons/Ind Rummy.webp. Name is a filename-derived candidate; confirm the exact name from an official source.",
+    "Researched 2026-11-29 from the app's own website (Google Play excluded by owner instruction). Before publishing: re-open each source, confirm identity, disclose networkRelationship, set reviewedBy/lastVerified, confirm icon rights.",
+    "Researched 2026-11-29 (round 1) from the app's own website. Before publishing: re-open each source, confirm identity, set reviewedBy/lastVerified, confirm icon rights.",
+    "Researched 2026-11-29 (round 1) from the app's own website. Verified by the site owner on 2026-11-29 from the staging copy and published as reviewed by YonoCompany Editorial Team."
+  ],
+  "statedOperator": {
+    "name": "Yono Tech Co.Ltd. Inc. (as named on indrummy.com)",
+    "contact": "indrummyofficial@gmail.com",
+    "sourceIds": [
+      "website-2"
+    ]
+  },
+  "businessModelSourceIds": [
+    "website"
+  ],
+  "websiteDomains": [
+    "indrummyvip12.com",
+    "indrummy.com"
+  ],
+  "research": {
+    "level": "website",
+    "date": "2026-11-29",
+    "notes": "The website uses a “Join in …! Play over 60+ Games and Win Cash” template shared with several other apps in this directory."
+  },
+  "referral": {
+    "url": "https://slots-win.com/?code=YME93JHLEGG&t=1795062828",
+    "suppliedName": "IND Rummy",
+    "destinationBrand": "IND Rummy",
+    "check": "owner-verified",
+    "checkedOn": "2026-11-29",
+    "conflict": null,
+    "note": "Owner-verified 2026-11-29. Our check (2026-11-29): match, page branded “IND Rummy”. Previously flagged: IND Rummy: domain does not match app name. Page is branded IND Rummy, but the domain (slots-win.com) does not match the app name. Flagged by the owner for review.",
+    "enabled": true
+  },
+  "availabilitySourceIds": [
+    "website"
+  ]
+}

@@ -1,0 +1,66 @@
+# Netlify configuration for yonocompany.com (static Astro output + Pagefind).
+
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "22"
+
+# Deploy previews and branch deploys build the noindexed staging preview
+# (drafts visible, robots.txt Disallow: /, every page noindex).
+[context.deploy-preview]
+  command = "npm run build:preview"
+[context.branch-deploy]
+  command = "npm run build:preview"
+
+# Canonical host: non-www HTTPS. (HTTP→HTTPS is enforced by Netlify once the certificate is active.)
+[[redirects]]
+  from = "https://www.yonocompany.com/*"
+  to = "https://yonocompany.com/:splat"
+  status = 301
+  force = true
+[[redirects]]
+  from = "http://www.yonocompany.com/*"
+  to = "https://yonocompany.com/:splat"
+  status = 301
+  force = true
+
+# Security headers. The CSP is exercised by tests/csp.spec.ts.
+# If GA4_MEASUREMENT_ID is set, extend the CSP with:
+#   script-src … https://www.googletagmanager.com;
+#   connect-src … https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com;
+#   img-src … https://*.google-analytics.com https://www.googletagmanager.com
+# HTTPS: Netlify provisions the certificate and redirects HTTP→HTTPS automatically once the domain is added.
+# HSTS is deliberately not preloaded; add `Strict-Transport-Security` only after owner approval.
+[[headers]]
+  for = "/*"
+  [headers.values]
+    Content-Security-Policy = "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; form-action 'self'; frame-ancestors 'none'; base-uri 'self'; object-src 'none'; upgrade-insecure-requests"
+    X-Content-Type-Options = "nosniff"
+    X-Frame-Options = "DENY"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Permissions-Policy = "camera=(), microphone=(), geolocation=(), payment=(), usb=()"
+    Cross-Origin-Opener-Policy = "same-origin"
+
+# Fingerprinted build assets: cache for a year.
+[[headers]]
+  for = "/_astro/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+# Search index: entry files are not fingerprinted, so revalidate.
+[[headers]]
+  for = "/pagefind/*"
+  [headers.values]
+    Cache-Control = "public, max-age=0, must-revalidate"
+
+[[headers]]
+  for = "/images/*"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"
+
+[[headers]]
+  for = "/sitemap.xml"
+  [headers.values]
+    Cache-Control = "public, max-age=3600"

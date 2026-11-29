@@ -1,0 +1,127 @@
+{
+  "slug": "mbm-bet",
+  "name": "MBM Bet",
+  "aliases": [
+    "MBMBet",
+    "MBM BET"
+  ],
+  "categories": [
+    "multi-game",
+    "rummy",
+    "slots"
+  ],
+  "candidateCategories": [],
+  "summary": "MBM Bet (MBMBet) is an Android real-money app at mbmbet.com advertising “Play Points Rummy & win Real Money” alongside slots and Teen Patti. Unusually, its page carries a plain risk warning — “This game may be habit-forming or financially risky” — but it still names no operator.",
+  "publisher": null,
+  "packageName": null,
+  "operatingSystems": [
+    "Android"
+  ],
+  "version": null,
+  "releaseDate": null,
+  "availability": "available",
+  "businessModel": "real-money",
+  "networkRelationship": "commercial",
+  "iconAsset": "mbm-bet",
+  "iconApproved": true,
+  "screenshots": [],
+  "features": [
+    {
+      "text": "Game types on its website: Rummy, Ludo, Poker, Crash, Andar Bahar, Wingo Lottery, 7 Up Down, Dragon & Tiger, Jhandi Munda, Roulette, Baccarat, Teen Patti, slots and blackjack.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "Offered as an Android APK download from the website.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "Money features: “Play Points Rummy & win Real Money” and a bonus on every “Add Cash”.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "Carries an age notice (“available only to people above 18 years of age”) and the warning “This game may be habit-forming or financially risky. Play Responsibly.”",
+      "sourceIds": [
+        "website"
+      ]
+    }
+  ],
+  "permissions": [],
+  "versionHistory": [],
+  "risks": [
+    {
+      "text": "MBM Bet presents itself as a real-money app. Real-money gaming carries a risk of losing money and may be restricted or prohibited where you live.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "The website names no operating company, licence or address; support is by e-mail only.",
+      "sourceIds": [
+        "website"
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Does MBM Bet warn about risks?",
+      "answer": "Yes. Its website says the game “may be habit-forming or financially risky” and limits use to people over 18 — more than most sites in this group say."
+    }
+  ],
+  "relatedAppIds": [
+    "bet-213",
+    "hi-rummy",
+    "yono-slots"
+  ],
+  "sources": [
+    {
+      "id": "website",
+      "url": "https://mbmbet.com/",
+      "title": "MBM BET | MBMbet APP | Rummy slots TeenPatti",
+      "publisher": "Self-described app website (operator not independently verified)",
+      "sourceType": "app-website",
+      "accessed": "2026-11-29",
+      "supports": "Game list, Android APK, “Play Points Rummy & win Real Money”, deposit bonus; 18+ and “habit-forming or financially risky” notice; no operator named; contact support@mbmbet.com."
+    }
+  ],
+  "sourceConflicts": [],
+  "lastVerified": "2026-11-29",
+  "dateModified": "2026-11-29",
+  "reviewedBy": "YonoCompany Editorial Team",
+  "status": "published",
+  "editorNotes": [
+    "Scaffolded from icons/MBM Bet.webp. Name is a filename-derived candidate; confirm the exact name from an official source.",
+    "Researched 2026-11-29 (round 2) from the app's own website. Before publishing: re-open each source, confirm identity, set reviewedBy/lastVerified, confirm icon rights.",
+    "Researched 2026-11-29 (round 2) from the app's own website. Verified by the site owner on 2026-11-29 from the staging copy and published as reviewed by YonoCompany Editorial Team."
+  ],
+  "research": {
+    "level": "website",
+    "date": "2026-11-29",
+    "notes": null
+  },
+  "referral": {
+    "url": "https://www.mbmbet14.com/?code=UPH4U61SK1P&t=1795064943",
+    "suppliedName": "MBM Bet",
+    "destinationBrand": "MBMBet",
+    "check": "match",
+    "checkedOn": "2026-11-29",
+    "conflict": null,
+    "note": null,
+    "enabled": true
+  },
+  "statedOperator": null,
+  "businessModelSourceIds": [
+    "website"
+  ],
+  "websiteDomains": [
+    "mbmbet.com"
+  ],
+  "availabilitySourceIds": [
+    "website"
+  ]
+}

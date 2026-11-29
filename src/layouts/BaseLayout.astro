@@ -1,0 +1,75 @@
+---
+import '@fontsource-variable/manrope';
+import '@fontsource-variable/atkinson-hyperlegible-next';
+import '../styles/global.css';
+import '../styles/motion.css';
+import '../styles/theme.css';
+import bodyLatin from '@fontsource-variable/atkinson-hyperlegible-next/files/atkinson-hyperlegible-next-latin-wght-normal.woff2?url';
+import manropeLatin from '@fontsource-variable/manrope/files/manrope-latin-wght-normal.woff2?url';
+import { INCLUDE_DRAFTS, INTEGRATIONS, SITE } from '../config/site';
+import type { PageSeo } from '../lib/seo';
+import { organization, website } from '../lib/schema';
+import SEO from '../components/SEO.astro';
+import Schema from '../components/Schema.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import Analytics from '../components/Analytics.astro';
+
+interface Props {
+  seo: PageSeo;
+  /** Page-specific JSON-LD nodes; Organization and WebSite are always included. */
+  schema?: Record<string, unknown>[];
+  /** Mark the main region for Pagefind indexing (off for utility pages). */
+  searchable?: boolean;
+}
+const { seo, schema = [], searchable = true } = Astro.props;
+---
+<!doctype html>
+<html lang={SITE.locale}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <link rel="preload" href={bodyLatin} as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href={manropeLatin} as="font" type="font/woff2" crossorigin />
+    <SEO {...seo} />
+    <meta name="theme-color" content={SITE.themeColor} />
+    <link rel="icon" href="/favicon.ico" sizes="32x32" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="sitemap" href="/sitemap.xml" />
+    {INTEGRATIONS.googleSiteVerification && <meta name="google-site-verification" content={INTEGRATIONS.googleSiteVerification} />}
+    {INTEGRATIONS.bingSiteVerification && <meta name="msvalidate.01" content={INTEGRATIONS.bingSiteVerification} />}
+    <Schema nodes={[organization(), website(), ...schema]} />
+    <slot name="head" />
+    <noscript set:html={'<style>@media (max-width:1023.98px){.site-nav{display:block!important;position:static!important;box-shadow:none!important}.nav-toggle{display:none!important}}[data-directory-filters]{display:none!important}</style>'} />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    {
+      INCLUDE_DRAFTS && (
+        <div class="preview-banner" role="note">
+          <strong>Staging preview</strong> — includes drafts; not indexable.
+        </div>
+      )
+    }
+    <Header />
+    <main id="main" tabindex="-1" data-pagefind-body={searchable ? '' : undefined}>
+      <slot />
+    </main>
+    <Footer />
+    <Analytics />
+  </body>
+</html>
+
+<style>
+  .preview-banner {
+    background: var(--color-warn-bg);
+    color: var(--color-warn-ink);
+    border-bottom: 1px solid var(--color-gold);
+    padding: 0.35rem var(--gutter);
+    font-size: 0.78rem;
+    line-height: 1.35;
+    text-align: center;
+  }
+  main:focus { outline: none; }
+</style>

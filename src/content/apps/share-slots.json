@@ -1,0 +1,63 @@
+{
+  "slug": "share-slots",
+  "name": "Share Slots",
+  "aliases": [],
+  "categories": [],
+  "candidateCategories": [
+    "slots"
+  ],
+  "summary": null,
+  "publisher": null,
+  "packageName": null,
+  "operatingSystems": [],
+  "version": null,
+  "releaseDate": null,
+  "availability": "unknown",
+  "businessModel": "unknown",
+  "networkRelationship": "commercial",
+  "iconAsset": "share-slots",
+  "iconApproved": false,
+  "screenshots": [],
+  "features": [],
+  "permissions": [],
+  "versionHistory": [],
+  "risks": [],
+  "faq": [],
+  "relatedAppIds": [],
+  "sources": [
+    {
+      "id": "prosafebet",
+      "url": "https://prosafebet.com/casinos",
+      "title": "Pro Safe Bet – online casinos list",
+      "publisher": "Pro Safe Bet (gambling affiliate directory)",
+      "sourceType": "directory",
+      "accessed": "2026-11-29",
+      "supports": "Lists \"SHARE SLOTS\" among its \"online casino\" entries; no website domain is shown for it on the list page."
+    }
+  ],
+  "sourceConflicts": [],
+  "lastVerified": null,
+  "dateModified": null,
+  "reviewedBy": null,
+  "status": "draft",
+  "editorNotes": [
+    "Scaffolded from icons/Share Slots.webp. Name is a filename-derived candidate; confirm the exact name from an official source.",
+    "Directory-only evidence (2026-11-29): Listed only. Not publishable on directory evidence alone.",
+    "Directory-only evidence (2026-11-29): Listed only. Brand-domain check: shareslots.com redirects to a domain-marketplace listing; not the app. Not publishable on directory evidence alone."
+  ],
+  "research": {
+    "level": "directory",
+    "date": "2026-11-29",
+    "notes": "Listed only. Brand-domain check: shareslots.com redirects to a domain-marketplace listing; not the app."
+  },
+  "referral": {
+    "url": "https://share377.com/?code=GFVSM3YXJJR&t=1795063358",
+    "suppliedName": "Share Slots",
+    "destinationBrand": "Share Slots",
+    "check": "match",
+    "checkedOn": "2026-11-29",
+    "conflict": null,
+    "note": null,
+    "enabled": true
+  }
+}

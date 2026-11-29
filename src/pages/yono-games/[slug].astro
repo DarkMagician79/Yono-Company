@@ -1,0 +1,457 @@
+---
+import { existsSync } from 'node:fs';
+import { join } from 'node:path';
+import type { GetStaticPaths } from 'astro';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import AppIcon from '../../components/AppIcon.astro';
+import AppCard from '../../components/AppCard.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import FAQ from '../../components/FAQ.astro';
+import Sources from '../../components/Sources.astro';
+import ReferralLink from '../../components/ReferralLink.astro';
+import {
+  appCategories,
+  appIcon,
+  appPath,
+  categoryPath,
+  formatDate,
+  getCategoryRoutes,
+  getRelatedApps,
+  getVisibleApps,
+  getVisiblePosts,
+  LABELS,
+  activeReferral,
+  postPath,
+  type App,
+} from '../../lib/applications';
+import { categoryBySlug } from '../../lib/categories';
+import { clip } from '../../lib/seo';
+import { application, breadcrumbList, ids, webPage } from '../../lib/schema';
+
+export const getStaticPaths = (async () => {
+  const apps = await getVisibleApps();
+  return apps.map((app) => ({ params: { slug: app.slug }, props: { app } }));
+}) satisfies GetStaticPaths;
+
+interface Props {
+  app: App;
+}
+const { app } = Astro.props;
+const path = appPath(app);
+const published = app.status === 'published';
+const cats = appCategories(app);
+const catRoutes = await getCategoryRoutes();
+const related = await getRelatedApps(app);
+const permGuide = (await getVisiblePosts()).find((p) => p.id === 'android-app-permissions');
+const icon = appIcon(app);
+const iconSrc = icon?.at(-1)?.src ?? null;
+
+const NV = 'Not verified';
+const summary =
+  app.summary ??
+  `${app.name} is listed in the YonoCompany research queue. Its publisher, platform, game content and business model have not yet been verified, so no facts about it are published on this page.`;
+const description = clip(app.summary ?? `${app.name}: application profile in preparation. No facts verified yet.`);
+
+const srcIndex = new Map(app.sources.map((s, i) => [s.id, i + 1]));
+const cite = (ids: string[]) => ids.map((id) => ({ id, n: srcIndex.get(id) }));
+
+const researched = app.research.level === 'website';
+const realMoney = app.businessModel === 'real-money' || app.businessModel === 'mixed';
+/** For researched apps, absent technical details are simply not published by the app's website. */
+const NS = 'Not stated on its website';
+const facts: { label: string; value: string | null; mono?: boolean; note?: string; missing?: string }[] = [
+  { label: 'Application name', value: app.name },
+  { label: 'Also known as', value: app.aliases.length ? app.aliases.join(', ') : null },
+  { label: 'Developer / publisher (verified)', value: app.publisher?.name ?? null },
+  { label: 'Operator named by its website', value: app.statedOperator?.name ?? null, note: app.statedOperator ? 'Claim only — not independently verified' : undefined, missing: researched ? 'None named on its website' : undefined },
+  { label: 'Website examined', value: app.websiteDomains.length ? app.websiteDomains.join(', ') : null, note: app.websiteDomains.length ? 'Cited as text, not linked. A “Visit website” button, where shown, is a labelled referral link and may go to a different address.' : undefined },
+  { label: 'Platforms', value: app.operatingSystems.length ? app.operatingSystems.join(', ') : null },
+  { label: 'Android package name', value: app.packageName, mono: true, missing: researched ? NS : undefined },
+  { label: 'Latest known version', value: app.version, missing: researched ? NS : undefined },
+  { label: 'First released', value: formatDate(app.releaseDate), missing: researched ? NS : undefined },
+  {
+    label: 'Availability',
+    value:
+      app.availability === 'unknown'
+        ? null
+        : researched && app.availability === 'available'
+          ? `Download offered on its website (checked ${formatDate(app.research.date)})`
+          : LABELS.availability[app.availability],
+  },
+  { label: 'Business model', value: app.businessModel === 'unknown' ? null : `${LABELS.businessModel[app.businessModel]}${researched ? ' (as advertised on its website)' : ''}` },
+  { label: 'Relationship with YonoCompany', value: app.networkRelationship === 'unknown' ? null : LABELS.networkRelationship[app.networkRelationship] },
+];
+
+/** In-page navigation: only sections this profile actually renders. */
+const sections: { id: string; label: string }[] = [
+  { id: 'facts', label: 'Key facts' },
+  ...(app.features.length ? [{ id: 'features', label: 'What it offers' }] : []),
+  ...(app.statedOperator || researched ? [{ id: 'operator', label: 'Who runs it' }] : []),
+  ...(app.businessModel !== 'unknown' ? [{ id: 'money', label: 'Real money?' }] : []),
+  { id: 'permissions', label: 'Permissions' },
+  ...(app.risks.length ? [{ id: 'risks', label: 'Before you use it' }] : []),
+  ...(app.sourceConflicts.length ? [{ id: 'conflicts', label: 'Conflicts' }] : []),
+  ...(app.faq.length ? [{ id: 'faq', label: 'Questions' }] : []),
+  ...(app.sources.length ? [{ id: 'sources', label: 'Sources' }] : []),
+];
+
+// Per-app share card from scripts/generate-images.mjs; falls back to the site default until it is generated.
+const appCard = existsSync(join(process.cwd(), 'public/images/og', `app-${app.slug}.jpg`)) ? `/images/og/app-${app.slug}.jpg` : undefined;
+
+const seo = {
+  title: published ? `${app.name} – Application Information & Features` : `${app.name} – Profile in Preparation`,
+  description,
+  path,
+  noindex: !published,
+  ...(appCard ? { ogImage: appCard } : {}),
+  ogImageAlt: `${app.name} profile on YonoCompany`,
+  modifiedTime: app.dateModified ?? undefined,
+};
+const crumbs = [
+  { name: 'Home', path: '/' },
+  { name: 'Yono Games', path: '/yono-games/' },
+  { name: app.name, path },
+];
+const schema = [
+  webPage({ path, name: seo.title, description, breadcrumb: true, mainEntityId: published ? ids.app(path) : undefined, dateModified: app.dateModified }),
+  breadcrumbList(path, crumbs),
+  ...(published ? [application(app, app.summary!, iconSrc)] : []),
+];
+---
+<BaseLayout seo={seo} schema={schema}>
+  <article>
+    <header class="ledger border-b border-rule" data-profile-header>
+      <div class="wrap py-6 md:py-10">
+        <Breadcrumbs items={crumbs} />
+        <div class="profile-head mt-5 md:mt-6">
+          <AppIcon app={app} size={96} decorative={false} priority transitionName={`icon-${app.slug}`} searchImage />
+          <div class="min-w-0">
+            {
+              cats.length > 0 && (
+                <p class="m-0 flex flex-wrap gap-1.5">
+                  {cats.map((c) => {
+                    const r = catRoutes.find((x) => x.category.slug === c);
+                    const label = categoryBySlug(c)?.short;
+                    return r ? <a class="chip" href={categoryPath(r.category)}>{label}</a> : <span class="chip">{label}</span>;
+                  })}
+                </p>
+              )
+            }
+            <h1 class="mt-2 mb-0">{app.name}</h1>
+            <p class="mt-2 mb-0 text-[0.92rem] text-muted">
+              {
+                published ? (
+                  <>
+                    <span>Profile checked {formatDate(app.lastVerified)}</span>
+                    {app.reviewedBy && <span class="status-reviewer">Reviewed by {app.reviewedBy}</span>}
+                  </>
+                ) : app.research.level === 'website' ? (
+                  <>Researched {formatDate(app.research.date)} · awaiting editorial verification</>
+                ) : (
+                  <>Profile in preparation · nothing on this page has been verified</>
+                )
+              }
+            </p>
+          </div>
+        </div>
+        {
+          activeReferral(app) && (
+            <div class="mt-5 md:ml-[calc(96px+1.4rem)]" data-profile-referral>
+              <ReferralLink app={app} variant="header" />
+            </div>
+          )
+        }
+      </div>
+    </header>
+
+    <nav class="section-chips lg:hidden" aria-label="On this page">
+      <div class="wrap">
+        <ul>
+          {sections.map((x) => <li><a href={`#${x.id}`}>{x.label}</a></li>)}
+        </ul>
+      </div>
+    </nav>
+
+    <div class="wrap grid gap-10 py-8 md:py-10 lg:grid-cols-[minmax(0,1fr)_18rem] lg:gap-14">
+      <div class="prose min-w-0">
+        {
+          !published && (
+            <p class="notice">
+              {app.status === 'review' ? (
+                <><strong>Awaiting editorial verification.</strong> This profile was researched from the app’s own website on {formatDate(app.research.date)}. An editor has not yet re-checked the sources, and the page is excluded from search engines.</>
+              ) : (
+                <><strong>Draft profile.</strong> This page exists for editorial review only and is excluded from search engines. {app.research.notes}</>
+              )}
+            </p>
+          )
+        }
+        <p class="text-[1.1rem]">{summary}</p>
+
+        <h2 id="facts">Key facts about {app.name}</h2>
+        <table class="facts">
+          <caption class="visually-hidden">Key facts about {app.name}</caption>
+          <tbody>
+            {
+              facts.map((f) => (
+                <tr>
+                  <th scope="row">{f.label}</th>
+                  <td>
+                    {f.value ? f.mono ? <code>{f.value}</code> : f.value : <span class="unverified">{f.missing ?? NV}</span>}
+                    {f.value && f.note && <span class="block text-[0.82rem] text-muted">{f.note}</span>}
+                  </td>
+                </tr>
+              ))
+            }
+          </tbody>
+        </table>
+        <p class="max-w-[34em] text-[0.9rem] text-muted">
+          “Not verified” means we have not found a reliable source yet — not that the answer is no. “Not stated on its website”
+          means the app’s own site does not publish it; app-store listings with the same name often belong to different apps,
+          so we do not borrow details from them. YonoCompany only describes this app; it is not its developer, operator or
+          distributor.
+        </p>
+
+        {
+          app.features.length > 0 && (
+            <>
+              <h2 id="features">What does {app.name} offer?</h2>
+              <ul>
+                {app.features.map((f) => (
+                  <li>
+                    {f.text}{' '}
+                    {cite(f.sourceIds).map((c) => <sup><a href={`#source-${c.id}`} aria-label={`Source ${c.n}`}>[{c.n}]</a></sup>)}
+                  </li>
+                ))}
+              </ul>
+            </>
+          )
+        }
+
+        {
+          (app.statedOperator || researched) && (
+            <>
+              <h2 id="operator">Who runs {app.name}?</h2>
+              {app.statedOperator ? (
+                <p>
+                  Its website names <strong>{app.statedOperator.name.replace(/ \((as named|as stated|stated)[^)]*\)$/, '')}</strong>
+                  {app.statedOperator.contact && <> and gives <code>{app.statedOperator.contact}</code> as a contact</>}.{' '}
+                  {cite(app.statedOperator.sourceIds).map((c) => <sup><a href={`#source-${c.id}`} aria-label={`Source ${c.n}`}>[{c.n}]</a></sup>)}{' '}
+                  We could not confirm this company from any registry, licence or independent source, so it is recorded as the
+                  website’s claim rather than a verified publisher.
+                </p>
+              ) : (
+                <p>The website we examined does not name an operating company, licence or address.</p>
+              )}
+              {app.research.notes && <p class="text-[0.95rem] text-muted">{app.research.notes} Shared templates do not, on their own, show shared ownership.</p>}
+            </>
+          )
+        }
+
+        {
+          app.businessModel !== 'unknown' && (
+            <>
+              <h2 id="money">Does {app.name} involve real money?</h2>
+              <p>
+                {realMoney
+                  ? <>According to its website, yes: it advertises cash deposits, withdrawals or cash prizes.</>
+                  : app.businessModel === 'offline' ? <>No — sources indicate it is an offline game with no money involved.</>
+                  : <>Sources describe it as free-to-play.</>}{' '}
+                {cite(app.businessModelSourceIds).map((c) => <sup><a href={`#source-${c.id}`} aria-label={`Source ${c.n}`}>[{c.n}]</a></sup>)}
+                {realMoney && <> Real-money gaming can cause financial loss and may be restricted or prohibited by law where you live. YonoCompany does not provide downloads or encourage play.</>}
+              </p>
+            </>
+          )
+        }
+
+        {
+          app.screenshots.length > 0 && (
+            <>
+              <h2 id="screenshots">Screenshots</h2>
+              <div class="flex gap-3 overflow-x-auto pb-2">
+                {app.screenshots.map((s) => (
+                  <img src={s.src} alt={s.alt} width={s.width} height={s.height} loading="lazy" decoding="async" class="h-80 w-auto rounded-[var(--radius-m)] border border-rule" />
+                ))}
+              </div>
+            </>
+          )
+        }
+
+        <h2 id="permissions">Permissions and privacy</h2>
+        {
+          app.permissions.length > 0 ? (
+            <ul>
+              {app.permissions.map((p) => (
+                <li>
+                  <strong>{p.name}</strong>
+                  {p.purpose && <> — {p.purpose}</>}{' '}
+                  {cite(p.sourceIds).map((c) => <sup><a href={`#source-${c.id}`} aria-label={`Source ${c.n}`}>[{c.n}]</a></sup>)}
+                </li>
+              ))}
+            </ul>
+          ) : (
+            <p>
+              The permissions requested by {app.name} have not been documented yet. Before installing any app, review the
+              permissions Android asks you to grant{permGuide ? <>, and see our guide to <a href={postPath(permGuide.id)}>Android app permissions</a></> : null}.
+            </p>
+          )
+        }
+
+        {
+          app.versionHistory.length > 0 && (
+            <>
+              <h2 id="versions">Version history</h2>
+              <table>
+                <thead><tr><th scope="col">Version</th><th scope="col">Date</th><th scope="col">Notes</th></tr></thead>
+                <tbody>
+                  {app.versionHistory.map((v) => (
+                    <tr>
+                      <td>{v.version}</td>
+                      <td>{formatDate(v.date) ?? NV}</td>
+                      <td>{v.notes} {cite(v.sourceIds).map((c) => <sup><a href={`#source-${c.id}`}>[{c.n}]</a></sup>)}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </>
+          )
+        }
+
+        {
+          app.risks.length > 0 && (
+            <>
+              <h2 id="risks">What should you check before using {app.name}?</h2>
+              {(
+                <ul>
+                  {app.risks.map((r) => (
+                    <li>{r.text} {cite(r.sourceIds).map((c) => <sup><a href={`#source-${c.id}`}>[{c.n}]</a></sup>)}</li>
+                  ))}
+                </ul>
+              )}
+            </>
+          )
+        }
+
+        {
+          app.sourceConflicts.length > 0 && (
+            <>
+              <h2 id="conflicts">Conflicting information</h2>
+              <ul>
+                {app.sourceConflicts.map((c) => (
+                  <li><strong>{c.field}:</strong> {c.note}</li>
+                ))}
+              </ul>
+            </>
+          )
+        }
+
+        <FAQ items={app.faq} heading={`Questions about ${app.name}`} />
+        <Sources sources={app.sources} />
+      </div>
+
+      <aside class="profile-aside space-y-5 lg:pt-2">
+        <nav class="toc card hidden p-5 lg:block" aria-label="On this page">
+          <h2 class="m-0 text-[0.8rem] uppercase tracking-[0.12em] text-primary">On this page</h2>
+          <ol class="toc-list">
+            {sections.map((x) => <li><a href={`#${x.id}`}>{x.label}</a></li>)}
+          </ol>
+        </nav>
+        <div class="card p-5">
+          <h2 class="m-0 text-[1rem]">Spotted an error?</h2>
+          <p class="mt-2 mb-3 text-[0.93rem] text-muted">Corrections with a source link are reviewed and logged.</p>
+          <a class="btn btn-quiet w-full" href={`/contact/?topic=correction&app=${encodeURIComponent(app.name)}`}>Suggest a correction</a>
+        </div>
+        <div class="card p-5 text-[0.93rem]">
+          <h2 class="m-0 text-[1rem]">About this profile</h2>
+          <p class="mt-2 mb-0 text-muted">
+            YonoCompany does not provide downloads for {app.name} and is not its developer. Name similarity with other apps
+            or with YONO SBI does not indicate a connection.
+          </p>
+        </div>
+      </aside>
+    </div>
+
+    {
+      related.length > 0 && (
+        <section class="border-t border-rule bg-white" aria-labelledby="related">
+          <div class="wrap py-12">
+            <h2 id="related" class="mt-0">Related profiles</h2>
+            <p class="max-w-[36em] text-[0.95rem] text-muted">Listed because they share a name pattern or website template with {app.name}. This does not mean they share an owner.</p>
+            <ul class="card-grid mt-5">
+              {related.map((r) => (
+                <AppCard app={r} />
+              ))}
+            </ul>
+          </div>
+        </section>
+      )
+    }
+  </article>
+</BaseLayout>
+
+<style>
+  .profile-head { display: flex; align-items: flex-start; gap: 1rem; }
+  .status-reviewer { display: block; }
+  @media (min-width: 640px) {
+    .status-reviewer { display: inline; }
+    .status-reviewer::before { content: ' · '; }
+  }
+  .profile-head :global(.app-icon) { width: 72px !important; height: 72px !important; }
+  @media (min-width: 768px) {
+    .profile-head { gap: 1.4rem; }
+    .profile-head :global(.app-icon) { width: 96px !important; height: 96px !important; }
+  }
+
+  /* Phones: horizontally scrolling section chips, sticky under the header. */
+  .section-chips {
+    position: sticky;
+    top: var(--header-h);
+    z-index: 30;
+    background: rgb(246 247 244 / 0.94);
+    backdrop-filter: blur(6px);
+    border-bottom: 1px solid var(--color-rule);
+  }
+  .section-chips ul {
+    display: flex;
+    gap: 0.4rem;
+    margin: 0;
+    padding: 0.5rem 0;
+    list-style: none;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+  .section-chips a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 36px;
+    padding: 0 0.8rem;
+    border: 1px solid var(--color-rule-strong);
+    border-radius: 999px;
+    background: var(--color-white);
+    font-size: 0.85rem;
+    font-weight: 600;
+    white-space: nowrap;
+    text-decoration: none;
+    color: var(--color-forest);
+  }
+
+  /* Desktop: sticky sidebar with section navigation. */
+  @media (min-width: 1024px) {
+    .profile-aside { position: sticky; top: calc(var(--header-h) + 1.25rem); align-self: start; }
+  }
+  .toc-list { margin: 0.75rem 0 0; padding: 0; list-style: none; counter-reset: toc; }
+  .toc-list li { counter-increment: toc; }
+  .toc-list a {
+    display: flex;
+    gap: 0.6rem;
+    align-items: baseline;
+    min-height: 32px;
+    padding: 0.3rem 0.4rem;
+    border-radius: var(--radius-s);
+    color: var(--color-ink);
+    text-decoration: none;
+    font-size: 0.93rem;
+  }
+  .toc-list a::before { content: counter(toc, decimal-leading-zero); font-size: 0.75rem; color: var(--color-gold); font-weight: 700; }
+  .toc-list a:hover { background: var(--color-paper-2); color: var(--color-forest); }
+  :global(:target) { scroll-margin-top: calc(var(--header-h) + 4rem); }
+</style>

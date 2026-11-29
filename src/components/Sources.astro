@@ -1,0 +1,53 @@
+---
+import { formatDate } from '../lib/applications';
+
+interface Source {
+  id: string;
+  url: string;
+  title: string;
+  publisher: string;
+  accessed: string;
+  supports: string;
+  sourceType?: string;
+}
+interface Props {
+  sources: Source[];
+  heading?: string;
+}
+const { sources, heading = 'Sources' } = Astro.props;
+/**
+ * App websites and gambling directories are cited as plain text, not links: they promote APK downloads and
+ * real-money play. The only outbound links to app sites are the separately labelled "Visit website" referral links.
+ */
+const UNLINKED = new Set(['app-website', 'directory']);
+const display = (url: string) => url.replace(/^https:\/\//, '').replace(/\/$/, '');
+---
+{
+  sources.length > 0 && (
+    <section aria-labelledby="sources">
+      <h2 id="sources">{heading}</h2>
+      <ol class="mt-4 space-y-3 pl-5 text-[0.95rem]">
+        {sources.map((s) => (
+          <li id={`source-${s.id}`}>
+            {UNLINKED.has(s.sourceType ?? '') ? (
+              <>
+                <span class="font-semibold">{s.title}</span> <span class="text-muted">({display(s.url)})</span>
+              </>
+            ) : (
+              <a href={s.url} rel="noopener nofollow" target="_blank">{s.title}</a>
+            )}
+            <span class="text-muted">, {s.publisher}. Accessed {formatDate(s.accessed)}.</span>
+            <span class="block text-[0.88rem] text-muted">Supports: {s.supports}</span>
+          </li>
+        ))}
+      </ol>
+      {sources.some((s) => UNLINKED.has(s.sourceType ?? '')) && (
+        <p class="mt-3 text-[0.88rem] text-muted">
+          Addresses of app websites and gambling directories are cited as text, not links, because they promote APK downloads or
+          real-money play. A “Visit website” button, where a profile has one, is a separately labelled referral link and can lead to a
+          different address from the one examined.
+        </p>
+      )}
+    </section>
+  )
+}

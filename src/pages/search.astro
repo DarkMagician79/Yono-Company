@@ -1,0 +1,73 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+---
+<BaseLayout
+  seo={{ title: 'Search – YonoCompany', description: 'Search YonoCompany application profiles, categories and guides.', path: '/search/', noindex: true }}
+  searchable={false}
+>
+  <link slot="head" rel="stylesheet" href="/pagefind/pagefind-ui.css" />
+  <div class="ledger border-b border-rule">
+    <div class="wrap py-8 md:py-10">
+      <Breadcrumbs items={[{ name: 'Home', path: '/' }, { name: 'Search', path: '/search/' }]} />
+      <h1 class="mt-5 mb-0">Search YonoCompany</h1>
+      <p class="mt-4 mb-0 max-w-[34em] text-muted">Search published profiles, categories, guides and policies. Results come only from this website.</p>
+    </div>
+  </div>
+  <div class="wrap py-8 md:py-10">
+    <p class="notice mb-5 max-w-3xl" data-no-exact hidden></p>
+    <div id="search" class="max-w-3xl" data-search-root></div>
+    <noscript>
+      <p class="notice mt-6">Search needs JavaScript. You can still browse every published profile in the <a href="/yono-games/">Yono Games directory</a>.</p>
+    </noscript>
+    <p class="mt-6 hidden text-muted" data-search-unavailable>
+      Search is not available in this build. Browse the <a href="/yono-games/">Yono Games directory</a> instead.
+    </p>
+  </div>
+  <script is:inline src="/pagefind/pagefind-ui.js"></script>
+</BaseLayout>
+
+<style is:global>
+  #search {
+    --pagefind-ui-primary: var(--color-primary);
+    --pagefind-ui-text: var(--color-ink);
+    --pagefind-ui-background: var(--color-white);
+    --pagefind-ui-border: var(--color-rule-strong);
+    --pagefind-ui-tag: var(--color-paper-2);
+    --pagefind-ui-border-width: 1.5px;
+    --pagefind-ui-border-radius: 8px;
+    --pagefind-ui-font: var(--font-body);
+    --pagefind-ui-image-border-radius: 12px;
+    --pagefind-ui-image-box-ratio: 1 / 1;
+  }
+  #search .pagefind-ui__result-thumb { width: 56px; padding-top: 0.2rem; }
+</style>
+
+<script>
+  type PagefindUICtor = new (opts: Record<string, unknown>) => { triggerSearch: (q: string) => void };
+  const Ctor = (window as unknown as { PagefindUI?: PagefindUICtor }).PagefindUI;
+  if (Ctor) {
+    const ui = new Ctor({ element: '#search', showSubResults: true, showImages: true, resetStyles: false, autofocus: true });
+    const q = new URLSearchParams(location.search).get('q');
+    if (q) ui.triggerSearch(q);
+    // Pagefind also returns near matches. When no result contains the query, say so plainly.
+    const root = document.querySelector('#search');
+    const notice = document.querySelector<HTMLElement>('[data-no-exact]');
+    const input = () => (root?.querySelector<HTMLInputElement>('input[type="text"], input[type="search"]')?.value ?? '').trim();
+    const check = () => {
+      if (!root || !notice) return;
+      const term = input().toLowerCase();
+      const results = [...root.querySelectorAll('.pagefind-ui__result')];
+      if (!term || results.length === 0) {
+        notice.hidden = true;
+        return;
+      }
+      const exact = results.some((r) => (r.textContent ?? '').toLowerCase().includes(term));
+      notice.hidden = exact;
+      if (!exact) notice.textContent = `No exact match for “${input()}”. These are the closest results. You can also browse the Yono Games directory.`;
+    };
+    if (root) new MutationObserver(check).observe(root, { childList: true, subtree: true });
+  } else {
+    document.querySelector('[data-search-unavailable]')?.classList.remove('hidden');
+  }
+</script>

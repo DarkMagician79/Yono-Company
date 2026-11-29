@@ -1,0 +1,170 @@
+{
+  "slug": "yono-arcade",
+  "name": "Yono Arcade",
+  "aliases": [
+    "YonoArcade"
+  ],
+  "categories": [
+    "multi-game",
+    "rummy",
+    "slots"
+  ],
+  "candidateCategories": [
+    "arcade"
+  ],
+  "summary": "Yono Arcade is a multi-game Android app promoted at yonoarcade.vip. Despite “Arcade” in its name, its website centres on rummy, Teen Patti, crash and casino-style games played with cash deposits. We found no connection to SBI’s YONO banking service; the site credits “Yono Tech Co.Ltd. Inc.”",
+  "publisher": null,
+  "packageName": null,
+  "operatingSystems": [
+    "Android"
+  ],
+  "version": null,
+  "releaseDate": null,
+  "availability": "available",
+  "businessModel": "real-money",
+  "networkRelationship": "commercial",
+  "iconAsset": "yono-arcade",
+  "iconApproved": true,
+  "screenshots": [],
+  "features": [
+    {
+      "text": "Game types listed on its website: Rummy, Teen Patti, Ludo, Poker, Crash/Aviator, Andar Bahar, Wingo Lottery, 7 Up Down, Dragon & Tiger, Jhandi Munda, Roulette, Baccarat and slots.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "Offered as an Android APK through download buttons on the website; no iOS app or app-store listing is described for the app itself.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "The website advertises a bonus on “Add Cash” deposits, withdrawals of winnings by bank transfer or UPI “24X7”, and a referral programme paying up to ₹50,000 per referred friend.",
+      "sourceIds": [
+        "website"
+      ]
+    }
+  ],
+  "permissions": [],
+  "versionHistory": [],
+  "risks": [
+    {
+      "text": "Yono Arcade’s website advertises cash deposits and withdrawals. Real-money gaming carries a risk of losing money and may be restricted or prohibited where you live.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "The website shows an “ISO Certified Company” badge but no gaming licence number, regulator or postal address. An ISO badge is not a gaming licence.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "Large parts of the website text describe a different product — the fantasy-cricket app Gamezy — and repeat a referral code (AKW8P8) printed on several other app websites, which indicates reused template text.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "Installation is from an APK file rather than an app store, so no store review or store-verified publisher details are available.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "The page title claims “Cumulative registered users 50 million”. No evidence is given and we could not verify it.",
+      "sourceIds": [
+        "website"
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is Yono Arcade connected to YONO SBI?",
+      "answer": "We found nothing linking it to the State Bank of India. Its website names “Yono Tech Co.Ltd. Inc.” as its operator and does not mention SBI."
+    },
+    {
+      "question": "Is Yono Arcade an arcade game?",
+      "answer": "Mostly not. Its website lists card, crash, lottery-style and casino table games; only “casual games” are a minor item in the list."
+    }
+  ],
+  "relatedAppIds": [
+    "jaiho-arcade",
+    "spin-gold",
+    "ind-club"
+  ],
+  "sources": [
+    {
+      "id": "website",
+      "url": "https://yonoarcade.vip/",
+      "title": "Yonoarcade | Yono Arcade | Slots, Rummy, Aviator, Teenpatti, Cash Games",
+      "publisher": "Self-described app website (operator not independently verified)",
+      "sourceType": "app-website",
+      "accessed": "2026-11-29",
+      "supports": "Game list, APK download, deposits, withdrawals, referral; names “Yono Tech Co.Ltd. Inc.” and “© YonoArcade 2017”; contact support@yonoarcade.com; title claims 50 million registered users."
+    },
+    {
+      "id": "prosafebet",
+      "url": "https://prosafebet.com/casinos",
+      "title": "Pro Safe Bet – online casinos list",
+      "publisher": "Pro Safe Bet (gambling affiliate directory)",
+      "sourceType": "directory",
+      "accessed": "2026-11-29",
+      "supports": "Lists \"YONO ARCADE\" among its \"online casino\" entries; no website domain is shown for it on the list page."
+    },
+    {
+      "id": "website-2",
+      "url": "https://yonoarcade.com/",
+      "title": "Yonoarcade | Yono Arcade (yonoarcade.com)",
+      "publisher": "Self-described app website (operator not independently verified)",
+      "sourceType": "app-website",
+      "accessed": "2026-11-29",
+      "supports": "Same template, operator (“Yono Tech Co.Ltd. Inc.”) and contact (support@yonoarcade.com) as yonoarcade.vip."
+    }
+  ],
+  "sourceConflicts": [],
+  "lastVerified": "2026-11-29",
+  "dateModified": "2026-11-29",
+  "reviewedBy": "YonoCompany Editorial Team",
+  "status": "published",
+  "editorNotes": [
+    "Scaffolded from icons/Yono Arcade.webp. Name is a filename-derived candidate; confirm the exact name from an official source.",
+    "Researched 2026-11-29 from the app's own website (Google Play excluded by owner instruction). Before publishing: re-open each source, confirm identity, disclose networkRelationship, set reviewedBy/lastVerified, confirm icon rights.",
+    "Researched 2026-11-29 (round 1) from the app's own website. Before publishing: re-open each source, confirm identity, set reviewedBy/lastVerified, confirm icon rights.",
+    "Researched 2026-11-29 (round 1) from the app's own website. Verified by the site owner on 2026-11-29 from the staging copy and published as reviewed by YonoCompany Editorial Team."
+  ],
+  "statedOperator": {
+    "name": "Yono Tech Co.Ltd. Inc. (as named on the website)",
+    "contact": "support@yonoarcade.com",
+    "sourceIds": [
+      "website"
+    ]
+  },
+  "businessModelSourceIds": [
+    "website"
+  ],
+  "websiteDomains": [
+    "yonoarcade.vip",
+    "yonoarcade.com"
+  ],
+  "research": {
+    "level": "website",
+    "date": "2026-11-29",
+    "notes": "The website uses a template shared with several other apps in this directory (same layout, testimonials and Gamezy fantasy-cricket text)."
+  },
+  "referral": {
+    "url": "https://yonoreferral1.com/?code=8J0EL9QRUS7&t=1795063653",
+    "suppliedName": "Yono Arcade",
+    "destinationBrand": "Yono Arcade",
+    "check": "match",
+    "checkedOn": "2026-11-29",
+    "conflict": null,
+    "note": null,
+    "enabled": true
+  },
+  "availabilitySourceIds": [
+    "website"
+  ]
+}

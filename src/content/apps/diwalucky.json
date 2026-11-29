@@ -1,0 +1,112 @@
+{
+  "slug": "diwalucky",
+  "name": "DiwaLucky",
+  "aliases": [
+    "Diwa Lucky",
+    "Diwa Club"
+  ],
+  "categories": [
+    "slots"
+  ],
+  "candidateCategories": [],
+  "summary": "DiwaLucky — also branded Diwa Club — is a slots app whose address diwalucky.com passes through two redirects before landing on diwaluckyweb.net. Unlike most Diwa sites, which say almost nothing, its page describes UPI, Paytm and PhonePe deposits and withdrawals and a ₹40-per-referral reward.",
+  "publisher": null,
+  "packageName": null,
+  "operatingSystems": [
+    "Android",
+    "Web"
+  ],
+  "version": null,
+  "releaseDate": null,
+  "availability": "available",
+  "businessModel": "real-money",
+  "networkRelationship": "none",
+  "iconAsset": "diwalucky",
+  "iconApproved": true,
+  "screenshots": [],
+  "features": [
+    {
+      "text": "Describes itself as “a high-quality slot machine game”, also branded “Diwa Club”.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "Offers web play (“Enter Now”) and an Android APK.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "Lists deposits and withdrawals by UPI, Paytm and PhonePe, and a referral reward of ₹40 per person.",
+      "sourceIds": [
+        "website"
+      ]
+    }
+  ],
+  "permissions": [],
+  "versionHistory": [],
+  "risks": [
+    {
+      "text": "DiwaLucky describes deposits and withdrawals. Real-money gaming carries a risk of losing money and may be restricted or prohibited where you live.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "Its brand address passes through two redirects to a third domain; no operator, licence or address is named.",
+      "sourceIds": [
+        "website"
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Why does diwalucky.com redirect twice?",
+      "answer": "When we checked, it forwarded to diwaluckytz.org and then to diwaluckyweb.net. Chains like this make the authoritative address hard to pin down."
+    }
+  ],
+  "relatedAppIds": [
+    "diwa777",
+    "diwaplay",
+    "diwaking"
+  ],
+  "sources": [
+    {
+      "id": "website",
+      "url": "https://diwalucky.com/",
+      "title": "Diwa Lucky | Diwa Club | Diwa Lucky Game Official Website (diwalucky.com → diwaluckytz.org → diwaluckyweb.net)",
+      "publisher": "Self-described app website (operator not independently verified)",
+      "sourceType": "app-website",
+      "accessed": "2026-11-29",
+      "supports": "Two redirects to diwaluckyweb.net; slot game; web and APK; deposits and withdrawals by UPI, Paytm and PhonePe; “Share & Refer & Earn: ₹40 Per Person”; no operator named."
+    }
+  ],
+  "sourceConflicts": [],
+  "lastVerified": "2026-11-29",
+  "dateModified": "2026-11-29",
+  "reviewedBy": "YonoCompany Editorial Team",
+  "status": "published",
+  "editorNotes": [
+    "Scaffolded from icons/diwalucky.jpg. Name is a filename-derived candidate; confirm the exact name from an official source.",
+    "Directory-only evidence (2026-11-29): Listed by a third-party Diwa APK site only. Not publishable on directory evidence alone.",
+    "Researched 2026-11-29 (round 2) from the app's own website. Before publishing: re-open each source, confirm identity, set reviewedBy/lastVerified, confirm icon rights.",
+    "Researched 2026-11-29 (round 2) from the app's own website. Verified by the site owner on 2026-11-29 from the staging copy and published as reviewed by YonoCompany Editorial Team."
+  ],
+  "research": {
+    "level": "website",
+    "date": "2026-11-29",
+    "notes": null
+  },
+  "statedOperator": null,
+  "businessModelSourceIds": [
+    "website"
+  ],
+  "websiteDomains": [
+    "diwalucky.com",
+    "diwaluckyweb.net"
+  ],
+  "availabilitySourceIds": [
+    "website"
+  ]
+}

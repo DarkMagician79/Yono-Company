@@ -1,0 +1,49 @@
+{
+  "slug": "neta-vip",
+  "name": "Neta VIP",
+  "aliases": [],
+  "categories": [],
+  "candidateCategories": [],
+  "summary": null,
+  "publisher": null,
+  "packageName": null,
+  "operatingSystems": [],
+  "version": null,
+  "releaseDate": null,
+  "availability": "unknown",
+  "businessModel": "unknown",
+  "networkRelationship": "commercial",
+  "iconAsset": "neta-vip",
+  "iconApproved": false,
+  "screenshots": [],
+  "features": [],
+  "permissions": [],
+  "versionHistory": [],
+  "risks": [],
+  "faq": [],
+  "relatedAppIds": [],
+  "sources": [],
+  "sourceConflicts": [],
+  "lastVerified": null,
+  "dateModified": null,
+  "reviewedBy": null,
+  "status": "draft",
+  "editorNotes": [
+    "Scaffolded from icons/Neta Vip.webp. Name is a filename-derived candidate; confirm the exact name from an official source."
+  ],
+  "research": {
+    "level": "none",
+    "date": "2026-11-29",
+    "notes": "No own website or directory listing found in the 2026-11-29 research rounds. Brand-domain check: netavip.com redirects to a domain-for-sale page; not the app."
+  },
+  "referral": {
+    "url": "https://neta8.vip/?code=DR0X7RMEFPY&t=1795060140",
+    "suppliedName": "Neta VIP",
+    "destinationBrand": "Neta.VIP",
+    "check": "match",
+    "checkedOn": "2026-11-29",
+    "conflict": null,
+    "note": null,
+    "enabled": true
+  }
+}

@@ -1,0 +1,84 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import { formatDate, getVisiblePosts, pinnedFirst, postPath } from '../../lib/applications';
+import { breadcrumbList, ids, itemList, webPage } from '../../lib/schema';
+import { featuredImage } from '../../lib/featured';
+import { Picture } from 'astro:assets';
+
+const path = '/blogs/';
+const posts = pinnedFirst(await getVisiblePosts());
+const seo = {
+  title: 'Yono Games Blog – Guides & Updates',
+  description:
+    'Original explainers on Yono-named gaming apps: how to identify an app, Android package names, permissions, APK risks, and how this directory verifies facts.',
+  path,
+  ogImage: '/images/og/blogs.jpg',
+  ogImageAlt: 'Yono Games guides on YonoCompany',
+};
+const crumbs = [
+  { name: 'Home', path: '/' },
+  { name: 'Blogs', path },
+];
+const schema = [
+  webPage({ path, name: 'Yono Games Blog', description: seo.description, type: 'Blog', breadcrumb: true, ...(posts.length ? { mainEntityId: ids.itemList(path) } : {}) }),
+  ...(posts.length ? [itemList(path, posts.map((p) => ({ name: p.data.title, path: postPath(p.id) })))] : []),
+  breadcrumbList(path, crumbs),
+];
+---
+<BaseLayout seo={seo} schema={schema}>
+  <div class="ledger border-b border-rule">
+    <div class="wrap py-10">
+      <Breadcrumbs items={crumbs} />
+      <h1 class="mt-5 mb-0">Yono Games guides and explainers</h1>
+      <p class="mt-4 mb-0 max-w-[35em] text-[1.08rem] text-muted">
+        Practical, sourced explanations to help you understand what an app is before you install it, written for readers,
+        not for download funnels.
+      </p>
+    </div>
+  </div>
+  <div class="wrap py-10">
+    {
+      posts.length > 0 ? (
+        <ul class="grid list-none gap-4 p-0 md:grid-cols-2">
+          {posts.map((p) => (
+            <li class="card post-card lift flex flex-col">
+              {(() => {
+                const f = featuredImage(p.id);
+                return f ? (
+                  <a href={postPath(p.id)} class="post-thumb" tabindex="-1" aria-hidden="true">
+                    <Picture src={f.src} alt="" formats={['avif', 'webp']} fallbackFormat="jpeg" widths={[400, 640, 800]} sizes="(min-width: 768px) 36rem, calc(100vw - 2rem)" quality={72} />
+                  </a>
+                ) : null;
+              })()}
+              <div class="flex flex-1 flex-col p-5 md:p-6">
+              <h2 class="m-0 text-[1.2rem] md:text-[1.25rem]">
+                <a href={postPath(p.id)}>{p.data.title}</a>
+              </h2>
+              <p class="mt-2 text-muted">{p.data.description}</p>
+              <p class="mt-auto mb-0 text-[0.85rem] text-muted">
+                <time datetime={p.data.modified}>Updated {formatDate(p.data.modified)}</time>
+                {p.data.status !== 'published' && <span class="font-semibold text-warn-ink"> · In review</span>}
+              </p>
+              </div>
+            </li>
+          ))}
+        </ul>
+      ) : (
+        <div class="card max-w-2xl p-8">
+          <h2 class="mt-0">First guides are in editorial review</h2>
+          <p class="mb-0">
+            Articles are published only after an editor has checked every source. Until then, our{' '}
+            <a href="/editorial-policy/">editorial policy</a> explains how information on this site is verified.
+          </p>
+        </div>
+      )
+    }
+  </div>
+</BaseLayout>
+
+<style>
+  .post-card { overflow: hidden; }
+  .post-thumb { display: block; }
+  .post-thumb :global(img) { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; background: var(--color-band); }
+</style>

@@ -1,0 +1,64 @@
+{
+  "slug": "spin-777",
+  "name": "Spin 777",
+  "aliases": [],
+  "categories": [],
+  "candidateCategories": [
+    "spin",
+    "777"
+  ],
+  "summary": null,
+  "publisher": null,
+  "packageName": null,
+  "operatingSystems": [],
+  "version": null,
+  "releaseDate": null,
+  "availability": "unknown",
+  "businessModel": "unknown",
+  "networkRelationship": "commercial",
+  "iconAsset": "spin-777",
+  "iconApproved": false,
+  "screenshots": [],
+  "features": [],
+  "permissions": [],
+  "versionHistory": [],
+  "risks": [],
+  "faq": [],
+  "relatedAppIds": [],
+  "sources": [
+    {
+      "id": "prosafebet",
+      "url": "https://prosafebet.com/casinos/detail?sign=SPIN777",
+      "title": "SPIN777 – Pro Safe Bet listing",
+      "publisher": "Pro Safe Bet (gambling affiliate directory)",
+      "sourceType": "directory",
+      "accessed": "2026-11-29",
+      "supports": "Lists SPIN777 with slots, card and dice games and names spin777-1.com as its website."
+    }
+  ],
+  "sourceConflicts": [],
+  "lastVerified": null,
+  "dateModified": null,
+  "reviewedBy": null,
+  "status": "draft",
+  "editorNotes": [
+    "Scaffolded from icons/Spin 777.webp. Name is a filename-derived candidate; confirm the exact name from an official source.",
+    "Directory-only evidence (2026-11-29): spin777-1.com failed with a TLS error when fetched on 2026-11-29; recheck. Not publishable on directory evidence alone.",
+    "Directory-only evidence (2026-11-29): spin777-1.com failed with a TLS error when fetched on 2026-11-29; recheck. Brand-domain check: spin777.com did not resolve (DNS). Not publishable on directory evidence alone."
+  ],
+  "research": {
+    "level": "directory",
+    "date": "2026-11-29",
+    "notes": "spin777-1.com failed with a TLS error when fetched on 2026-11-29; recheck. Brand-domain check: spin777.com did not resolve (DNS)."
+  },
+  "referral": {
+    "url": "https://spin777ii.com/?code=33ENS637N76&t=1795059351",
+    "suppliedName": "Spin 777",
+    "destinationBrand": "Spin 777",
+    "check": "match",
+    "checkedOn": "2026-11-29",
+    "conflict": null,
+    "note": null,
+    "enabled": true
+  }
+}

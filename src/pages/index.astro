@@ -1,0 +1,429 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import AppCard from '../components/AppCard.astro';
+import AppIcon from '../components/AppIcon.astro';
+import CategoryIcon from '../components/CategoryIcon.astro';
+import FAQ from '../components/FAQ.astro';
+import Icon from '../components/Icon.astro';
+import {
+  appIcon,
+  appPath,
+  categoryPath,
+  formatDate,
+  getAppStatusCounts,
+  getCategoryRoutes,
+  getVisibleApps,
+  getVisiblePosts,
+  pinnedFirst,
+  postPath,
+  referralFirst,
+} from '../lib/applications';
+import { CATEGORIES } from '../lib/categories';
+import { webPage } from '../lib/schema';
+import { featuredImage } from '../lib/featured';
+import { Picture } from 'astro:assets';
+
+const apps = await getVisibleApps();
+const counts = await getAppStatusCounts();
+const categoryRoutes = await getCategoryRoutes();
+const posts = pinnedFirst(await getVisiblePosts()).slice(0, 3);
+const recent = apps
+  .filter((a) => a.status === 'published' && a.lastVerified)
+  .sort((a, b) => b.lastVerified!.localeCompare(a.lastVerified!))
+  .slice(0, 5);
+const preview = referralFirst(apps).slice(0, 8);
+const pendingNames = counts.draft + counts.review;
+const allPosts = await getVisiblePosts();
+/* Decorative icon strip: published apps with an approved icon (shown twice for a seamless loop). */
+const strip = apps.filter((a) => a.status === 'published' && appIcon(a)).slice(0, 18);
+
+const seo = {
+  title: 'Yono Company – Yono Games Information & App Directory',
+  description:
+    "Explore YonoCompany's directory of Yono Games applications: sourced app profiles, game categories, explainers, disclosed referral links and corrections.",
+  path: '/',
+  ogImage: '/images/og/home.jpg',
+  ogImageAlt: 'YonoCompany gaming application directory',
+};
+
+const faq = [
+  {
+    question: 'What is YonoCompany?',
+    answer:
+      'YonoCompany is an information website. It keeps a directory of gaming applications that use the Yono name and similar names, and publishes what can be confirmed about each one from cited sources.',
+  },
+  {
+    question: 'Is YonoCompany connected to YONO SBI or the State Bank of India?',
+    answer:
+      'No. YONO is the name of a State Bank of India digital banking product. YonoCompany has no connection with SBI or any bank, and the gaming apps listed here should not be assumed to have one either.',
+  },
+  {
+    question: 'Can I download apps or play games on this website?',
+    answer:
+      'No. YonoCompany does not host APK files, accounts, deposits or games. Some profiles include a clearly labelled referral link to the app’s promotional website, for which YonoCompany may earn a commission.',
+  },
+  {
+    question: 'How do you decide what to publish about an app?',
+    answer:
+      'A profile is published after an editor has checked it against the app’s own website and any other sources, and dated that check. Claims made by an app’s website are labelled as claims, and anything that cannot be confirmed is shown as “Not verified” or “Not stated on its website”.',
+  },
+  {
+    question: 'How do I report a mistake?',
+    answer:
+      'Use the contact page and choose “Correction”. Include the app name and, if possible, a link to a source that shows the correct information.',
+  },
+];
+
+const schema = [webPage({ path: '/', name: seo.title, description: seo.description })];
+---
+<BaseLayout seo={seo} schema={schema}>
+  <section class="ledger hero-home reveal-hero">
+    <div class="wrap grid gap-9 pt-10 pb-8 md:pt-16 md:pb-10 lg:grid-cols-[1.3fr_1fr] lg:items-center lg:gap-14">
+      <div>
+        <h1 class="home-h1 m-0"><span class="home-h1-brand">YonoCompany</span><span class="visually-hidden"> — </span><span class="home-h1-sub">Yono Games Information &amp; Application Directory</span></h1>
+        <p class="mt-5 max-w-[32em] text-[1.02rem] text-muted md:text-[1.12rem]">
+          Dozens of gaming apps carry names like Yono Rummy, Yono 777 or Yono Arcade. YonoCompany records what can be
+          confirmed about each one — who publishes it, what it contains and whether real money is involved — and cites
+          the source for every fact.
+        </p>
+        <form action="/search/" method="get" role="search" class="hero-search mt-6 flex max-w-xl gap-2 md:mt-7">
+          <label for="home-q" class="visually-hidden">Search apps and guides</label>
+          <input id="home-q" name="q" type="search" class="field" placeholder="App name, e.g. Yono Rummy" autocomplete="off" />
+          <button class="btn" type="submit"><Icon name="search" size={18} /><span>Search</span></button>
+        </form>
+        <p class="mt-4 text-[0.95rem]">
+          <a href="/yono-games/">Browse the Yono Games directory</a> ·
+          <a href="#yono-sbi">Is this related to YONO SBI?</a>
+        </p>
+      </div>
+
+      <aside class="hero-stats" aria-labelledby="glance">
+        <h2 id="glance" class="m-0 text-[0.95rem] md:text-[1.05rem]">The directory at a glance</h2>
+        <dl class="stat-grid">
+          <div class="stat">
+            <dt>Published profiles</dt>
+            <dd>{counts.published}</dd>
+          </div>
+          <div class="stat">
+            <dt>Game types covered</dt>
+            <dd>{categoryRoutes.length}</dd>
+          </div>
+          <div class="stat">
+            <dt>Guides</dt>
+            <dd>{allPosts.length}</dd>
+          </div>
+          <div class="stat">
+            <dt>Names being researched</dt>
+            <dd>{pendingNames}</dd>
+          </div>
+        </dl>
+        <p class="mt-3 mb-0 text-[0.85rem] text-muted md:text-[0.9rem]">
+          Counts come straight from the directory records. A name is listed publicly only after its facts have been checked;
+          see the <a href="/editorial-policy/">editorial policy</a>.
+        </p>
+      </aside>
+    </div>
+    {
+      strip.length > 5 && (
+        <div class="strip-wrap">
+          {/* CSS-only pause control (works without JavaScript); WCAG 2.2.2. */}
+          <input type="checkbox" id="strip-pause" class="strip-toggle visually-hidden" />
+          <label for="strip-pause" class="strip-btn">
+            <span class="strip-pause-label">Pause icon animation</span>
+            <span class="strip-play-label">Play icon animation</span>
+          </label>
+          <div class="icon-strip" aria-hidden="true">
+            <div class="icon-track">
+              {[...strip, ...strip].map((a) => (
+                <AppIcon app={a} size={56} />
+              ))}
+            </div>
+          </div>
+        </div>
+      )
+    }
+  </section>
+
+  <section class="surface-tint border-y border-rule" aria-labelledby="directory">
+    <div class="wrap section-pad">
+      <div class="flex flex-wrap items-end justify-between gap-4">
+        <div>
+          <h2 id="directory" class="h-accent m-0">Yono Games applications</h2>
+          <p class="mt-4 mb-0 max-w-[40em] text-[0.92rem] text-muted">
+            {counts.published} published profiles · not a complete list. “Visit website” buttons are labelled referral links to
+            real-money gaming sites (18+, financial risk); apps with one are listed first.
+          </p>
+        </div>
+        <a href="/yono-games/" class="btn btn-quiet">Open the full directory <Icon name="arrow" size={18} /></a>
+      </div>
+      {
+        preview.length > 0 ? (
+          <ul class="card-grid mt-8">
+            {preview.map((app) => (
+              <AppCard app={app} />
+            ))}
+          </ul>
+        ) : (
+          <div class="mt-8 max-w-2xl">
+            <p>
+              No application profiles have passed verification yet. Each profile goes live only once its name, publisher
+              and key details are confirmed against cited sources — so this space stays empty rather than filled with guesses.
+            </p>
+            <p class="mb-0">
+              Know an official source for a Yono-named app? <a href="/contact/">Send it to the editors</a>.
+            </p>
+          </div>
+        )
+      }
+    </div>
+  </section>
+
+  <section class="wrap section-pad" aria-labelledby="what">
+    <h2 id="what" class="h-accent mt-0">What this site does — and does not do</h2>
+    <div class="m2-grid m2-grid-3 mt-6">
+      <div class="card m2-card">
+        <h3 class="card-label">We do</h3>
+        <ul class="mt-3 mb-0 space-y-2 pl-5">
+          <li>Record what each app’s own website states, and when we read it</li>
+          <li>Explain game types in plain language</li>
+          <li>Show where each fact comes from, and when it was checked</li>
+        </ul>
+      </div>
+      <div class="card m2-card">
+        <h3 class="card-label">We don’t</h3>
+        <ul class="mt-3 mb-0 space-y-2 pl-5">
+          <li>Host downloads or APK files</li>
+          <li>Take deposits, sign-ups or payments</li>
+          <li>Publish ratings, reviews or win claims we cannot verify</li>
+          <li>Hide commercial links — referral links are always labelled</li>
+        </ul>
+      </div>
+      <div class="card m2-card" id="yono-sbi">
+        <h3 class="card-label">Not a bank</h3>
+        <p class="mt-3 mb-0">
+          YONO is also the name of a State Bank of India banking product. YonoCompany is unrelated to SBI, and gaming apps
+          using the word “Yono” should not be assumed to be connected to the bank.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap section-pad" aria-labelledby="categories">
+    <h2 id="categories" class="h-accent mt-0">Categories explained</h2>
+    <p class="max-w-[35em] text-muted">
+      App names often hint at a game type — but a name is not evidence. These definitions explain what each type usually
+      means; apps are placed in a category only when their content is confirmed.
+    </p>
+    <ul class="m2-grid m2-grid-4 mt-6 list-none p-0">
+      {
+        CATEGORIES.filter((c) => categoryRoutes.some((r) => r.category.slug === c.slug)).map((c) => {
+          const route = categoryRoutes.find((r) => r.category.slug === c.slug);
+          return (
+            <li class="card m2-card lift flex flex-col gap-2">
+              <div class="cat-head">
+                <span class="cat-icon"><CategoryIcon slug={c.slug} /></span>
+                <h3 class="m-0">{route ? <a href={categoryPath(c)}>{c.name}</a> : c.name}</h3>
+              </div>
+              <p class="m-0 text-[0.93rem] text-muted">{c.definition}</p>
+              {!route && <p class="m-0 mt-auto text-[0.82rem] text-muted">No verified profiles yet</p>}
+            </li>
+          );
+        })
+      }
+    </ul>
+  </section>
+
+  <section class="surface-tint border-y border-rule" aria-labelledby="method">
+    <div class="wrap grid gap-10 section-pad lg:grid-cols-2">
+      <div>
+        <h2 id="method" class="h-accent mt-0">How a profile gets checked</h2>
+        <ol class="mt-5 space-y-3 pl-5">
+          <li><strong>Find the app’s own website.</strong> The address its promotion points to; same-name store listings are not borrowed, because many belong to different apps.</li>
+          <li><strong>Record what it states.</strong> Games, payments, operator and licence claims, each labelled as the website’s claim.</li>
+          <li><strong>Mark the gaps.</strong> Anything no source confirms is shown as “Not verified” or “Not stated on its website”.</li>
+          <li><strong>Review and date it.</strong> An editor checks the profile against its sources and records the date.</li>
+        </ol>
+        <p class="mt-5"><a href="/editorial-policy/">Read the full editorial policy</a></p>
+      </div>
+      <div>
+        <h2 class="h-accent mt-0">Recently checked</h2>
+        {
+          recent.length > 0 ? (
+            <ul class="mt-5 list-none space-y-2 p-0">
+              {recent.map((a) => (
+                <li class="flex justify-between gap-4 border-b border-rule pb-2">
+                  <a href={appPath(a)}>{a.name}</a>
+                  <span class="text-[0.9rem] text-muted">{formatDate(a.lastVerified)}</span>
+                </li>
+              ))}
+            </ul>
+          ) : (
+            <p class="mt-5 text-muted">No profiles have been verified yet. Verified profiles will be listed here with their review dates.</p>
+          )
+        }
+      </div>
+    </div>
+  </section>
+
+  {
+    posts.length > 0 && (
+      <section class="wrap section-pad" aria-labelledby="guides">
+        <div class="flex flex-wrap items-end justify-between gap-4">
+          <div>
+            <h2 id="guides" class="h-accent m-0">Guides</h2>
+          </div>
+          <a href="/blogs/" class="btn btn-quiet">All guides <Icon name="arrow" size={18} /></a>
+        </div>
+        <ul class="m2-grid m2-grid-3 mt-6 list-none p-0">
+          {posts.map((p) => (
+            <li class="card m2-card guide-card lift">
+              {(() => {
+                const f = featuredImage(p.id);
+                return f ? (
+                  <a href={postPath(p.id)} class="guide-thumb" tabindex="-1" aria-hidden="true">
+                    <Picture src={f.src} alt="" formats={['avif', 'webp']} fallbackFormat="jpeg" widths={[320, 480, 640]} sizes="(min-width: 768px) 24rem, 46vw" quality={72} />
+                  </a>
+                ) : null;
+              })()}
+              <h3 class="m-0"><a href={postPath(p.id)}>{p.data.title}</a></h3>
+              <p class="mt-2 mb-0 text-[0.95rem] text-muted">{p.data.description}</p>
+            </li>
+          ))}
+        </ul>
+      </section>
+    )
+  }
+
+  <div class="wrap section-pad">
+    <FAQ items={faq} heading="Common questions" />
+  </div>
+</BaseLayout>
+
+<style>
+  .section-pad { padding-block: var(--space-section); }
+
+  /* Two columns from the smallest phone; an odd last card spans the row so nothing is orphaned. */
+  .m2-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.75rem; }
+  .m2-grid > :last-child:nth-child(odd) { grid-column: 1 / -1; }
+  .m2-card { padding: 0.9rem; min-width: 0; overflow-wrap: anywhere; }
+  .m2-card :global(h3) { font-size: 1rem; line-height: 1.25; }
+  .m2-card :global(p), .m2-card :global(li) { font-size: 0.86rem; }
+  .m2-card :global(ul) { padding-left: 1rem; }
+  @media (min-width: 640px) {
+    .m2-grid { gap: 1rem; }
+    .m2-card { padding: 1.25rem; }
+    .m2-card :global(h3) { font-size: 1.1rem; }
+    .m2-card :global(p), .m2-card :global(li) { font-size: 0.93rem; }
+    .m2-card :global(ul) { padding-left: 1.25rem; }
+  }
+  @media (min-width: 768px) {
+    .m2-grid-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .m2-grid-3 > :last-child:nth-child(odd) { grid-column: auto; }
+    .m2-card { padding: 1.5rem; }
+    .m2-card :global(p), .m2-card :global(li) { font-size: 0.95rem; }
+  }
+  @media (min-width: 1024px) {
+    .m2-grid-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    .m2-grid-4 > :last-child:nth-child(odd) { grid-column: auto; }
+  }
+  .home-h1 { display: flex; flex-direction: column; gap: 0.6rem; }
+  .home-h1-brand {
+    font-size: 0.85rem;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    line-height: 1.2;
+  }
+  .home-h1-sub {
+    max-width: 18ch;
+    font-size: clamp(2rem, 1.35rem + 3vw, 3.6rem);
+    font-weight: 780;
+    line-height: 1.05;
+    letter-spacing: -0.03em;
+    color: var(--color-white);
+  }
+  .home-h1-brand { color: var(--color-gold-2); }
+  .hero-search .field { min-width: 0; }
+
+  /* Directory counts: a plain divided list on the dark band (no nested cards). */
+  .hero-stats { padding-top: 1.1rem; border-top: 1px solid var(--glass-line); }
+  @media (min-width: 1024px) {
+    .hero-stats { padding: 0 0 0 2.5rem; border-top: 0; border-inline-start: 1px solid var(--glass-line); }
+  }
+  .stat-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0 0.75rem; margin: 0.75rem 0 0; }
+  @media (min-width: 1024px) {
+    .stat-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.1rem 1.5rem; margin-top: 1.1rem; }
+  }
+  .stat { display: flex; flex-direction: column-reverse; justify-content: flex-end; gap: 0.2rem; min-width: 0; }
+  .stat dt { font-size: 0.78rem; line-height: 1.3; color: var(--color-on-dark-muted); }
+  .stat dd {
+    margin: 0;
+    font-family: var(--font-display);
+    font-size: clamp(1.45rem, 1.1rem + 1.4vw, 2.3rem);
+    font-weight: 800;
+    line-height: 1;
+    color: var(--color-white);
+    font-variant-numeric: tabular-nums;
+  }
+  .stat:first-child dd { color: var(--color-gold-2); }
+
+  /* Decorative icon strip: the hero's single moving element, with a pause control. */
+  .strip-wrap { position: relative; display: flex; flex-direction: column; }
+  .strip-btn {
+    display: none;
+    align-self: flex-end;
+    align-items: center;
+    min-height: 44px;
+    margin: 0 var(--gutter) 0.25rem;
+    padding: 0 0.9rem;
+    border: 1px solid var(--glass-line);
+    border-radius: 999px;
+    color: var(--color-on-dark);
+    font-size: 0.8rem;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .strip-btn:hover { border-color: var(--color-mint); color: var(--color-white); }
+  .strip-toggle:focus-visible + .strip-btn { outline: 3px solid var(--color-gold-2); outline-offset: 2px; }
+  .strip-play-label,
+  .strip-toggle:checked + .strip-btn .strip-pause-label { display: none; }
+  .strip-toggle:checked + .strip-btn .strip-play-label { display: inline; }
+  @media (prefers-reduced-motion: no-preference) {
+    .strip-btn { display: inline-flex; }
+    .strip-toggle:checked ~ .icon-strip .icon-track { animation-play-state: paused; }
+  }
+
+  .icon-strip {
+    overflow: hidden;
+    padding: 0.2rem 0 1.4rem;
+    mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
+  }
+  .icon-track { display: flex; gap: 0.9rem; width: max-content; padding-inline: 0.45rem; }
+  .icon-track :global(.app-icon) { width: 44px !important; height: 44px !important; }
+  @media (min-width: 768px) {
+    .icon-track { gap: 1.2rem; padding-inline: 0.6rem; }
+    .icon-track :global(.app-icon) { width: 56px !important; height: 56px !important; }
+  }
+
+  .card-label { margin: 0; font-size: 1rem; color: var(--color-primary); }
+  .guide-card { overflow: hidden; }
+  .guide-thumb { display: block; margin: -0.9rem -0.9rem 0.8rem; }
+  @media (min-width: 640px) { .guide-thumb { margin: -1.25rem -1.25rem 1rem; } }
+  @media (min-width: 768px) { .guide-thumb { margin: -1.5rem -1.5rem 1.1rem; } }
+  .guide-thumb :global(img) { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; background: var(--color-band); }
+  .cat-head { display: flex; align-items: center; gap: 0.6rem; }
+  .cat-icon { flex: none; display: inline-flex; color: var(--color-primary); }
+  .cat-head :global(h3) { min-width: 0; }
+  .home-h1-sub::after {
+    content: '';
+    display: block;
+    width: 3.2rem;
+    height: 4px;
+    margin-top: 0.7rem;
+    border-radius: 2px;
+    background: var(--color-gold);
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    .home-h1-sub::after { animation: rule-in 700ms var(--ease-out, ease-out) 150ms both; transform-origin: left; }
+    @keyframes rule-in { from { transform: scaleX(0); } }
+  }
+</style>

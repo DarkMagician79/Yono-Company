@@ -1,0 +1,63 @@
+---
+/**
+ * Owner-supplied referral link, clearly labelled as commercial.
+ * - Rendered only for checked, conflict-free links (activeReferral).
+ * - rel="sponsored nofollow noopener noreferrer"; opens in a new tab; URL parameters preserved exactly.
+ * - Labelled "Visit website" — never "Download": referral landing pages are not verified download sources.
+ */
+import { activeReferral, type App } from '../lib/applications';
+import Icon from './Icon.astro';
+
+interface Props {
+  app: App;
+  variant?: 'card' | 'header';
+}
+const { app, variant = 'card' } = Astro.props;
+const ref = activeReferral(app);
+const host = ref ? new URL(ref.url).hostname.replace(/^www\./, '') : '';
+const mismatch = !!host && app.websiteDomains.length > 0 && !app.websiteDomains.map((d) => d.replace(/^www\./, '')).includes(host);
+---
+{
+  ref && (
+    <div class:list={['ref', `ref-${variant}`]}>
+      <a
+        class="btn btn-quiet btn-ref"
+        href={ref.url}
+        rel="sponsored nofollow noopener noreferrer"
+        target="_blank"
+        data-referral
+        aria-label={`Visit website: ${app.name} (referral link, opens in a new tab)`}
+      >
+        Visit website <Icon name="external" size={16} />
+      </a>
+      {variant === 'card' ? (
+        <p class="ref-note">Referral link · we may earn a commission</p>
+      ) : (
+        <div class="ref-detail">
+          <p class="ref-note">
+            <strong>Referral link</strong> to <span class="ref-host">{host}</span>. YonoCompany may earn a commission.
+            {mismatch && <> This is a different address from the website we examined ({app.websiteDomains.join(', ')}).</>}
+          </p>
+          <p class="ref-risk">
+            Real-money gaming carries financial risk. 18+ only, where permitted by law. Not an official or verified download source.
+            {app.risks.length > 0 && <> <a href="#risks">What to check first</a></>}
+          </p>
+        </div>
+      )}
+    </div>
+  )
+}
+
+<style>
+  .ref { display: flex; flex-direction: column; gap: 0.35rem; }
+  .btn-ref { min-height: 44px; width: 100%; box-sizing: border-box; }
+  .ref-note { margin: 0; font-size: 0.78rem; line-height: 1.4; color: var(--color-muted); }
+  .ref-header { max-width: 34rem; }
+  .ref-header .ref-note { font-size: 0.9rem; }
+  .ref-host { font-weight: 700; }
+  .ref-detail { display: grid; gap: 0.35rem; }
+  .ref-risk { margin: 0; font-size: 0.9rem; line-height: 1.45; font-weight: 600; color: var(--color-gold-2); }
+  @media (min-width: 640px) {
+    .ref-header .btn-ref { width: auto; min-width: 14rem; align-self: flex-start; }
+  }
+</style>

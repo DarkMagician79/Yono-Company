@@ -1,0 +1,136 @@
+{
+  "slug": "jaiho-spin",
+  "name": "Jaiho Spin",
+  "aliases": [],
+  "categories": [
+    "multi-game",
+    "rummy"
+  ],
+  "candidateCategories": [
+    "spin"
+  ],
+  "summary": "Jaiho Spin is an Android rummy and card-game app at jaihospin.com, where the page advertises “Play Points Rummy & win Real Money”. Its branding is tangled with Rummy Zip: the page title says Rummy Zip, and the referral link supplied for Jaiho Spin leads to a Rummy Zip page.",
+  "publisher": null,
+  "packageName": null,
+  "operatingSystems": [
+    "Android"
+  ],
+  "version": null,
+  "releaseDate": null,
+  "availability": "available",
+  "businessModel": "real-money",
+  "networkRelationship": "commercial",
+  "iconAsset": "jaiho-spin",
+  "iconApproved": true,
+  "screenshots": [],
+  "features": [
+    {
+      "text": "Game types listed on its website: Rummy, Ludo, Poker, Crash, Andar Bahar, Wingo Lottery, 7 Up Down, Dragon & Tiger, Jhandi Munda, Roulette, Baccarat and Teen Patti.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "Offered as an Android APK download from the website; no iOS app or app-store listing is described.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "Money features on the website: “Play Points Rummy & win Real Money” and “Instant Withdrawals of Winnings in 24X7”.",
+      "sourceIds": [
+        "website"
+      ]
+    }
+  ],
+  "permissions": [],
+  "versionHistory": [],
+  "risks": [
+    {
+      "text": "Jaiho Spin’s website describes cash deposits or withdrawals. Real-money gaming carries a risk of losing money and may be restricted or prohibited where you live.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "The website names “Yono Tech Co.Ltd. Inc.” and shows no gaming licence, regulator or postal address.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "Much of the page repeats template text found on many other app websites, including passages about a different product (the fantasy-cricket app Gamezy).",
+      "sourceIds": [
+        "website"
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Are Jaiho Spin and Rummy Zip the same app?",
+      "answer": "Unresolved. jaihospin.com carries a Rummy Zip page title, but rummyzip.com is a different, slots-focused site. We record both and flag the conflict."
+    }
+  ],
+  "relatedAppIds": [
+    "rummy-zip",
+    "jaiho-win",
+    "spin-gold"
+  ],
+  "sources": [
+    {
+      "id": "website",
+      "url": "https://jaihospin.com/",
+      "title": "Rummy Zip | Trusted Online Gaming site (jaihospin.com)",
+      "publisher": "Self-described app website (operator not independently verified)",
+      "sourceType": "app-website",
+      "accessed": "2026-11-29",
+      "supports": "Logo and headings say Jaiho Spin but the page title says Rummy Zip; “Play Points Rummy & win Real Money”; names “Yono Tech Co.Ltd. Inc.”; contact support@jaihospin.com."
+    }
+  ],
+  "sourceConflicts": [
+    {
+      "field": "Branding",
+      "note": "jaihospin.com shows the Jaiho Spin logo but its page title reads “Rummy Zip”, and the referral link supplied for Jaiho Spin leads to a Rummy Zip page. The relationship between Jaiho Spin and Rummy Zip is unresolved."
+    }
+  ],
+  "lastVerified": "2026-11-29",
+  "dateModified": "2026-11-29",
+  "reviewedBy": "YonoCompany Editorial Team",
+  "status": "published",
+  "editorNotes": [
+    "Scaffolded from icons/Jaiho Spin.webp. Name is a filename-derived candidate; confirm the exact name from an official source.",
+    "Researched 2026-11-29 (round 2) from the app's own website. Before publishing: re-open each source, confirm identity, set reviewedBy/lastVerified, confirm icon rights.",
+    "Researched 2026-11-29 (round 2) from the app's own website. Verified by the site owner on 2026-11-29 from the staging copy and published as reviewed by YonoCompany Editorial Team."
+  ],
+  "research": {
+    "level": "website",
+    "date": "2026-11-29",
+    "notes": "The website uses the shared “Launched in 2017 … Tech Co.Ltd. Inc.” template found on many apps in this directory."
+  },
+  "referral": {
+    "url": "https://rummyzip9.com/?code=416UJGRDPU9&t=1795062960",
+    "suppliedName": "Jaiho Spin",
+    "destinationBrand": "Rummy Zip",
+    "check": "owner-verified",
+    "checkedOn": "2026-11-29",
+    "conflict": null,
+    "note": "Owner-verified 2026-11-29. Our check (2026-11-29): mismatch, page branded “Rummy Zip”. Previously flagged: Jaiho Spin / Rummy Zip share one URL. Domain and page are branded Rummy Zip, not Jaiho Spin. Same referral code as the Rummy Zip entry.",
+    "enabled": true
+  },
+  "statedOperator": {
+    "name": "Yono Tech Co.Ltd. Inc. (as named on the website)",
+    "contact": "support@jaihospin.com",
+    "sourceIds": [
+      "website"
+    ]
+  },
+  "businessModelSourceIds": [
+    "website"
+  ],
+  "websiteDomains": [
+    "jaihospin.com"
+  ],
+  "availabilitySourceIds": [
+    "website"
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "slug": "diwawin",
+  "name": "DiwaWin",
+  "aliases": [],
+  "categories": [],
+  "candidateCategories": [],
+  "summary": null,
+  "publisher": null,
+  "packageName": null,
+  "operatingSystems": [],
+  "version": null,
+  "releaseDate": null,
+  "availability": "unknown",
+  "businessModel": "unknown",
+  "networkRelationship": "unknown",
+  "iconAsset": "diwawin",
+  "iconApproved": false,
+  "screenshots": [],
+  "features": [],
+  "permissions": [],
+  "versionHistory": [],
+  "risks": [],
+  "faq": [],
+  "relatedAppIds": [],
+  "sources": [
+    {
+      "id": "diwagaming",
+      "url": "https://diwagaming.com/",
+      "title": "Diwa Game – All Diwa Games APK (diwagaming.com)",
+      "publisher": "DiwaGaming.com (third-party APK information site; states it is not affiliated with any Diwa operator)",
+      "sourceType": "directory",
+      "accessed": "2026-11-29",
+      "supports": "Lists \"Diwa Win\" among Diwa-branded games, alongside colour-prediction, crash, Teen Patti and rummy games with deposit and withdrawal features."
+    }
+  ],
+  "sourceConflicts": [],
+  "lastVerified": null,
+  "dateModified": null,
+  "reviewedBy": null,
+  "status": "draft",
+  "editorNotes": [
+    "Scaffolded from icons/Diwawin.jpg. Name is a filename-derived candidate; confirm the exact name from an official source.",
+    "Directory-only evidence (2026-11-29): Listed by a third-party Diwa APK site only. Not publishable on directory evidence alone.",
+    "Round 2 (2026-11-29): diwawin.com → www-diwa.win → diwawin.game: 18+ notice only; no games or operator named. Kept in draft — not enough substance to publish."
+  ],
+  "research": {
+    "level": "website",
+    "date": "2026-11-29",
+    "notes": "Live site found but too thin for a useful profile: diwawin.com → www-diwa.win → diwawin.game: 18+ notice only; no games or operator named."
+  }
+}

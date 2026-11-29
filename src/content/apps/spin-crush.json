@@ -1,0 +1,141 @@
+{
+  "slug": "spin-crush",
+  "name": "Spin Crush",
+  "aliases": [
+    "SpinCrush"
+  ],
+  "categories": [
+    "multi-game",
+    "rummy",
+    "slots",
+    "spin"
+  ],
+  "candidateCategories": [
+    "spin"
+  ],
+  "summary": "Spin Crush is an Android real-money app at spincrush.com, which describes itself plainly as a “Real Money Online Gaming Platform in India” with a ₹50 minimum deposit, ₹100 minimum withdrawal and crypto payments. It names “Yono Tech Co. Ltd. Inc.” as operator and, unusually, points to gambling-addiction helplines.",
+  "publisher": null,
+  "packageName": null,
+  "operatingSystems": [
+    "Android"
+  ],
+  "version": null,
+  "releaseDate": null,
+  "availability": "available",
+  "businessModel": "real-money",
+  "networkRelationship": "commercial",
+  "iconAsset": "spin-crush",
+  "iconApproved": true,
+  "screenshots": [],
+  "features": [
+    {
+      "text": "Game types on its website: Rummy, Poker, Crash, Ludo, Andar Bahar, Wingo, 7 Up Down, Dragon & Tiger, Jhandi Munda, Roulette, slots and scratch cards.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "Offers an “Official APK” from its own /download/ page.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "States a ₹50 minimum deposit and ₹100 minimum withdrawal, and mentions crypto payments.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "Footer says “18+ Only” and points players to local gambling-addiction helplines.",
+      "sourceIds": [
+        "website"
+      ]
+    }
+  ],
+  "permissions": [],
+  "versionHistory": [],
+  "risks": [
+    {
+      "text": "Spin Crush calls itself a “Real Money Online Gaming Platform”. Real-money gaming carries a risk of losing money and may be restricted or prohibited where you live.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "It names “Yono Tech Co. Ltd. Inc.” as operator but shows no licence or address; we could not verify the company.",
+      "sourceIds": [
+        "website"
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "What are Spin Crush’s deposit and withdrawal limits?",
+      "answer": "Its website states deposits from ₹50 and withdrawals from ₹100. We could not test them."
+    }
+  ],
+  "relatedAppIds": [
+    "spin-gold",
+    "spin-lucky",
+    "spin-winner"
+  ],
+  "sources": [
+    {
+      "id": "website",
+      "url": "https://spincrush.com/",
+      "title": "Spin Crush – Real Money Online Gaming Platform in India",
+      "publisher": "Self-described app website (operator not independently verified)",
+      "sourceType": "app-website",
+      "accessed": "2026-11-29",
+      "supports": "“Deposit from ₹50 and withdraw from ₹100”; crypto mentioned; rummy, poker, crash and slots; APK at spincrush.com/download/; “operated by” Yono Tech Co. Ltd. Inc.; “18+ Only” and helpline note."
+    }
+  ],
+  "sourceConflicts": [
+    {
+      "field": "Referral link",
+      "note": "The referral link was first supplied on an unrelated opaque domain that redirected to spincrush71.com; it now points to spincrush71.com directly, a different address from spincrush.com."
+    }
+  ],
+  "lastVerified": "2026-11-29",
+  "dateModified": "2026-11-29",
+  "reviewedBy": "YonoCompany Editorial Team",
+  "status": "published",
+  "editorNotes": [
+    "Scaffolded from icons/Spin Crush.webp. Name is a filename-derived candidate; confirm the exact name from an official source.",
+    "Directory-only evidence (2026-11-29): Promo code text suggests a spincrush.us domain; not fetched or confirmed. Not publishable on directory evidence alone.",
+    "Researched 2026-11-29 (round 2) from the app's own website. Before publishing: re-open each source, confirm identity, set reviewedBy/lastVerified, confirm icon rights.",
+    "Researched 2026-11-29 (round 2) from the app's own website. Verified by the site owner on 2026-11-29 from the staging copy and published as reviewed by YonoCompany Editorial Team."
+  ],
+  "research": {
+    "level": "website",
+    "date": "2026-11-29",
+    "notes": null
+  },
+  "referral": {
+    "url": "https://spincrush71.com/?code=UVGLZTD4YFN&t=1795059885",
+    "suppliedName": "Spin Crush",
+    "destinationBrand": null,
+    "check": "owner-verified",
+    "checkedOn": "2026-11-29",
+    "conflict": null,
+    "note": "Owner-verified 2026-11-29. Our check (2026-11-29): redirect. Previously flagged: Spin Crush: opaque domain redirects elsewhere. Originally supplied as an opaque domain (bsiusagakaao.2sosbfgsnaosle02.com) that redirected to spincrush71.com; owner replaced it with the direct spincrush71.com URL on 2026-11-29.",
+    "enabled": true
+  },
+  "statedOperator": {
+    "name": "Yono Tech Co. Ltd. Inc. (stated as operator on the website)",
+    "contact": null,
+    "sourceIds": [
+      "website"
+    ]
+  },
+  "businessModelSourceIds": [
+    "website"
+  ],
+  "websiteDomains": [
+    "spincrush.com"
+  ],
+  "availabilitySourceIds": [
+    "website"
+  ]
+}

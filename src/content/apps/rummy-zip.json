@@ -1,0 +1,125 @@
+{
+  "slug": "rummy-zip",
+  "name": "Rummy Zip",
+  "aliases": [
+    "RummyZip"
+  ],
+  "categories": [
+    "multi-game",
+    "slots"
+  ],
+  "candidateCategories": [
+    "rummy"
+  ],
+  "summary": "Rummy Zip (RummyZip) is, despite its name, a slots-focused Android app: rummyzip.com lists titles such as Sugar Rush 1000 and Fortune Gems 500 and no rummy game at all. Its page is restrained — an 18+ notice, no bonus claims and no stated payment terms — and its name also appears, confusingly, in the title of the Jaiho Spin website.",
+  "publisher": null,
+  "packageName": null,
+  "operatingSystems": [
+    "Android"
+  ],
+  "version": null,
+  "releaseDate": null,
+  "availability": "available",
+  "businessModel": "unknown",
+  "networkRelationship": "commercial",
+  "iconAsset": "rummy-zip",
+  "iconApproved": true,
+  "screenshots": [],
+  "features": [
+    {
+      "text": "Despite the name, its website focuses on slots — titles such as Mahjong Ways II, Sugar Rush 1000, Super Ace Delux and Fortune Gems 500 — and does not list rummy.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "Offered as an Android APK only.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "Carries the notice “18+ only. Availability varies by region. Review the rules and terms before participating.”",
+      "sourceIds": [
+        "website"
+      ]
+    }
+  ],
+  "permissions": [],
+  "versionHistory": [],
+  "risks": [
+    {
+      "text": "The website does not state whether real money is involved; it says only that “Payment options and terms are shown in the app before confirmation.”",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "No operating company, licence or address is named.",
+      "sourceIds": [
+        "website"
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Does Rummy Zip have rummy?",
+      "answer": "Its website lists only slot games. The name and the content do not match."
+    }
+  ],
+  "relatedAppIds": [
+    "jaiho-spin",
+    "saga-slots",
+    "spin-winner"
+  ],
+  "sources": [
+    {
+      "id": "website",
+      "url": "https://rummyzip.com/",
+      "title": "RummyZip (Rummy Zip) | Slots & Android APK Download",
+      "publisher": "Self-described app website (operator not independently verified)",
+      "sourceType": "app-website",
+      "accessed": "2026-11-29",
+      "supports": "Slots-focused list (e.g. Mahjong Ways II, Sugar Rush 1000, Fortune Gems 500); rummy not listed; Android APK; “18+ only. Availability varies by region.”; no deposit or withdrawal wording; no operator named."
+    }
+  ],
+  "sourceConflicts": [
+    {
+      "field": "Identity",
+      "note": "jaihospin.com uses the title “Rummy Zip”, and the same referral link was supplied for both Rummy Zip and Jaiho Spin. The relationship is unresolved."
+    }
+  ],
+  "lastVerified": "2026-11-29",
+  "dateModified": "2026-11-29",
+  "reviewedBy": "YonoCompany Editorial Team",
+  "status": "published",
+  "editorNotes": [
+    "Scaffolded from icons/Rummy Zip.png. Name is a filename-derived candidate; confirm the exact name from an official source.",
+    "Directory-only evidence (2026-11-29): Listed only. Not publishable on directory evidence alone.",
+    "Researched 2026-11-29 (round 2) from the app's own website. Before publishing: re-open each source, confirm identity, set reviewedBy/lastVerified, confirm icon rights.",
+    "Researched 2026-11-29 (round 2) from the app's own website. Verified by the site owner on 2026-11-29 from the staging copy and published as reviewed by YonoCompany Editorial Team."
+  ],
+  "research": {
+    "level": "website",
+    "date": "2026-11-29",
+    "notes": null
+  },
+  "referral": {
+    "url": "https://rummyzip9.com/?code=416UJGRDPU9&t=1795058224",
+    "suppliedName": "Rummy Zip",
+    "destinationBrand": "Rummy Zip",
+    "check": "owner-verified",
+    "checkedOn": "2026-11-29",
+    "conflict": null,
+    "note": "Owner-verified 2026-11-29. Our check (2026-11-29): match, page branded “Rummy Zip”. Previously flagged: Jaiho Spin / Rummy Zip share one URL. Same domain and referral code also supplied for Jaiho Spin.",
+    "enabled": true
+  },
+  "statedOperator": null,
+  "businessModelSourceIds": [],
+  "websiteDomains": [
+    "rummyzip.com"
+  ],
+  "availabilitySourceIds": [
+    "website"
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "slug": "rumble-rummy",
+  "name": "Rumble Rummy",
+  "aliases": [],
+  "categories": [
+    "multi-game",
+    "rummy",
+    "slots"
+  ],
+  "candidateCategories": [
+    "rummy"
+  ],
+  "summary": "Rumble Rummy is an Android rummy-led app whose address rumblerummy.com forwards to rumblerummyx.com. Its website is written from scratch rather than copied from the common template, describing Indian Rummy, poker, slots and Ludo, deposits and withdrawals, an adults-only rule and a responsible-gaming section.",
+  "publisher": null,
+  "packageName": null,
+  "operatingSystems": [
+    "Android"
+  ],
+  "version": null,
+  "releaseDate": null,
+  "availability": "available",
+  "businessModel": "real-money",
+  "networkRelationship": "commercial",
+  "iconAsset": "rumble-rummy",
+  "iconApproved": true,
+  "screenshots": [],
+  "features": [
+    {
+      "text": "Game types on its website: Indian Rummy, Poker, Slots, Ludo, Domino, Crash, Andar Bahar, Wingo, 7 Up Down, Dragon Tiger, Jhandi Munda and Roulette.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "Presented as an “Official Android App”; no iOS version is described.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "The website says players can “Manage deposits and withdrawals” and that “Fast and secure withdrawal options are available for eligible players.”",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "It states the app “is intended exclusively for adults who meet the legal age requirements in their jurisdiction” and has a Responsible Gaming section.",
+      "sourceIds": [
+        "website"
+      ]
+    }
+  ],
+  "permissions": [],
+  "versionHistory": [],
+  "risks": [
+    {
+      "text": "Rumble Rummy describes deposits and withdrawals. Real-money gaming carries a risk of losing money and may be restricted or prohibited where you live.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "The website names no operating company, licence or address.",
+      "sourceIds": [
+        "website"
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "How is Rumble Rummy’s website different from others?",
+      "answer": "It does not reuse the common “Tech Co.Ltd. Inc.” template; it has its own wording, an adults-only statement and a responsible-gaming section. It still names no operator."
+    }
+  ],
+  "relatedAppIds": [
+    "joy-rummy",
+    "game-rummy",
+    "gogo-rummy"
+  ],
+  "sources": [
+    {
+      "id": "website",
+      "url": "https://rumblerummy.com/",
+      "title": "Rumble Rummy App – Play Rummy, Poker, Slots & Games (rumblerummy.com → rumblerummyx.com)",
+      "publisher": "Self-described app website (operator not independently verified)",
+      "sourceType": "app-website",
+      "accessed": "2026-11-29",
+      "supports": "rumblerummy.com redirects (301) to www.rumblerummyx.com; Indian Rummy, Poker, Slots, Ludo, Domino and more; Android APK; deposits and withdrawals; adults-only statement and Responsible Gaming section; contact support@rumblerummy.com; no operator named."
+    }
+  ],
+  "sourceConflicts": [],
+  "lastVerified": "2026-11-29",
+  "dateModified": "2026-11-29",
+  "reviewedBy": "YonoCompany Editorial Team",
+  "status": "published",
+  "editorNotes": [
+    "Scaffolded from icons/Rumble Rummy.webp. Name is a filename-derived candidate; confirm the exact name from an official source.",
+    "Directory-only evidence (2026-11-29): Listed only. Not publishable on directory evidence alone.",
+    "Researched 2026-11-29 (round 2) from the app's own website. Before publishing: re-open each source, confirm identity, set reviewedBy/lastVerified, confirm icon rights.",
+    "Researched 2026-11-29 (round 2) from the app's own website. Verified by the site owner on 2026-11-29 from the staging copy and published as reviewed by YonoCompany Editorial Team."
+  ],
+  "research": {
+    "level": "website",
+    "date": "2026-11-29",
+    "notes": null
+  },
+  "referral": {
+    "url": "https://www.rumblerummy1.vip/?code=82M7RFPYJDG&t=1795060016",
+    "suppliedName": "Rumble Rummy",
+    "destinationBrand": "Rumble Rummy",
+    "check": "match",
+    "checkedOn": "2026-11-29",
+    "conflict": null,
+    "note": null,
+    "enabled": true
+  },
+  "statedOperator": null,
+  "businessModelSourceIds": [
+    "website"
+  ],
+  "websiteDomains": [
+    "rumblerummy.com",
+    "rumblerummyx.com"
+  ],
+  "availabilitySourceIds": [
+    "website"
+  ]
+}

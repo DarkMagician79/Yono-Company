@@ -1,0 +1,146 @@
+---
+import BaseLayout from './BaseLayout.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import FAQ from '../components/FAQ.astro';
+import Sources from '../components/Sources.astro';
+import AppCard from '../components/AppCard.astro';
+import { formatDate, getVisibleApps, getVisiblePosts, postPath, type PostEntry } from '../lib/applications';
+import { blogPosting, breadcrumbList, ids, webPage } from '../lib/schema';
+import { featuredImage } from '../lib/featured';
+import { Picture, getImage } from 'astro:assets';
+
+interface Props {
+  post: PostEntry;
+}
+const { post } = Astro.props;
+const d = post.data;
+const path = postPath(post.id);
+const image = `/images/og/blog-${post.id}.png`;
+const featured = featuredImage(post.id);
+// Large JPEG of the featured image for structured data (search results prefer a big, real image).
+const featuredJpg = featured ? (await getImage({ src: featured.src, width: 1600, format: 'jpeg', quality: 82 })).src : null;
+const published = d.status === 'published';
+const visibleApps = await getVisibleApps();
+const relatedApps = d.relatedApps.map((s) => visibleApps.find((a) => a.slug === s)).filter((a) => a !== undefined);
+const visiblePosts = await getVisiblePosts();
+const relatedPosts = d.relatedPosts.map((s) => visiblePosts.find((p) => p.id === s)).filter((p) => p !== undefined);
+
+const seo = {
+  title: d.title,
+  description: d.description,
+  path,
+  noindex: !published,
+  ogType: 'article' as const,
+  ogImage: image,
+  ogImageAlt: d.title,
+  publishedTime: d.published,
+  modifiedTime: d.modified,
+};
+const crumbs = [
+  { name: 'Home', path: '/' },
+  { name: 'Blogs', path: '/blogs/' },
+  { name: d.title, path },
+];
+const schema = [
+  webPage({ path, name: d.title, description: d.description, breadcrumb: true, mainEntityId: ids.article(path), dateModified: d.modified, primaryImage: featuredJpg ?? image }),
+  blogPosting(post, featuredJpg ? [featuredJpg, image] : image),
+  breadcrumbList(path, crumbs),
+];
+---
+<BaseLayout seo={seo} schema={schema}>
+  <div class="read-progress" aria-hidden="true"></div>
+  <article>
+    <header class="ledger border-b border-rule">
+      <div class="wrap py-10">
+        <Breadcrumbs items={crumbs} />
+        <h1 class="mt-6 mb-0 max-w-[26ch]">{d.title}</h1>
+        <p class="mt-4 mb-0 text-[0.92rem] text-muted">
+          By {d.author} · Published <time datetime={d.published}>{formatDate(d.published)}</time>
+          {d.modified !== d.published && <> · Updated <time datetime={d.modified}>{formatDate(d.modified)}</time></>}
+          {d.reviewedBy && <> · Reviewed by {d.reviewedBy}</>}
+        </p>
+      </div>
+    </header>
+    <div class="wrap py-8 md:py-10">
+      {
+        featured && (
+          <figure class="featured">
+            <Picture
+              src={featured.src}
+              alt={featured.alt}
+              formats={['avif', 'webp']}
+              fallbackFormat="jpeg"
+              widths={[480, 800, 1200, 1600]}
+              sizes="(min-width: 1024px) 56rem, calc(100vw - 2rem)"
+              quality={80}
+              loading="eager"
+              fetchpriority="high"
+            />
+          </figure>
+        )
+      }
+      <div class="prose">
+        {
+          !published && (
+            <p class="notice">
+              <strong>Awaiting editorial review.</strong> This article is visible only in the staging preview.
+            </p>
+          )
+        }
+        <p class="answer"><strong>Short answer:</strong> {d.answer}</p>
+        <slot />
+        <FAQ items={d.faq} />
+        <Sources sources={d.sources} />
+        <p class="mt-10 text-[0.93rem] text-muted">
+          Found something inaccurate? <a href="/contact/?topic=correction">Send a correction</a>. See how corrections are
+          handled in our <a href="/editorial-policy/">editorial policy</a>.
+        </p>
+      </div>
+
+      {
+        relatedApps.length > 0 && (
+          <section class="mt-12" aria-labelledby="rel-apps">
+            <h2 id="rel-apps">Profiles mentioned</h2>
+            <ul class="card-grid mt-4">
+              {relatedApps.map((a) => <AppCard app={a} />)}
+            </ul>
+          </section>
+        )
+      }
+      {
+        relatedPosts.length > 0 && (
+          <section class="mt-12" aria-labelledby="rel-posts">
+            <h2 id="rel-posts">Related guides</h2>
+            <ul class="mt-4 list-none space-y-2 p-0">
+              {relatedPosts.map((p) => (
+                <li><a href={postPath(p.id)}>{p.data.title}</a></li>
+              ))}
+            </ul>
+          </section>
+        )
+      }
+    </div>
+  </article>
+</BaseLayout>
+
+<style>
+  .featured { margin: 0 0 2rem; max-width: 56rem; }
+  .featured :global(img) {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: var(--radius-l);
+    box-shadow: 0 1px 2px rgb(18 61 50 / 0.08), 0 18px 40px -22px rgb(18 61 50 / 0.55);
+    background: var(--color-band);
+  }
+  @media (min-width: 768px) { .featured { margin-bottom: 2.5rem; } }
+  .answer {
+    font-size: 1.1rem;
+    padding: 1rem 1.1rem;
+    background: var(--color-tint-2);
+    border: 1px solid rgb(25 107 85 / 0.25);
+    border-radius: var(--radius-m);
+  }
+</style>

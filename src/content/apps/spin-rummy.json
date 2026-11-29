@@ -1,0 +1,65 @@
+{
+  "slug": "spin-rummy",
+  "name": "Spin Rummy",
+  "aliases": [],
+  "categories": [],
+  "candidateCategories": [
+    "rummy",
+    "spin"
+  ],
+  "summary": null,
+  "publisher": null,
+  "packageName": null,
+  "operatingSystems": [],
+  "version": null,
+  "releaseDate": null,
+  "availability": "unknown",
+  "businessModel": "unknown",
+  "networkRelationship": "commercial",
+  "iconAsset": "spin-rummy",
+  "iconApproved": false,
+  "screenshots": [],
+  "features": [],
+  "permissions": [],
+  "versionHistory": [],
+  "risks": [],
+  "faq": [],
+  "relatedAppIds": [],
+  "sources": [
+    {
+      "id": "prosafebet",
+      "url": "https://prosafebet.com/casinos",
+      "title": "Pro Safe Bet – online casinos list",
+      "publisher": "Pro Safe Bet (gambling affiliate directory)",
+      "sourceType": "directory",
+      "accessed": "2026-11-29",
+      "supports": "Lists \"Spin Rummy\" among its \"online casino\" entries; no website domain is shown for it on the list page."
+    }
+  ],
+  "sourceConflicts": [],
+  "lastVerified": null,
+  "dateModified": null,
+  "reviewedBy": null,
+  "status": "draft",
+  "editorNotes": [
+    "Scaffolded from icons/Spin rummy.jpg. Name is a filename-derived candidate; confirm the exact name from an official source.",
+    "Alternate artwork files: icons/spin-rummy.webp.",
+    "Directory-only evidence (2026-11-29): Listed only. Not publishable on directory evidence alone.",
+    "Round 2 (2026-11-29): spinrummy.com: pre-launch “Design preview” — operator, app release and offer terms not yet published; no APK connected. Kept in draft — not enough substance to publish."
+  ],
+  "research": {
+    "level": "website",
+    "date": "2026-11-29",
+    "notes": "Live site found but too thin for a useful profile: spinrummy.com: pre-launch “Design preview” — operator, app release and offer terms not yet published; no APK connected."
+  },
+  "referral": {
+    "url": "https://spinrummy.now/?code=R3JHN23HLWH&t=1795060041",
+    "suppliedName": "Spin Rummy",
+    "destinationBrand": "Spin Rummy",
+    "check": "owner-verified",
+    "checkedOn": "2026-11-29",
+    "conflict": null,
+    "note": "Owner-verified 2026-11-29. Our check (2026-11-29): match, page branded “Spin Rummy”. Previously flagged: Top Rummy / Spin Rummy share one URL. Same domain and referral code also supplied for Top Rummy.",
+    "enabled": true
+  }
+}

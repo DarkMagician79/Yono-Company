@@ -1,0 +1,130 @@
+{
+  "slug": "hindi777",
+  "name": "Hindi777",
+  "aliases": [
+    "Hindi 777"
+  ],
+  "categories": [
+    "multi-game",
+    "slots",
+    "777"
+  ],
+  "candidateCategories": [
+    "777"
+  ],
+  "summary": "Hindi777 is a real-money gaming platform promoted at hindi777.top under the banner “PLAY GAMES WIN REAL CASH”. Its site organises more than 150 games into slots, fishing, “fight”, “skill” and lucky-wheel sections and advertises a first-deposit bonus and instant withdrawals; the readable parts of the page name no operator.",
+  "publisher": null,
+  "packageName": null,
+  "operatingSystems": [
+    "Android"
+  ],
+  "version": null,
+  "releaseDate": null,
+  "availability": "available",
+  "businessModel": "real-money",
+  "networkRelationship": "commercial",
+  "iconAsset": "hindi777",
+  "iconApproved": true,
+  "screenshots": [],
+  "features": [
+    {
+      "text": "Game categories in its website navigation: Slots, Multiple, Fight, Skill, Fishing and Lucky Wheel; it advertises “150+ Games”.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "The website advertises “PLAY GAMES WIN REAL CASH”, a 5% first-deposit bonus, “Instant Withdrawal” and a refer-and-earn scheme.",
+      "sourceIds": [
+        "website"
+      ]
+    }
+  ],
+  "permissions": [],
+  "versionHistory": [],
+  "risks": [
+    {
+      "text": "Hindi777 presents itself as a real-money platform. Real-money gaming carries a risk of losing money and may be restricted or prohibited where you live.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "Most of the Hindi777 web page is embedded image data; in the readable parts we found no operator, licence, address or age notice.",
+      "sourceIds": [
+        "website"
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is Hindi777 a Hindi-language app?",
+      "answer": "The name suggests a Hindi-speaking audience, but its website is in English. We could not confirm which languages the app supports."
+    },
+    {
+      "question": "What kinds of games does Hindi777 list?",
+      "answer": "Slots, fishing (shooting-style arcade games played for coins), “fight” and “skill” games, multiplayer games and a lucky wheel."
+    }
+  ],
+  "relatedAppIds": [
+    "jaiho-777",
+    "hi-rummy",
+    "diwa777"
+  ],
+  "sources": [
+    {
+      "id": "website",
+      "url": "https://hindi777.top/",
+      "title": "Hindi777 – India Trusted Gaming Platform",
+      "publisher": "Self-described app website (operator not independently verified)",
+      "sourceType": "app-website",
+      "accessed": "2026-11-29",
+      "supports": "Navigation categories (Slots, Multiple, Fight, Skill, Fishing, Lucky Wheel), “PLAY GAMES WIN REAL CASH”, “GET 5% BONUS ON FIRST DEPOSIT”, “Instant Withdrawal”, “Refer & Earn”. Page only partly readable."
+    },
+    {
+      "id": "prosafebet",
+      "url": "https://prosafebet.com/casinos/detail?sign=HINDI777",
+      "title": "HINDI777 – Pro Safe Bet listing",
+      "publisher": "Pro Safe Bet (gambling affiliate directory)",
+      "sourceType": "directory",
+      "accessed": "2026-11-29",
+      "supports": "Shows the promo domain “hindi777.top”; its download link points to an APK file."
+    }
+  ],
+  "sourceConflicts": [],
+  "lastVerified": "2026-11-29",
+  "dateModified": "2026-11-29",
+  "reviewedBy": "YonoCompany Editorial Team",
+  "status": "published",
+  "editorNotes": [
+    "Scaffolded from icons/Hindi777.webp. Name is a filename-derived candidate; confirm the exact name from an official source.",
+    "Researched 2026-11-29 from the app's own website (Google Play excluded by owner instruction). Before publishing: re-open each source, confirm identity, disclose networkRelationship, set reviewedBy/lastVerified, confirm icon rights.",
+    "Researched 2026-11-29 (round 1) from the app's own website. Before publishing: re-open each source, confirm identity, set reviewedBy/lastVerified, confirm icon rights.",
+    "Researched 2026-11-29 (round 1) from the app's own website. Verified by the site owner on 2026-11-29 from the staging copy and published as reviewed by YonoCompany Editorial Team."
+  ],
+  "statedOperator": null,
+  "businessModelSourceIds": [
+    "website"
+  ],
+  "websiteDomains": [
+    "hindi777.top"
+  ],
+  "research": {
+    "level": "website",
+    "date": "2026-11-29",
+    "notes": null
+  },
+  "referral": {
+    "url": "https://www.hindi777agent1.com/?code=LBSTZZV8ULD&t=1795057988",
+    "suppliedName": "Hindi777",
+    "destinationBrand": "Hindi 777",
+    "check": "match",
+    "checkedOn": "2026-11-29",
+    "conflict": null,
+    "note": null,
+    "enabled": true
+  },
+  "availabilitySourceIds": [
+    "website"
+  ]
+}

@@ -1,0 +1,106 @@
+---
+import { activeReferral, appCategories, appPath, formatDateShort, LABELS, type App } from '../lib/applications';
+import { categoryBySlug } from '../lib/categories';
+import AppIcon from './AppIcon.astro';
+import ReferralLink from './ReferralLink.astro';
+
+interface Props {
+  app: App;
+  headingLevel?: 'h2' | 'h3';
+}
+const { app, headingLevel = 'h3' } = Astro.props;
+const H = headingLevel;
+const cats = appCategories(app);
+const verified = formatDateShort(app.lastVerified);
+const searchText = [app.name, ...app.aliases].join(' | ').toLowerCase();
+const href = appPath(app);
+---
+<li
+  class="app-card lift"
+  data-app-card
+  data-name={app.name.toLowerCase()}
+  data-has-referral={activeReferral(app) ? '1' : '0'}
+  data-search={searchText}
+  data-categories={cats.join(' ')}
+  data-availability={app.availability}
+  data-os={app.operatingSystems.join(' ').toLowerCase()}
+>
+  <div class="app-card-head">
+    <AppIcon app={app} size={56} transitionName={`icon-${app.slug}`} />
+    <div class="min-w-0 flex-1">
+      <H class="app-card-title"><a href={href}>{app.name}</a></H>
+      {
+        cats.length > 0 && (
+          <p class="app-card-chips" aria-label="Categories">
+            {cats.map((c) => (
+              <span class="chip">{categoryBySlug(c)?.short}</span>
+            ))}
+            {cats.length > 1 && <span class="chip chip-more" aria-hidden="true">+{cats.length - 1}</span>}
+          </p>
+        )
+      }
+    </div>
+  </div>
+  <p class="app-card-meta">
+    {
+      app.status !== 'published' ? (
+        <span class="draft-tag">{app.status === 'review' ? 'In review' : 'Draft'} · facts not verified</span>
+      ) : (
+        <>
+          {LABELS.availability[app.availability]}
+          {verified && <> · Checked {verified}</>}
+        </>
+      )
+    }
+  </p>
+  <div class="app-card-actions">
+    <ReferralLink app={app} />
+    <a class="btn" href={href} aria-label={`View details: ${app.name}`}>View details</a>
+  </div>
+</li>
+
+<style>
+  /* Mobile-first: compact stacked card for the 2-column phone grid; side-by-side from 640px. */
+  .app-card {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.55rem;
+    min-width: 0;
+    padding: 0.75rem;
+    background: var(--color-white);
+    border: 1px solid var(--color-rule);
+    border-radius: var(--radius-l);
+  }
+  .app-card-head { display: flex; flex-direction: column; align-items: flex-start; gap: 0.55rem; }
+  .app-card-title { margin: 0; font-size: 0.98rem; line-height: 1.25; overflow-wrap: anywhere; }
+  .app-card-title a { color: var(--color-forest); text-decoration: none; }
+  .app-card-title a:hover { text-decoration: underline; }
+  /* Stretch the title link over the whole card head for a larger tap area. */
+  .app-card-chips { margin: 0.35rem 0 0; display: flex; flex-wrap: wrap; gap: 0.3rem; }
+  .app-card-chips .chip { font-size: 0.78rem; padding: 0 0.4rem; }
+  .app-card-chips .chip:nth-child(n + 2):not(.chip-more) { display: none; }
+  .app-card-meta { margin: 0; font-size: 0.8rem; line-height: 1.35; color: var(--color-muted); }
+  .draft-tag { color: var(--color-warn-ink); font-weight: 600; }
+  .app-card-actions {
+    margin-top: auto;
+    display: grid;
+    gap: 0.45rem;
+    grid-template-columns: 1fr;
+    align-items: start;
+  }
+  .app-card-actions :global(.btn) { width: 100%; box-sizing: border-box; padding-inline: 0.5rem; font-size: 0.88rem; }
+  .app-card-actions :global(.ref-note) { font-size: 0.78rem; }
+
+  @media (min-width: 640px) {
+    .app-card { padding: 1rem; gap: 0.65rem; }
+    .app-card-head { flex-direction: row; gap: 0.8rem; }
+    .app-card-title { font-size: 1.05rem; }
+    .app-card-chips .chip { font-size: 0.8rem; padding: 0.1rem 0.55rem; }
+    .app-card-chips .chip:nth-child(n + 2):not(.chip-more) { display: inline-flex; }
+    .chip-more { display: none; }
+    .app-card-meta { font-size: 0.84rem; }
+    .app-card-actions :global(.btn) { font-size: 0.97rem; }
+    .app-card-actions :global(.ref-note) { font-size: 0.78rem; }
+  }
+</style>

@@ -1,0 +1,98 @@
+{
+  "slug": "example-rummy-three",
+  "name": "Example Rummy Three",
+  "aliases": [
+    "ERX3"
+  ],
+  "categories": [
+    "rummy"
+  ],
+  "candidateCategories": [],
+  "summary": "Example Rummy Three is a FICTIONAL test fixture used only by the automated fixture build to exercise the published-profile template. It does not describe a real application.",
+  "publisher": {
+    "name": "Fixture Publisher Ltd (fictional)",
+    "url": "https://example.com/",
+    "sourceIds": [
+      "fixture-src"
+    ]
+  },
+  "packageName": "com.example.fixture3",
+  "operatingSystems": [
+    "Web"
+  ],
+  "version": "1.0.0",
+  "releaseDate": "2026-01-01",
+  "availability": "available",
+  "businessModel": "offline",
+  "networkRelationship": "none",
+  "iconAsset": null,
+  "iconApproved": false,
+  "screenshots": [],
+  "features": [
+    {
+      "text": "Fictional feature for template testing.",
+      "sourceIds": [
+        "fixture-src"
+      ]
+    }
+  ],
+  "permissions": [
+    {
+      "name": "Internet",
+      "purpose": "Fictional purpose.",
+      "sourceIds": [
+        "fixture-src"
+      ]
+    }
+  ],
+  "versionHistory": [
+    {
+      "version": "1.0.0",
+      "date": "2026-01-01",
+      "notes": "Fictional release.",
+      "sourceIds": [
+        "fixture-src"
+      ]
+    }
+  ],
+  "risks": [
+    {
+      "text": "Fictional risk note.",
+      "sourceIds": [
+        "fixture-src"
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is Example Rummy Three real?",
+      "answer": "No, it is a fictional test fixture."
+    }
+  ],
+  "relatedAppIds": [
+    "example-rummy-one",
+    "example-rummy-two"
+  ],
+  "sources": [
+    {
+      "id": "fixture-src",
+      "url": "https://example.com/",
+      "title": "Example Domain",
+      "publisher": "IANA (reserved example domain)",
+      "sourceType": "reference",
+      "accessed": "2026-11-29",
+      "supports": "Fixture only; supports nothing."
+    }
+  ],
+  "sourceConflicts": [],
+  "lastVerified": "2026-11-23",
+  "dateModified": "2026-11-23",
+  "reviewedBy": "Fixture Reviewer",
+  "status": "published",
+  "editorNotes": [
+    "TEST FIXTURE — never copy into src/content."
+  ],
+  "businessModelSourceIds": [
+    "fixture-src"
+  ]
+}

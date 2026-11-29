@@ -1,0 +1,159 @@
+{
+  "slug": "maha-games",
+  "name": "Maha Games",
+  "aliases": [
+    "Maha Games App"
+  ],
+  "categories": [
+    "multi-game",
+    "rummy",
+    "slots"
+  ],
+  "candidateCategories": [
+    "multi-game"
+  ],
+  "summary": "“Maha” means great in Hindi, and Maha Games presents itself as a collection app: its website at mahagames.com lists rummy, Ludo, poker, crash and table games behind a single APK download. The site promotes cash deposits and withdrawals and attributes the app to “Yono Tech Co.Ltd. Inc.”, the same name found on other app websites.",
+  "publisher": null,
+  "packageName": null,
+  "operatingSystems": [
+    "Android"
+  ],
+  "version": null,
+  "releaseDate": null,
+  "availability": "available",
+  "businessModel": "real-money",
+  "networkRelationship": "commercial",
+  "iconAsset": "maha-games",
+  "iconApproved": true,
+  "screenshots": [],
+  "features": [
+    {
+      "text": "Game types listed on its website: Rummy, Teen Patti, Ludo, Poker, Crash/Aviator, Andar Bahar, Wingo Lottery, 7 Up Down, Dragon & Tiger, Jhandi Munda, Roulette, Baccarat and slots.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "Offered as an Android APK through download buttons on the website; no iOS app or app-store listing is described for the app itself.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "The website advertises a bonus on “Add Cash” deposits, withdrawals of winnings by bank transfer or UPI “24X7”, and a referral programme paying up to ₹50,000 per referred friend.",
+      "sourceIds": [
+        "website"
+      ]
+    }
+  ],
+  "permissions": [],
+  "versionHistory": [],
+  "risks": [
+    {
+      "text": "Maha Games’s website advertises cash deposits and withdrawals. Real-money gaming carries a risk of losing money and may be restricted or prohibited where you live.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "The website shows an “ISO Certified Company” badge but no gaming licence number, regulator or postal address. An ISO badge is not a gaming licence.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "Large parts of the website text describe a different product — the fantasy-cricket app Gamezy — and repeat a referral code (AKW8P8) printed on several other app websites, which indicates reused template text.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "Installation is from an APK file rather than an app store, so no store review or store-verified publisher details are available.",
+      "sourceIds": [
+        "website"
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Why do I see more than one Maha Games website address?",
+      "answer": "Promotional listings mention both mahagames.com and mahagames52.com. Numbered domains are common in this space and make it harder to tell which address is authoritative."
+    },
+    {
+      "question": "Is there a Maha Games app for iPhone?",
+      "answer": "Its website describes only an Android APK download. We found no iOS version."
+    }
+  ],
+  "relatedAppIds": [
+    "spin-gold",
+    "567-slots",
+    "ind-club"
+  ],
+  "sources": [
+    {
+      "id": "website",
+      "url": "https://www.mahagames.com/",
+      "title": "Maha Games – home page",
+      "publisher": "Self-described app website (operator not independently verified)",
+      "sourceType": "app-website",
+      "accessed": "2026-11-29",
+      "supports": "Game list, APK download, deposit bonus, withdrawals to bank or UPI, referral programme; names “Yono Tech Co.Ltd. Inc.”; contact support@mahagames.com."
+    },
+    {
+      "id": "prosafebet",
+      "url": "https://prosafebet.com/casinos/detail?sign=MAHA-GAMES",
+      "title": "MAHA GAMES – Pro Safe Bet listing",
+      "publisher": "Pro Safe Bet (gambling affiliate directory)",
+      "sourceType": "directory",
+      "accessed": "2026-11-29",
+      "supports": "Shows “https://www.mahagames.com/” as text and a promo domain “mahagames52.com”; the link itself downloads an APK."
+    }
+  ],
+  "sourceConflicts": [
+    {
+      "field": "Website address",
+      "note": "ProSafeBet shows both mahagames.com and a numbered promo domain, mahagames52.com. We read mahagames.com only."
+    }
+  ],
+  "lastVerified": "2026-11-29",
+  "dateModified": "2026-11-29",
+  "reviewedBy": "YonoCompany Editorial Team",
+  "status": "published",
+  "editorNotes": [
+    "Scaffolded from icons/Maha Games.webp. Name is a filename-derived candidate; confirm the exact name from an official source.",
+    "Researched 2026-11-29 from the app's own website (Google Play excluded by owner instruction). Before publishing: re-open each source, confirm identity, disclose networkRelationship, set reviewedBy/lastVerified, confirm icon rights.",
+    "Researched 2026-11-29 (round 1) from the app's own website. Before publishing: re-open each source, confirm identity, set reviewedBy/lastVerified, confirm icon rights.",
+    "Researched 2026-11-29 (round 1) from the app's own website. Verified by the site owner on 2026-11-29 from the staging copy and published as reviewed by YonoCompany Editorial Team."
+  ],
+  "statedOperator": {
+    "name": "Yono Tech Co.Ltd. Inc. (as named on the website)",
+    "contact": "support@mahagames.com",
+    "sourceIds": [
+      "website"
+    ]
+  },
+  "businessModelSourceIds": [
+    "website"
+  ],
+  "websiteDomains": [
+    "mahagames.com"
+  ],
+  "research": {
+    "level": "website",
+    "date": "2026-11-29",
+    "notes": "The website uses a template shared with several other apps in this directory (same layout, testimonials and Gamezy fantasy-cricket text)."
+  },
+  "referral": {
+    "url": "https://mahagames-a.com/?code=J249LQ77X4K&t=1795059035",
+    "suppliedName": "Maha Games",
+    "destinationBrand": "Maha Games",
+    "check": "owner-verified",
+    "checkedOn": "2026-11-29",
+    "conflict": null,
+    "note": "Owner-verified 2026-11-29. Our check (2026-11-29): match, page branded “Maha Games”. Previously flagged: Rummy77 / Maha Games share one URL. Identical URL (same code and timestamp) is also supplied for Rummy77.",
+    "enabled": true
+  },
+  "availabilitySourceIds": [
+    "website"
+  ]
+}

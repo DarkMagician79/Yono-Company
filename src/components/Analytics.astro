@@ -1,0 +1,101 @@
+---
+/**
+ * Optional GA4, loaded only after explicit consent. Renders nothing unless GA4_MEASUREMENT_ID is set
+ * (and never in preview builds). No inline script: the loader is a bundled module, so the CSP needs no
+ * 'unsafe-inline' — but enabling GA4 requires adding Google's hosts to the CSP in netlify.toml.
+ */
+import { ANALYTICS_ENABLED, INTEGRATIONS } from '../config/site';
+---
+{
+  ANALYTICS_ENABLED && (
+    <div class="consent" data-consent data-ga-id={INTEGRATIONS.ga4MeasurementId} role="region" aria-label="Analytics consent" hidden>
+      <p class="m-0">
+        May we use Google Analytics to count visits? It sets cookies and sends usage data to Google. Nothing loads unless you
+        accept. <a href="/privacy-policy/#analytics">Details</a>
+      </p>
+      <div class="flex gap-2">
+        <button type="button" class="btn" data-consent-accept>Accept</button>
+        <button type="button" class="btn btn-quiet" data-consent-decline>Decline</button>
+      </div>
+    </div>
+  )
+}
+
+<style>
+  .consent {
+    position: fixed;
+    inset: auto 0.75rem 0.75rem 0.75rem;
+    z-index: 50;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 46rem;
+    margin-inline: auto;
+    padding: 1rem;
+    background: var(--color-white);
+    border: 1px solid var(--color-rule-strong);
+    border-radius: var(--radius-l);
+    box-shadow: 0 4px 24px rgb(18 61 50 / 0.15);
+    font-size: 0.93rem;
+  }
+</style>
+
+<script>
+  const KEY = 'yc-analytics-consent';
+  const box = document.querySelector<HTMLElement>('[data-consent]');
+  const read = () => {
+    try {
+      return localStorage.getItem(KEY);
+    } catch {
+      return null;
+    }
+  };
+  const write = (v: string) => {
+    try {
+      localStorage.setItem(KEY, v);
+    } catch {
+      /* storage unavailable: choice applies to this page only */
+    }
+  };
+  const load = (id: string) => {
+    const w = window as unknown as { dataLayer: unknown[]; gtag: (...a: unknown[]) => void };
+    w.dataLayer = w.dataLayer || [];
+    w.gtag = function gtag() {
+      // eslint-disable-next-line prefer-rest-params
+      w.dataLayer.push(arguments);
+    };
+    w.gtag('js', new Date());
+    w.gtag('config', id, { anonymize_ip: true });
+    const s = document.createElement('script');
+    s.async = true;
+    s.src = `https://www.googletagmanager.com/gtag/js?id=${encodeURIComponent(id)}`;
+    document.head.append(s);
+  };
+  if (box?.dataset.gaId) {
+    const id = box.dataset.gaId;
+    const choice = read();
+    if (choice === 'granted') load(id);
+    else if (choice !== 'denied') box.hidden = false;
+    box.querySelector('[data-consent-accept]')?.addEventListener('click', () => {
+      write('granted');
+      box.hidden = true;
+      load(id);
+    });
+    box.querySelector('[data-consent-decline]')?.addEventListener('click', () => {
+      write('denied');
+      box.hidden = true;
+    });
+    document.querySelectorAll('[data-consent-reset]').forEach((el) =>
+      el.addEventListener('click', () => {
+        try {
+          localStorage.removeItem(KEY);
+        } catch {
+          /* ignore */
+        }
+        box.hidden = false;
+      }),
+    );
+  }
+</script>

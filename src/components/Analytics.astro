@@ -7,9 +7,10 @@
  *
  * Opt-out controls: any element with [data-analytics-optout] toggles the choice; [data-analytics-status] shows it.
  */
-import { ANALYTICS_ENABLED, INTEGRATIONS } from '../config/site';
+import { ANALYTICS_ENABLED, INTEGRATIONS, SITE } from '../config/site';
+const host = new URL(SITE.url).hostname;
 ---
-{ANALYTICS_ENABLED && <div data-analytics data-ga-id={INTEGRATIONS.ga4MeasurementId} data-gtm-id={INTEGRATIONS.gtmContainerId} hidden></div>}
+{ANALYTICS_ENABLED && <div data-analytics data-ga-id={INTEGRATIONS.ga4MeasurementId} data-gtm-id={INTEGRATIONS.gtmContainerId} data-host={host} hidden></div>}
 
 <script>
   const KEY = 'yc-analytics-optout';
@@ -45,7 +46,9 @@ import { ANALYTICS_ENABLED, INTEGRATIONS } from '../config/site';
     document.head.append(s);
   };
 
-  if (cfg && !optedOut()) load();
+  // Only the real site reports: local previews, test runs and copies on other hosts never send data.
+  const onLiveHost = !!cfg && (location.hostname === cfg.dataset.host || location.hostname === `www.${cfg.dataset.host}`);
+  if (cfg && onLiveHost && !optedOut()) load();
 
   // Opt-out controls (privacy policy page).
   const render = () => {

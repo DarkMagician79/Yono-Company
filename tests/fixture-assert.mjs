@@ -80,7 +80,7 @@ assert.match(llms, /## Application profiles/);
 ok('llms.txt lists published profiles');
 assert.match(home, /<meta name="google-site-verification" content="fixture-google-token">/);
 assert.match(home, /<meta name="msvalidate.01" content="fixture-bing-token">/);
-assert.match(home, /data-analytics data-ga-id="G-FIXTURE00" data-gtm-id="GTM-[A-Z0-9]+" hidden/, 'analytics config element present');
+assert.match(home, /data-analytics data-ga-id="G-FIXTURE00" data-gtm-id="GTM-[A-Z0-9]+" data-host="yonocompany.com" hidden/, 'analytics config element present');
 assert.doesNotMatch(home, /<script[^>]+googletagmanager/, 'Google scripts are injected by the bundled loader, not inline tags');
 assert.doesNotMatch(home, /data-consent/, 'no consent banner (owner decision)');
 const privacy = await html('/privacy-policy/');

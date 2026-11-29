@@ -1,89 +1,40 @@
 ---
 /**
- * Google Tag Manager (and/or direct GA4), loaded only after explicit consent. Renders nothing unless an ID is set
- * (and never in preview builds). No inline script: the loader is a bundled module, so the CSP needs no
- * 'unsafe-inline'; Google's hosts are allowed in the CSP (netlify.toml and the server's nginx config).
- * When a GTM container is set, GA4 is expected to run inside it, so gtag.js is not loaded separately.
+ * Google Tag Manager (or direct GA4 when no container is set), loaded on every page (owner decision, 2026-11-30)
+ * unless the visitor has opted out on the privacy policy page. Never loaded in preview builds.
+ * No inline script: the loader is a bundled module, so the CSP needs no 'unsafe-inline'; Google's hosts are allowed
+ * in the CSP (netlify.toml and the server's nginx config). With a GTM container, GA4 runs inside it (no gtag.js).
+ *
+ * Opt-out controls: any element with [data-analytics-optout] toggles the choice; [data-analytics-status] shows it.
  */
 import { ANALYTICS_ENABLED, INTEGRATIONS } from '../config/site';
 ---
-{
-  ANALYTICS_ENABLED && (
-    <div
-      class="consent"
-      data-consent
-      data-ga-id={INTEGRATIONS.ga4MeasurementId}
-      data-gtm-id={INTEGRATIONS.gtmContainerId}
-      role="region"
-      aria-label="Analytics consent"
-      hidden
-    >
-      <p class="m-0">
-        May we use Google Tag Manager and Google Analytics to measure visits? They set cookies and send usage data to Google.
-        Nothing loads unless you accept. <a href="/privacy-policy/#analytics">Details</a>
-      </p>
-      <div class="flex gap-2">
-        <button type="button" class="btn" data-consent-accept>Accept</button>
-        <button type="button" class="btn btn-quiet" data-consent-decline>Decline</button>
-      </div>
-    </div>
-  )
-}
-
-<style>
-  .consent {
-    position: fixed;
-    inset: auto 0.75rem 0.75rem 0.75rem;
-    z-index: 50;
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.75rem;
-    align-items: center;
-    justify-content: space-between;
-    max-width: 46rem;
-    margin-inline: auto;
-    padding: 1rem;
-    background: var(--color-white);
-    border: 1px solid var(--color-rule-strong);
-    border-radius: var(--radius-l);
-    box-shadow: 0 4px 24px rgb(18 61 50 / 0.15);
-    font-size: 0.93rem;
-  }
-</style>
+{ANALYTICS_ENABLED && <div data-analytics data-ga-id={INTEGRATIONS.ga4MeasurementId} data-gtm-id={INTEGRATIONS.gtmContainerId} hidden></div>}
 
 <script>
-  const KEY = 'yc-analytics-consent';
-  const box = document.querySelector<HTMLElement>('[data-consent]');
-  const read = () => {
+  const KEY = 'yc-analytics-optout';
+  const cfg = document.querySelector<HTMLElement>('[data-analytics]');
+  const optedOut = () => {
     try {
-      return localStorage.getItem(KEY);
+      return localStorage.getItem(KEY) === '1';
     } catch {
-      return null;
+      return false;
     }
   };
-  const write = (v: string) => {
-    try {
-      localStorage.setItem(KEY, v);
-    } catch {
-      /* storage unavailable: choice applies to this page only */
-    }
-  };
-  let loaded = false;
   const load = () => {
-    if (loaded || !box) return;
-    loaded = true;
+    if (!cfg) return;
     const w = window as unknown as { dataLayer: unknown[]; gtag: (...a: unknown[]) => void };
     w.dataLayer = w.dataLayer || [];
     w.gtag = function gtag() {
       // eslint-disable-next-line prefer-rest-params
       w.dataLayer.push(arguments);
     };
-    const gtm = box.dataset.gtmId;
-    const ga = box.dataset.gaId;
+    const gtm = cfg.dataset.gtmId;
+    const ga = cfg.dataset.gaId;
     const s = document.createElement('script');
     s.async = true;
     if (gtm) {
-      // Google Tag Manager: same start event as Google's snippet; GA4 is configured inside the container.
+      // Same start event as Google's Tag Manager snippet; GA4 is configured inside the container.
       w.dataLayer.push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
       s.src = `https://www.googletagmanager.com/gtm.js?id=${encodeURIComponent(gtm)}`;
     } else if (ga) {
@@ -93,28 +44,32 @@ import { ANALYTICS_ENABLED, INTEGRATIONS } from '../config/site';
     } else return;
     document.head.append(s);
   };
-  if (box && (box.dataset.gtmId || box.dataset.gaId)) {
-    const choice = read();
-    if (choice === 'granted') load();
-    else if (choice !== 'denied') box.hidden = false;
-    box.querySelector('[data-consent-accept]')?.addEventListener('click', () => {
-      write('granted');
-      box.hidden = true;
-      load();
+
+  if (cfg && !optedOut()) load();
+
+  // Opt-out controls (privacy policy page).
+  const render = () => {
+    const out = optedOut();
+    document.querySelectorAll<HTMLElement>('[data-analytics-status]').forEach((el) => {
+      el.textContent = out
+        ? 'Analytics is turned off in this browser.'
+        : 'Analytics is on. Google Tag Manager and Google Analytics load on every page.';
     });
-    box.querySelector('[data-consent-decline]')?.addEventListener('click', () => {
-      write('denied');
-      box.hidden = true;
+    document.querySelectorAll<HTMLButtonElement>('[data-analytics-optout]').forEach((b) => {
+      b.textContent = out ? 'Turn analytics back on' : 'Turn off analytics in this browser';
+      b.hidden = !cfg;
     });
-    document.querySelectorAll('[data-consent-reset]').forEach((el) =>
-      el.addEventListener('click', () => {
-        try {
-          localStorage.removeItem(KEY);
-        } catch {
-          /* ignore */
-        }
-        box.hidden = false;
-      }),
-    );
-  }
+  };
+  document.querySelectorAll<HTMLButtonElement>('[data-analytics-optout]').forEach((b) =>
+    b.addEventListener('click', () => {
+      try {
+        if (optedOut()) localStorage.removeItem(KEY);
+        else localStorage.setItem(KEY, '1');
+      } catch {
+        /* storage unavailable */
+      }
+      render();
+    }),
+  );
+  render();
 </script>

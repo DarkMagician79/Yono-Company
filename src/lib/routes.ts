@@ -26,7 +26,7 @@ export async function getIndexableRoutes(): Promise<IndexableRoute[]> {
     { path: '/contact/', title: 'Contact YonoCompany', section: 'core' },
     { path: '/blogs/', title: 'Yono Games guides', section: 'core', lastmod: latest(posts.map((p) => p.data.modified)) },
     { path: '/editorial-policy/', title: 'Editorial Policy', section: 'policy', lastmod: SITE.pagesRevised },
-    { path: '/privacy-policy/', title: 'Privacy Policy', section: 'policy', lastmod: SITE.pagesRevised },
+    { path: '/privacy-policy/', title: 'Privacy Policy', section: 'policy', lastmod: '2026-11-30' },
     { path: '/disclaimer/', title: 'Disclaimer', section: 'policy', lastmod: SITE.pagesRevised },
     { path: '/terms-and-conditions/', title: 'Terms and Conditions', section: 'policy', lastmod: SITE.pagesRevised },
     ...cats.map((c) => ({ path: categoryPath(c.category), title: c.category.name, section: 'category' as const, lastmod: latest(c.apps.map((a) => a.dateModified)) })),

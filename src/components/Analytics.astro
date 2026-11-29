@@ -1,17 +1,26 @@
 ---
 /**
- * Optional GA4, loaded only after explicit consent. Renders nothing unless GA4_MEASUREMENT_ID is set
+ * Google Tag Manager (and/or direct GA4), loaded only after explicit consent. Renders nothing unless an ID is set
  * (and never in preview builds). No inline script: the loader is a bundled module, so the CSP needs no
- * 'unsafe-inline' — but enabling GA4 requires adding Google's hosts to the CSP in netlify.toml.
+ * 'unsafe-inline'; Google's hosts are allowed in the CSP (netlify.toml and the server's nginx config).
+ * When a GTM container is set, GA4 is expected to run inside it, so gtag.js is not loaded separately.
  */
 import { ANALYTICS_ENABLED, INTEGRATIONS } from '../config/site';
 ---
 {
   ANALYTICS_ENABLED && (
-    <div class="consent" data-consent data-ga-id={INTEGRATIONS.ga4MeasurementId} role="region" aria-label="Analytics consent" hidden>
+    <div
+      class="consent"
+      data-consent
+      data-ga-id={INTEGRATIONS.ga4MeasurementId}
+      data-gtm-id={INTEGRATIONS.gtmContainerId}
+      role="region"
+      aria-label="Analytics consent"
+      hidden
+    >
       <p class="m-0">
-        May we use Google Analytics to count visits? It sets cookies and sends usage data to Google. Nothing loads unless you
-        accept. <a href="/privacy-policy/#analytics">Details</a>
+        May we use Google Tag Manager and Google Analytics to measure visits? They set cookies and send usage data to Google.
+        Nothing loads unless you accept. <a href="/privacy-policy/#analytics">Details</a>
       </p>
       <div class="flex gap-2">
         <button type="button" class="btn" data-consent-accept>Accept</button>
@@ -59,29 +68,39 @@ import { ANALYTICS_ENABLED, INTEGRATIONS } from '../config/site';
       /* storage unavailable: choice applies to this page only */
     }
   };
-  const load = (id: string) => {
+  let loaded = false;
+  const load = () => {
+    if (loaded || !box) return;
+    loaded = true;
     const w = window as unknown as { dataLayer: unknown[]; gtag: (...a: unknown[]) => void };
     w.dataLayer = w.dataLayer || [];
     w.gtag = function gtag() {
       // eslint-disable-next-line prefer-rest-params
       w.dataLayer.push(arguments);
     };
-    w.gtag('js', new Date());
-    w.gtag('config', id, { anonymize_ip: true });
+    const gtm = box.dataset.gtmId;
+    const ga = box.dataset.gaId;
     const s = document.createElement('script');
     s.async = true;
-    s.src = `https://www.googletagmanager.com/gtag/js?id=${encodeURIComponent(id)}`;
+    if (gtm) {
+      // Google Tag Manager: same start event as Google's snippet; GA4 is configured inside the container.
+      w.dataLayer.push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
+      s.src = `https://www.googletagmanager.com/gtm.js?id=${encodeURIComponent(gtm)}`;
+    } else if (ga) {
+      w.gtag('js', new Date());
+      w.gtag('config', ga, { anonymize_ip: true });
+      s.src = `https://www.googletagmanager.com/gtag/js?id=${encodeURIComponent(ga)}`;
+    } else return;
     document.head.append(s);
   };
-  if (box?.dataset.gaId) {
-    const id = box.dataset.gaId;
+  if (box && (box.dataset.gtmId || box.dataset.gaId)) {
     const choice = read();
-    if (choice === 'granted') load(id);
+    if (choice === 'granted') load();
     else if (choice !== 'denied') box.hidden = false;
     box.querySelector('[data-consent-accept]')?.addEventListener('click', () => {
       write('granted');
       box.hidden = true;
-      load(id);
+      load();
     });
     box.querySelector('[data-consent-decline]')?.addEventListener('click', () => {
       write('denied');

@@ -61,11 +61,19 @@ export const INTEGRATIONS = {
   bingSiteVerification: env('BING_SITE_VERIFICATION'),
   /** GA4 measurement ID (G-XXXXXXXXXX). Analytics loads only after the visitor accepts in the consent banner. */
   ga4MeasurementId: env('GA4_MEASUREMENT_ID'),
+  /**
+   * Google Tag Manager container (owner-supplied, public by design). Loads only after the visitor accepts in the
+   * consent banner. Configure GA4 inside the container rather than also setting GA4_MEASUREMENT_ID (double counting).
+   */
+  gtmContainerId: env('GTM_CONTAINER_ID') ?? 'GTM-PHC2KTS7',
 } as const;
 if (INTEGRATIONS.ga4MeasurementId && !/^G-[A-Z0-9]{6,12}$/.test(INTEGRATIONS.ga4MeasurementId)) {
   throw new Error(`GA4_MEASUREMENT_ID "${INTEGRATIONS.ga4MeasurementId}" is not a GA4 measurement ID (G-XXXXXXXXXX)`);
 }
-export const ANALYTICS_ENABLED = Boolean(INTEGRATIONS.ga4MeasurementId) && !INCLUDE_DRAFTS;
+if (INTEGRATIONS.gtmContainerId && !/^GTM-[A-Z0-9]{4,12}$/.test(INTEGRATIONS.gtmContainerId)) {
+  throw new Error(`GTM_CONTAINER_ID "${INTEGRATIONS.gtmContainerId}" is not a Tag Manager container ID (GTM-XXXXXXX)`);
+}
+export const ANALYTICS_ENABLED = Boolean(INTEGRATIONS.ga4MeasurementId || INTEGRATIONS.gtmContainerId) && !INCLUDE_DRAFTS;
 
 /**
  * Site-wide switch for owner-supplied referral links. When false, no referral link is rendered anywhere

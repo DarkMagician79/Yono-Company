@@ -5,7 +5,9 @@ import { ANALYTICS_ENABLED, OWNER } from '../config/site';
 <DocLayout
   title="Privacy Policy – YonoCompany"
   h1="Privacy Policy"
-  description="What data YonoCompany collects: hosting logs, contact form submissions, no cookies and no analytics. How it is used, shared and how to request deletion."
+  description={ANALYTICS_ENABLED
+    ? 'What data YonoCompany collects: hosting logs, contact form submissions and, only with your consent, Google Tag Manager and Google Analytics. How it is used and how to request deletion.'
+    : 'What data YonoCompany collects: hosting logs, contact form submissions, no cookies and no analytics. How it is used, shared and how to request deletion.'}
   path="/privacy-policy/"
   lede="This policy describes the data this website actually handles, based on how it is built and hosted."
 >
@@ -13,7 +15,7 @@ import { ANALYTICS_ENABLED, OWNER } from '../config/site';
   <ul>
     <li>No accounts, no payments and no advertising trackers.</li>
     <li>{ANALYTICS_ENABLED ? 'No cookies are set unless you accept analytics.' : 'No cookies are set by this website.'}</li>
-    <li>{ANALYTICS_ENABLED ? 'Google Analytics runs only if you accept it in the consent banner.' : 'No analytics or visitor-tracking tools are installed.'}</li>
+    <li>{ANALYTICS_ENABLED ? 'Google Tag Manager and Google Analytics run only if you accept them in the consent banner.' : 'No analytics or visitor-tracking tools are installed.'}</li>
     <li>If you use the contact form, the details you enter are stored so we can reply.</li>
   </ul>
 
@@ -28,10 +30,10 @@ import { ANALYTICS_ENABLED, OWNER } from '../config/site';
 
   <h2>Data collected when you visit</h2>
   <p>
-    The site is a set of static pages served by Netlify, our hosting provider. Like any web server, Netlify processes
-    technical data needed to deliver pages — such as your IP address, browser type and the page requested — and may keep it in
+    The site is a set of static pages served from a web server run by our hosting provider. Like any web server, it processes
+    technical data needed to deliver pages, such as your IP address, browser type and the page requested, and keeps it in
     server logs for security and operations. Fonts, scripts and images are served from this website itself; your browser does
-    not contact third-party font or analytics services when you read a page.
+    not contact third-party font or analytics services when you read a page{ANALYTICS_ENABLED ? ', unless you accept analytics' : ''}.
   </p>
   <p>
     Site search runs inside your browser using a search index downloaded from this website. What you type into search is not
@@ -43,9 +45,9 @@ import { ANALYTICS_ENABLED, OWNER } from '../config/site';
     ANALYTICS_ENABLED ? (
       <>
         <p>
-          With your consent, this site uses Google Analytics 4 to count visits and see which pages are read. Google Analytics sets
-          cookies and sends information such as pages viewed, approximate location, device and browser type to Google, which
-          processes it under its own terms. If you decline, or make no choice, Google Analytics is not loaded.
+          With your consent, this site loads Google Tag Manager, which runs Google Analytics 4 to count visits and see which pages
+          are read. These tools set cookies and send information such as pages viewed, approximate location, device and browser
+          type to Google, which processes it under its own terms. If you decline, or make no choice, neither is loaded.
         </p>
         <p>
           Your choice is stored in your browser’s local storage. You can change it at any time with “Analytics settings” in the

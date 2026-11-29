@@ -82,8 +82,10 @@ assert.match(home, /<meta name="google-site-verification" content="fixture-googl
 assert.match(home, /<meta name="msvalidate.01" content="fixture-bing-token">/);
 assert.match(home, /data-consent data-ga-id="G-FIXTURE00"[^>]*hidden/, 'consent banner present but hidden until JS decides');
 assert.doesNotMatch(home, /googletagmanager\.com\/gtag/, 'GA must not load before consent');
+assert.match(home, /data-gtm-id="GTM-[A-Z0-9]+"/, 'GTM container wired to the consent banner');
+assert.doesNotMatch(home, /googletagmanager\.com\/gtm\.js/, 'GTM must not load before consent');
 const privacy = await html('/privacy-policy/');
-assert.match(privacy, /Google Analytics runs only if you accept it/);
+assert.match(privacy, /Google Tag Manager and Google Analytics run only if you accept them/);
 ok('verification meta tags and consent-gated analytics');
 assert.match(p1, /<a class="btn btn-quiet btn-ref" href="https:\/\/referral\.example\.org\/\?code=FIXTURE01&amp;t=1795000000" rel="sponsored nofollow noopener noreferrer" target="_blank" data-referral/, 'published profile renders enabled referral link with exact URL');
 assert.match(p1, /Referral relationship — YonoCompany may earn a commission/);

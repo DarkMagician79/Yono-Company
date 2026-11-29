@@ -17,6 +17,7 @@
     "build:preview": "node scripts/build.mjs --preview",
     "preview": "astro preview",
     "launch:check": "node scripts/launch-check.mjs",
+    "indexnow": "node scripts/indexnow.mjs",
     "test": "playwright test",
     "test:preview": "node scripts/build.mjs --preview && cross-env INCLUDE_DRAFTS=true playwright test",
     "test:fixtures": "node scripts/build.mjs --fixtures",

@@ -9,3 +9,4 @@ test-results/
 reports/screenshots/
 dist-fixture/
 dist-preview/
+.indexnow-state.json

@@ -1,5 +1,10 @@
+import { readdirSync, readFileSync } from 'node:fs';
 import { expect, test } from '@playwright/test';
 import { PREVIEW } from './helpers';
+
+/** Records rendered in this build: all in preview, published ones in production. */
+const appRecs = readdirSync('src/content/apps').filter((f) => f.endsWith('.json')).map((f) => JSON.parse(readFileSync(`src/content/apps/${f}`, 'utf8')) as { status: string });
+const EXPECTED_CARDS = PREVIEW ? appRecs.length : appRecs.filter((r) => r.status === 'published').length;
 
 test.describe('directory search and filters', () => {
   test('cards are rendered as crawlable links without JavaScript', async ({ browser }) => {
@@ -7,7 +12,8 @@ test.describe('directory search and filters', () => {
     const page = await ctx.newPage();
     await page.goto('/yono-games/');
     const cards = page.locator('[data-app-card]');
-    expect(await cards.count()).toBe(PREVIEW ? 84 : 59);
+    expect(await cards.count()).toBe(EXPECTED_CARDS);
+    expect(EXPECTED_CARDS).toBeGreaterThanOrEqual(PREVIEW ? 85 : 60);
     expect(await page.locator('[data-app-card] a[href^="/yono-games/"]').count()).toBeGreaterThan(50);
     await ctx.close();
   });

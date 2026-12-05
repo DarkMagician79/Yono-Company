@@ -66,6 +66,7 @@ export const REFERRALS = [
   R('Spin 777', 'spin-777', 'https://spin777ii.com/?code=33ENS637N76&t=1795059351', 'match', 'Spin 777'),
   R('Spin Crush', 'spin-crush', 'https://spincrush71.com/?code=UVGLZTD4YFN&t=1795059885', 'redirect', null, 'Originally supplied as an opaque domain (bsiusagakaao.2sosbfgsnaosle02.com) that redirected to spincrush71.com; owner replaced it with the direct spincrush71.com URL on 2026-11-29.'),
   R('Spin Gold', 'spin-gold', 'https://spingold4.com/?code=S9VRMMB2DXN&t=1795059956', 'match', 'Spin Gold'),
+  R('Spindost', 'spindost', 'https://spindostbonus.click/?code=HVSUTJWWXLJ&t=1796443335', 'match', 'SPIN DOST'), // added 2026-12-05
   R('Spin Rummy', 'spin-rummy', 'https://spinrummy.now/?code=R3JHN23HLWH&t=1795060041', 'match', 'Spin Rummy', 'Same domain and referral code also supplied for Top Rummy.'),
   R('Spin Winner', 'spin-winner', 'https://asspinwinner.com/?code=1FWMLYZJ7AX&t=1795060071', 'match', 'Spin Winner'),
   R('Top Rummy', 'top-rummy', 'https://spinrummy.now/?code=R3JHN23HLWH&t=1795059728', 'mismatch', 'Spin Rummy', 'Domain and page are branded Spin Rummy, not Top Rummy.'),

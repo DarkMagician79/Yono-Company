@@ -1,9 +1,9 @@
 # Icon asset audit — duplicates and review items
 
-Generated 2026-11-28T21:01:26.661Z by `scripts/audit-assets.mjs`. Source of truth: `icons/` (originals untouched).
+Generated 2026-12-05T05:07:51.419Z by `scripts/audit-assets.mjs`. Source of truth: `icons/` (originals untouched).
 
-- Image files: **90** (webp: 59, png: 10, jpeg: 21)
-- Distinct slug groups after name normalisation: **84**
+- Image files: **91** (webp: 59, png: 11, jpeg: 21)
+- Distinct slug groups after name normalisation: **85**
 - Groups with naming collisions: **6**
 - Byte-identical sets: **3**
 - Visually near-identical pairs (dHash distance ≤ 6): **55**

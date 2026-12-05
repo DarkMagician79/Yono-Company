@@ -1680,6 +1680,31 @@
     "identityNote": null,
     "needsReview": false
   },
+  "spindost": {
+    "slug": "spindost",
+    "source": "icons/Spindost.png",
+    "alternates": [],
+    "sourceWidth": 512,
+    "sourceHeight": 512,
+    "hasAlpha": true,
+    "blocked": false,
+    "variants": [
+      {
+        "size": 64,
+        "src": "/images/apps/spindost-64.webp"
+      },
+      {
+        "size": 128,
+        "src": "/images/apps/spindost-128.webp"
+      },
+      {
+        "size": 256,
+        "src": "/images/apps/spindost-256.webp"
+      }
+    ],
+    "identityNote": null,
+    "needsReview": false
+  },
   "top-rummy": {
     "slug": "top-rummy",
     "source": "icons/Top Rummy.webp",

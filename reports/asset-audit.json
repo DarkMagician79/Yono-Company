@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-11-28T21:01:26.661Z",
+  "generatedAt": "2026-12-05T05:07:51.419Z",
   "sourceDirectory": "icons/",
   "totals": {
-    "files": 90,
-    "images": 90,
+    "files": 91,
+    "images": 91,
     "skipped": 0,
-    "uniqueSha256": 86,
-    "slugGroups": 84,
+    "uniqueSha256": 87,
+    "slugGroups": 85,
     "collisionGroups": 6,
     "blockedGroups": 0,
     "nearDuplicatePairs": 55,
     "byFormat": {
       "webp": 59,
-      "png": 10,
+      "png": 11,
       "jpeg": 21
     }
   },
@@ -1446,6 +1446,24 @@
       "blocked": false
     },
     {
+      "file": "Spindost.png",
+      "extension": "png",
+      "format": "png",
+      "extensionMatchesFormat": true,
+      "width": 512,
+      "height": 512,
+      "square": true,
+      "hasAlpha": true,
+      "bytes": 192923,
+      "sha256": "0374c62b7c622b0b707de0024b0ea90f8efa8affa18ffbae5ede6c2a143bc045",
+      "dhash": "ccb223375553aacc",
+      "naturalSlug": "spindost",
+      "slug": "spindost",
+      "aliasApplied": null,
+      "identityNote": null,
+      "blocked": false
+    },
+    {
       "file": "Top Rummy.webp",
       "extension": "webp",
       "format": "webp",
@@ -2258,6 +2276,14 @@
     {
       "slug": "spin-winner",
       "primary": "Spin Winner.webp",
+      "alternates": [],
+      "collision": false,
+      "blocked": false,
+      "notes": []
+    },
+    {
+      "slug": "spindost",
+      "primary": "Spindost.png",
       "alternates": [],
       "collision": false,
       "blocked": false,

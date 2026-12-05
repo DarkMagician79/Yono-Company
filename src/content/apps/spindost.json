@@ -1,0 +1,152 @@
+{
+  "slug": "spindost",
+  "name": "Spin Dost",
+  "aliases": [
+    "Spindost",
+    "SPIN DOST",
+    "Spin Dost App"
+  ],
+  "categories": [
+    "multi-game",
+    "rummy",
+    "slots",
+    "spin"
+  ],
+  "candidateCategories": [
+    "spin"
+  ],
+  "summary": "Spin Dost (written “SPIN DOST” on its website) is a multi-game Android app promoted at spindost.com, where it is offered as an APK download with rummy, Teen Patti, crash, slot and casino-style games. Its website advertises cash deposits, withdrawals and referral earnings, and names “SPIN DOST Tech Co.Ltd. Inc.” as the company behind it — a name we could not match to any registered business.",
+  "publisher": null,
+  "packageName": null,
+  "operatingSystems": [
+    "Android"
+  ],
+  "version": null,
+  "releaseDate": null,
+  "availability": "available",
+  "businessModel": "real-money",
+  "networkRelationship": "commercial",
+  "iconAsset": "spindost",
+  "iconApproved": true,
+  "screenshots": [],
+  "features": [
+    {
+      "text": "Game types listed on its website: Rummy, Teen Patti, Ludo, Poker, Crash/Aviator, Andar Bahar, Wingo Lottery, 7 Up Down, Dragon & Tiger, Jhandi Munda, Roulette, Baccarat and slots; it claims “25+ games”.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "Offered as an Android APK through download buttons on the website; no iOS app or app-store listing is described for the app itself.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "The website advertises a 5% bonus on “Add Cash” deposits (up to ₹100,000), withdrawals of winnings by bank transfer or UPI “24X7”, and a referral programme paying up to ₹50,000 per referred friend.",
+      "sourceIds": [
+        "website"
+      ]
+    }
+  ],
+  "permissions": [],
+  "versionHistory": [],
+  "risks": [
+    {
+      "text": "Spin Dost’s website advertises cash deposits and withdrawals. Real-money gaming carries a risk of losing money and may be restricted or prohibited where you live.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "The website shows an “ISO Certified Company” badge and a “Zero Fraud Guarantee” but no gaming licence number, regulator or postal address. An ISO badge is not a gaming licence.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "The website’s “4.9 rating”, “25M+ downloads”, “1 Crore players” and player testimonials claiming crores in winnings are the website’s own claims; no independent source confirms them.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "Large parts of the website text describe a different product — the fantasy-cricket app Gamezy — and repeat a referral code (AKW8P8) printed on several other app websites, which indicates reused template text.",
+      "sourceIds": [
+        "website"
+      ]
+    },
+    {
+      "text": "Installation is from an APK file rather than an app store, so no store review or store-verified publisher details are available.",
+      "sourceIds": [
+        "website"
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is Spin Dost the same app as Spin Gold or Spin Lucky?",
+      "answer": "Not as far as we can tell. Their websites use the same template, with the same layout, game list and copied text, but each names a different company. A shared template shows the sites were built the same way, not that the apps share an owner."
+    },
+    {
+      "question": "Why does the Spin Dost website mention Gamezy?",
+      "answer": "Long passages on the page describe Gamezy, a fantasy-cricket product, with a referral code that also appears on other app websites. It looks like template text that was never edited, not a feature of Spin Dost."
+    }
+  ],
+  "relatedAppIds": [
+    "spin-gold",
+    "spin-lucky",
+    "spin-winner"
+  ],
+  "sources": [
+    {
+      "id": "website",
+      "url": "https://www.spindost.com/",
+      "title": "SPIN DOST | Trusted Online Gaming site",
+      "publisher": "Self-described app website (operator not independently verified)",
+      "sourceType": "app-website",
+      "accessed": "2026-12-05",
+      "supports": "Game list, APK download, “Add Cash” bonus, withdrawals, referral programme, rating/download/testimonial claims, “ISO Certified Company” badge; names “SPIN DOST Tech Co.Ltd. Inc.” as operator; contact spindostcontact@gmail.com."
+    }
+  ],
+  "sourceConflicts": [],
+  "lastVerified": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "reviewedBy": "YonoCompany Editorial Team",
+  "status": "published",
+  "editorNotes": [
+    "Added 2026-12-05 at the owner's request with owner-supplied icon (icons/Spindost.png) and referral link. Researched from the app's own website only (Google Play excluded by owner instruction); no APK downloaded.",
+    "Owner confirmed the relationship is a referral link only (networkRelationship: commercial) and asked for direct publication, reviewed as YonoCompany Editorial Team."
+  ],
+  "statedOperator": {
+    "name": "SPIN DOST Tech Co.Ltd. Inc. (as named on the website)",
+    "contact": "spindostcontact@gmail.com",
+    "sourceIds": [
+      "website"
+    ]
+  },
+  "businessModelSourceIds": [
+    "website"
+  ],
+  "websiteDomains": [
+    "spindost.com"
+  ],
+  "research": {
+    "level": "website",
+    "date": "2026-12-05",
+    "notes": "The website uses the template shared with several other apps in this directory (same layout, testimonials, “Launched in 2017” claim and Gamezy fantasy-cricket text). The referral landing page uses the second common template (“Join in SPIN DOST!”, “Play over 60+ Games and Win Cash”)."
+  },
+  "referral": {
+    "url": "https://spindostbonus.click/?code=HVSUTJWWXLJ&t=1796443335",
+    "suppliedName": "Spindost",
+    "destinationBrand": "SPIN DOST",
+    "check": "match",
+    "checkedOn": "2026-12-05",
+    "conflict": null,
+    "note": null,
+    "enabled": true
+  },
+  "availabilitySourceIds": [
+    "website"
+  ]
+}

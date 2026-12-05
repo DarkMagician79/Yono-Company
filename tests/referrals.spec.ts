@@ -18,10 +18,14 @@ const hidden = withRef.filter((r) => !r.referral!.enabled);
 const visibleRecs = recs.filter((r) => PREVIEW || r.status === 'published');
 const shownVisible = shown.filter((r) => visibleRecs.includes(r));
 
+/** Entries in the owner-supplied referral ledger (scripts/referral-data.mjs): every one must reach a record. */
+const LEDGER_COUNT = (readFileSync('scripts/referral-data.mjs', 'utf8').match(/^\s+R\('/gm) ?? []).length;
+
 const OWNER_VERIFIED = ['jaiho-rummy', 'jaiho-spin', 'jaiho-slots', 'ind-rummy', 'maha-games', 'rummy-91', 'rummy-zip', 'rummy77', 'spin-crush', 'spin-rummy', 'top-rummy', 'yono-777'];
 
-test('ledger integrity: 57 referral links; only matched or owner-verified links are enabled', () => {
-  expect(withRef).toHaveLength(57);
+test('ledger integrity: every ledger referral link is on a record; only matched or owner-verified links are enabled', () => {
+  expect(LEDGER_COUNT).toBeGreaterThanOrEqual(58);
+  expect(withRef).toHaveLength(LEDGER_COUNT);
   for (const r of hidden) expect(!['match', 'owner-verified'].includes(r.referral!.check) || r.referral!.conflict !== null, r.slug).toBe(true);
   for (const r of shown) {
     expect(['match', 'owner-verified'], r.slug).toContain(r.referral!.check);

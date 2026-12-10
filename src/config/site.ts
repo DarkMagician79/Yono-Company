@@ -15,6 +15,8 @@ export const SITE = {
   themeColor: '#123D32',
   defaultOgImage: '/images/og/default.jpg',
   logo: '/images/brand/logo.png',
+  /** Official YonoCompany channels (owner-supplied). Also listed as Organization.sameAs in JSON-LD. */
+  telegram: 'https://t.me/OfficialYonocompany',
   /** Date the site's static editorial pages (about, policies) were last substantively revised. */
   pagesRevised: '2026-11-29',
 } as const;

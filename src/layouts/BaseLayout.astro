@@ -14,6 +14,7 @@ import Schema from '../components/Schema.astro';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import Analytics from '../components/Analytics.astro';
+import TelegramButton from '../components/TelegramButton.astro';
 
 interface Props {
   seo: PageSeo;
@@ -57,6 +58,7 @@ const { seo, schema = [], searchable = true } = Astro.props;
       <slot />
     </main>
     <Footer />
+    <TelegramButton />
     <Analytics />
   </body>
 </html>

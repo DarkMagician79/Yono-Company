@@ -29,6 +29,7 @@ export function organization(): Node {
     alternateName: SITE.alternateName,
     url: `${SITE.url}/`,
     logo: { '@type': 'ImageObject', url: absoluteUrl(SITE.logo), width: 512, height: 512 },
+    sameAs: [SITE.telegram],
   };
 }
 

@@ -132,6 +132,7 @@ for (const file of files) {
   for (const [, href] of html.matchAll(/<a\b[^>]*\shref="([^"]+)"/gi)) {
     if (href.startsWith('/') && !href.startsWith('//')) {
       if (!resolveTarget(href)) err(route, `broken internal link ${href}`);
+      if (href.startsWith('/contact/?')) err(route, `contact link uses a query string (creates duplicate URLs for crawlers; use #): ${href}`);
       const p = href.split(/[?#]/)[0];
       if (p && !p.endsWith('/') && !/\.[a-z0-9]+$/i.test(p)) err(route, `internal link without trailing slash ${href}`);
     } else if (href.startsWith(HOST)) err(route, `internal link should be root-relative: ${href}`);

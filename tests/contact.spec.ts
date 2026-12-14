@@ -34,9 +34,15 @@ test.describe('contact form', () => {
   });
 
   test('prefills topic and app from correction links', async ({ page }) => {
-    await page.goto('/contact/?topic=correction&app=Yono%20Rummy');
+    // Real link from a profile, then the older query-string form (still supported).
+    await page.goto('/yono-games/yono-rummy/');
+    await page.getByRole('link', { name: 'Suggest a correction' }).click();
+    await expect(page).toHaveURL(/\/contact\/#topic=correction/);
     await expect(page.getByLabel('Type of enquiry')).toHaveValue('correction');
     await expect(page.getByLabel(/App name/)).toHaveValue('Yono Rummy');
+    await page.goto('/contact/?topic=rights&app=Hi%20Rummy');
+    await expect(page.getByLabel('Type of enquiry')).toHaveValue('rights');
+    await expect(page.getByLabel(/App name/)).toHaveValue('Hi Rummy');
   });
 
   test('valid form passes client validation and posts to the thank-you page', async ({ page }) => {

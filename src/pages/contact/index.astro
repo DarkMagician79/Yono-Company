@@ -141,14 +141,19 @@ const topics = [
 <script>
   const form = document.querySelector<HTMLFormElement>('[data-contact-form]');
   if (form) {
-    // Prefill from links such as /contact/?topic=correction&app=Yono%20Rummy
-    const params = new URLSearchParams(location.search);
+    // Prefill from links such as /contact/#topic=correction&app=Yono%20Rummy. The details sit in the fragment, not the
+    // query string, so search engines see one contact page instead of one per app. Older ?topic= links still work.
     const topic = form.elements.namedItem('topic') as HTMLSelectElement;
     const app = form.elements.namedItem('app') as HTMLInputElement;
-    const t = params.get('topic');
-    if (t && Array.from(topic.options).some((o) => o.value === t)) topic.value = t;
-    const a = params.get('app');
-    if (a) app.value = a.slice(0, 100);
+    const prefill = () => {
+      const params = new URLSearchParams(location.hash.includes('topic=') ? location.hash.slice(1) : location.search);
+      const t = params.get('topic');
+      if (t && Array.from(topic.options).some((o) => o.value === t)) topic.value = t;
+      const a = params.get('app');
+      if (a) app.value = a.slice(0, 100);
+    };
+    prefill();
+    window.addEventListener('hashchange', prefill);
 
     const summary = form.querySelector<HTMLElement>('[data-error-summary]')!;
     const list = form.querySelector<HTMLUListElement>('[data-error-list]')!;

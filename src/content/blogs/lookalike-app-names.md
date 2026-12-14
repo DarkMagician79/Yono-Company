@@ -49,4 +49,4 @@ Only sources can tell these apart: usually the store listing, the developer’s 
 
 ## How we record this
 
-When sources disagree about an app’s identity, the profile says so under “Conflicting information”. If you have evidence that two listings are the same app — or that one is a copy — please [send it to the editors](/contact/?topic=correction).
+When sources disagree about an app’s identity, the profile says so under “Conflicting information”. If you have evidence that two listings are the same app — or that one is a copy — please [send it to the editors](/contact/#topic=correction).
